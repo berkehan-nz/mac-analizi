@@ -1,0 +1,16 @@
+# büyük / yeniden üretilebilir dosyalar
+analysis/video/
+analysis/models/
+analysis/work/strips.npz
+analysis/work/*.png
+analysis/work/*.jpg
+analysis/work/shots_*/
+analysis/report/index.html
+analysis/report/preview.html
+analysis/report/site_test.html
+analysis/report/offline/
+analysis/report/*.zip
+analysis/report/Baro-Bilkent-Mac-Analizi.html
+__pycache__/
+*.pyc
+node_modules/

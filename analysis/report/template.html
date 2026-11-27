@@ -1,0 +1,102 @@
+<title>Baro–Bilkent Maç Analizi</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>{{CSS}}</style>
+
+<nav class="nav" aria-label="Bölümler">
+  <div class="wrap">
+    <span class="brand">Maç Analizi</span>
+    <div class="links">
+      <a href="#ozet">Özet</a><a href="#akis">Maç akışı</a><a href="#neden">Neden kaybettik</a><a href="#savunma">Savunma</a><a href="#hucum">Hücum</a><a href="#tekrar">Pozisyon tekrarları</a><a href="#oyuncular">Oyuncular</a><a href="#rakip">Rakip</a><a href="#oneriler">Öneriler</a><a href="#dogrulama">Doğrulama</a><a href="#yontem">Yöntem</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="ozet">
+  <div class="wrap">
+    <div class="meta"><span class="eyebrow">CBL Ankara · 11. Sezon · B Grubu</span><span class="eyebrow">15 Kasım 2026, Pazar</span><span class="eyebrow">TED Üniversitesi Spor Salonu</span></div>
+    <div class="scoreline">
+      <div class="team"><span class="chip" style="background:var(--ab)"></span><span class="nm">Ankara Barosu</span><span class="tag">Beyaz forma · Ev sahibi</span></div>
+      <div>
+        <div class="score"><span class="ab-t">67</span><span class="dash">–</span><span class="bil-t">50</span></div>
+        <div class="qline"><span>1Ç 18–12</span><span>2Ç 12–11</span><span>3Ç 27–17</span><span>4Ç 10–10</span></div>
+      </div>
+      <div class="team r"><span class="chip" style="background:var(--bil)"></span><span class="nm">Bilkent Cyberpark</span><span class="tag">Kırmızı-siyah forma · Analiz edilen takım</span></div>
+    </div>
+    <p class="thesis">{{THESIS}}</p>
+    <div class="kpis">{{KPIS}}</div>
+  </div>
+</header>
+
+<main>
+<section class="sec" id="akis"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">01 · Maç akışı</span><h2>Skor farkı dakika dakika</h2><p>{{FLOW_INTRO}}</p></div>
+  <div class="panel">
+    <div class="legend"><span class="bil"><i></i>Bilkent önde</span><span class="ab"><i></i>Ankara Barosu önde</span><span>Gölgeli bantlar: seriler (üzerine gelin)</span><span>① – ⑥ Video kesiti olan anlar (tıklayın)</span></div>
+    <div id="worm"></div>
+  </div>
+  <div class="grid3" style="margin-top:18px">{{FLOW_CARDS}}</div>
+</div></section>
+
+<section class="sec" id="neden"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">02 · Neden kaybettik</span><h2>Şutta değil, topa sahip olmada kaybedildi</h2><p>{{WHY_INTRO}}</p></div>
+  <div class="grid2">
+    <div class="panel"><h3>Dört faktör</h3><p class="cap">Basketbolda galibiyeti en çok belirleyen dört ölçü. Kırmızı Bilkent, mavi Ankara Barosu.</p><div id="factors"></div></div>
+    <div class="panel"><h3>22 şut farkı nereden geldi?</h3><p class="cap">Ankara Barosu 89, Bilkent 67 şut kullandı. Farkın kaynağı:</p>{{SHOT_GAP}}</div>
+  </div>
+</div></section>
+
+<section class="sec" id="savunma"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">03 · Savunma</span><h2>{{DEF_TITLE}}</h2><p>{{DEF_INTRO}}</p></div>
+  {{DEF_BODY}}
+</div></section>
+
+<section class="sec" id="hucum"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">04 · Hücum</span><h2>{{OFF_TITLE}}</h2><p>{{OFF_INTRO}}</p></div>
+  {{OFF_BODY}}
+  <div class="grid2" style="margin-top:18px">
+    <div class="panel"><h3>Sahada nerede oynandı?</h3><p class="cap">Oyuncuların zamanlarının çoğunu geçirdiği bölgeler. 2D görünümde pota yukarıda. 3D görünümde sütun yüksekliği o bölgede geçen süreyi gösterir. Bilgisayarda sürükleyerek, telefonda iki parmakla döndürün.</p><div id="heat-ctl" class="heat-tools"></div><div id="heat-board"></div><p class="cap" id="heat-note"></p></div>
+    <div class="panel"><h3>Sayılar nereden geldi?</h3><p class="cap">Sayıların türe göre dağılımı (resmi kayıt) ve şut tercihleri.</p>{{SOURCES}}</div>
+  </div>
+</div></section>
+
+<section class="sec" id="tekrar"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">05 · Pozisyon tekrarları</span><h2>Kritik anlar: video ve saha yan yana</h2><p>Her pozisyonda gerçek maç videosu ile oyuncu konumlarından üretilen saha animasyonu aynı zaman çizgisinde oynar. Sahayı 2D ya da döndürülebilir 3D olarak izleyebilirsiniz. Skor eğrisindeki numaralı işaretler de buraya getirir.</p></div>
+  <div class="rp-list" id="rp-list"></div>
+  <div class="panel" id="rp-board" style="margin-top:14px"></div>
+</div></section>
+
+<section class="sec" id="oyuncular"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">06 · Oyuncular</span><h2>Bilkent oyuncu raporu</h2><p>{{PLAYERS_INTRO}}</p></div>
+  <div class="cards">{{PCARDS}}</div>
+  <div style="margin-top:18px" id="pt-bil"></div>
+</div></section>
+
+<section class="sec" id="rakip"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">07 · Rakip</span><h2>Ankara Barosu: neyle kazandı?</h2><p>{{OPP_INTRO}}</p></div>
+  {{OPP_BODY}}
+  <div style="margin-top:18px" id="pt-ab"></div>
+</div></section>
+
+<section class="sec" id="oneriler"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">08 · Öneriler</span><h2>Bir sonraki maç için yapılacaklar</h2><p>Önem sırasına göre. Her öneri bu maçın verisine dayanıyor ve ölçülebilir bir hedefle eşleşiyor.</p></div>
+  <div class="recs">{{RECS}}</div>
+</div></section>
+
+<section class="sec" id="dogrulama"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">09 · Doğrulama</span><h2>Video ile resmi istatistik karşılaştırması</h2><p>{{VALID_INTRO}}</p></div>
+  <div id="valid"></div>
+</div></section>
+
+<section class="sec" id="yontem"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">10 · Yöntem</span><h2>Bu rapor nasıl üretildi?</h2></div>
+  {{METHOD}}
+</div></section>
+</main>
+<footer><div class="wrap">{{FOOTER}}</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>window.DATA = {{DATA}};</script>
+<script>{{JS}}</script>

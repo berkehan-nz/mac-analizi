@@ -1,0 +1,12 @@
+numpy
+scipy
+scikit-learn
+pandas
+matplotlib
+opencv-python-headless
+onnxruntime
+rapidocr_onnxruntime
+gdown
+torch
+torchvision
+ultralytics
