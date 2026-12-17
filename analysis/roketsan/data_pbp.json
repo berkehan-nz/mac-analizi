@@ -1,0 +1,6546 @@
+{
+"events": [
+{
+"q": 1,
+"clock": "09:59",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "jump ball won",
+"type": "jump"
+},
+{
+"q": 1,
+"clock": "09:48",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "2pt FG in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "09:45",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 1,
+"clock": "09:45",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "2pt FG 2nd chance in the paint, jump shot made (2)",
+"score": [
+0,
+2
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "09:45",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 1,
+"clock": "09:27",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "turnover, ball handling",
+"type": "to",
+"sub": "ball handling"
+},
+{
+"q": 1,
+"clock": "09:27",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 1,
+"clock": "09:16",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "2pt FG from turnover in the paint, driving layup missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"from turnover",
+"in the paint"
+],
+"shot": "driving layup"
+},
+{
+"q": 1,
+"clock": "09:13",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 1,
+"clock": "08:56",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "2pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "08:53",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 1,
+"clock": "08:39",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "3pt FG, jump shot made (3)",
+"score": [
+0,
+5
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "08:25",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "08:23",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 1,
+"clock": "08:10",
+"team": "BCP",
+"no": null,
+"name": null,
+"act": "team turnover, 24 seconds",
+"type": "to",
+"sub": "24 seconds"
+},
+{
+"q": 1,
+"clock": "07:54",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "2pt FG from turnover, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"from turnover"
+],
+"shot": "from turnover, jump shot"
+},
+{
+"q": 1,
+"clock": "07:50",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 1,
+"clock": "07:47",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "2pt FG fast break in the paint, jump shot made (2)",
+"score": [
+2,
+5
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"fast break",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "07:29",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "07:27",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 1,
+"clock": "07:06",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "2pt FG in the paint, reverse layup missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "reverse layup"
+},
+{
+"q": 1,
+"clock": "07:03",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 1,
+"clock": "07:02",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "personal foul (shooting)",
+"type": "foul",
+"sub": "personal foul (shooting)"
+},
+{
+"q": 1,
+"clock": "07:02",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "free throw 1 of 2 made (3)",
+"score": [
+3,
+5
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 1,
+"clock": "07:02",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "free throw 2 of 2 missed",
+"type": "ft",
+"made": false,
+"pts": 1
+},
+{
+"q": 1,
+"clock": "07:02",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 1,
+"clock": "06:52",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "turnover, ball handling",
+"type": "to",
+"sub": "ball handling"
+},
+{
+"q": 1,
+"clock": "06:52",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 1,
+"clock": "06:52",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 1,
+"clock": "06:37",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "2pt FG from turnover, jump shot made (2)",
+"score": [
+5,
+5
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"from turnover"
+],
+"shot": "from turnover, jump shot"
+},
+{
+"q": 1,
+"clock": "06:37",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 1,
+"clock": "06:29",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "personal foul (shooting)",
+"type": "foul",
+"sub": "personal foul (shooting)"
+},
+{
+"q": 1,
+"clock": "06:29",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 1,
+"clock": "06:29",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 1,
+"clock": "06:29",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 1,
+"clock": "06:29",
+"team": "BCP",
+"no": 48,
+"name": "KIŞLA B",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 1,
+"clock": "06:29",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "free throw 1 of 2 made (1)",
+"score": [
+5,
+6
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 1,
+"clock": "06:29",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "free throw 2 of 2 made (2)",
+"score": [
+5,
+7
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 1,
+"clock": "06:08",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "personal foul",
+"type": "foul",
+"sub": "personal foul"
+},
+{
+"q": 1,
+"clock": "06:01",
+"team": "BCP",
+"no": null,
+"name": null,
+"act": "team timeout",
+"type": "timeout"
+},
+{
+"q": 1,
+"clock": "06:01",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 1,
+"clock": "06:01",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 1,
+"clock": "05:47",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "05:47",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "block",
+"type": "blk"
+},
+{
+"q": 1,
+"clock": "05:36",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 1,
+"clock": "05:35",
+"team": "BCP",
+"no": null,
+"name": null,
+"act": "team turnover, 24 seconds",
+"type": "to",
+"sub": "24 seconds"
+},
+{
+"q": 1,
+"clock": "05:29",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "2pt FG from turnover in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"from turnover",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "05:25",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 1,
+"clock": "05:25",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "2pt FG from turnover 2nd chance in the paint, tip-in layup made (2)",
+"score": [
+5,
+9
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"from turnover",
+"in the paint"
+],
+"shot": "tip-in layup"
+},
+{
+"q": 1,
+"clock": "05:11",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "turnover, bad pass",
+"type": "to",
+"sub": "bad pass"
+},
+{
+"q": 1,
+"clock": "05:11",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 1,
+"clock": "05:01",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG from turnover, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [
+"from turnover"
+],
+"shot": "from turnover, jump shot"
+},
+{
+"q": 1,
+"clock": "04:59",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 1,
+"clock": "04:52",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "2pt FG from turnover 2nd chance, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"from turnover"
+],
+"shot": "from turnover 2nd chance, jump shot"
+},
+{
+"q": 1,
+"clock": "04:50",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 1,
+"clock": "04:47",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "2pt FG from turnover 2nd chance in the paint, jump shot made (4)",
+"score": [
+5,
+11
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"from turnover",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "04:34",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "3pt FG, jump shot made (3)",
+"score": [
+8,
+11
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "04:27",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "2pt FG in the paint, driving layup missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "driving layup"
+},
+{
+"q": 1,
+"clock": "04:24",
+"team": "BCP",
+"no": 48,
+"name": "KIŞLA B",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 1,
+"clock": "04:18",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "2pt FG in the paint, driving layup made (2)",
+"score": [
+10,
+11
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "driving layup"
+},
+{
+"q": 1,
+"clock": "04:09",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 1,
+"clock": "04:09",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 1,
+"clock": "04:09",
+"team": "BCP",
+"no": 57,
+"name": "ÖZTÜRK H",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 1,
+"clock": "04:09",
+"team": "BCP",
+"no": 99,
+"name": "DERNEK S",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 1,
+"clock": "04:05",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG, jump shot made (3)",
+"score": [
+10,
+14
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "04:05",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 1,
+"clock": "03:48",
+"team": "BCP",
+"no": 48,
+"name": "KIŞLA B",
+"act": "offensive foul",
+"type": "foul",
+"sub": "offensive foul"
+},
+{
+"q": 1,
+"clock": "03:48",
+"team": "BCP",
+"no": 48,
+"name": "KIŞLA B",
+"act": "turnover, offensive foul",
+"type": "to",
+"sub": "offensive foul"
+},
+{
+"q": 1,
+"clock": "03:48",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 1,
+"clock": "03:48",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 1,
+"clock": "03:48",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 1,
+"clock": "03:48",
+"team": "ROK",
+"no": 18,
+"name": "KERİMOĞLU S",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 1,
+"clock": "03:36",
+"team": "BCP",
+"no": 99,
+"name": "DERNEK S",
+"act": "personal foul (shooting)",
+"type": "foul",
+"sub": "personal foul (shooting)"
+},
+{
+"q": 1,
+"clock": "03:36",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "free throw 1 of 2 missed",
+"type": "ft",
+"made": false,
+"pts": 1
+},
+{
+"q": 1,
+"clock": "03:36",
+"team": "ROK",
+"no": null,
+"name": null,
+"act": "team rebound",
+"type": "reb"
+},
+{
+"q": 1,
+"clock": "03:36",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "free throw 2 of 2 made (3)",
+"score": [
+10,
+15
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 1,
+"clock": "03:36",
+"team": "BCP",
+"no": 48,
+"name": "KIŞLA B",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 1,
+"clock": "03:36",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 1,
+"clock": "03:21",
+"team": "BCP",
+"no": 57,
+"name": "ÖZTÜRK H",
+"act": "2pt FG in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "03:19",
+"team": "ROK",
+"no": 18,
+"name": "KERİMOĞLU S",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 1,
+"clock": "03:10",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG, jump shot made (6)",
+"score": [
+10,
+18
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "03:10",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 1,
+"clock": "02:57",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "3pt FG, jump shot made (5)",
+"score": [
+13,
+18
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "02:57",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 1,
+"clock": "02:49",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "2pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "02:47",
+"team": "BCP",
+"no": 57,
+"name": "ÖZTÜRK H",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 1,
+"clock": "02:44",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "turnover, ball handling",
+"type": "to",
+"sub": "ball handling"
+},
+{
+"q": 1,
+"clock": "02:44",
+"team": "ROK",
+"no": 18,
+"name": "KERİMOĞLU S",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 1,
+"clock": "02:36",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG from turnover, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [
+"from turnover"
+],
+"shot": "from turnover, jump shot"
+},
+{
+"q": 1,
+"clock": "02:34",
+"team": "BCP",
+"no": 99,
+"name": "DERNEK S",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 1,
+"clock": "02:17",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "2pt FG, jump shot made (2)",
+"score": [
+15,
+18
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "02:17",
+"team": "BCP",
+"no": 57,
+"name": "ÖZTÜRK H",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 1,
+"clock": "02:04",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "02:01",
+"team": "BCP",
+"no": 99,
+"name": "DERNEK S",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 1,
+"clock": "01:59",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "2pt FG fast break in the paint, layup made (5)",
+"score": [
+17,
+18
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"fast break",
+"in the paint"
+],
+"shot": "layup"
+},
+{
+"q": 1,
+"clock": "01:59",
+"team": "BCP",
+"no": 99,
+"name": "DERNEK S",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 1,
+"clock": "01:41",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "01:38",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 1,
+"clock": "01:21",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "personal foul (shooting)",
+"type": "foul",
+"sub": "personal foul (shooting)"
+},
+{
+"q": 1,
+"clock": "01:21",
+"team": "BCP",
+"no": 99,
+"name": "DERNEK S",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 1,
+"clock": "01:21",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 1,
+"clock": "01:21",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 1,
+"clock": "01:21",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 1,
+"clock": "01:21",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 1,
+"clock": "01:21",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 1,
+"clock": "01:21",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "free throw 1 of 2 made (6)",
+"score": [
+18,
+18
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 1,
+"clock": "01:21",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "free throw 2 of 2 missed",
+"type": "ft",
+"made": false,
+"pts": 1
+},
+{
+"q": 1,
+"clock": "01:21",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 1,
+"clock": "01:11",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 1,
+"clock": "01:11",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 1,
+"clock": "01:08",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "personal foul (shooting)",
+"type": "foul",
+"sub": "personal foul (shooting)"
+},
+{
+"q": 1,
+"clock": "01:07",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "free throw 1 of 2 made (1)",
+"score": [
+18,
+19
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 1,
+"clock": "01:07",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 1,
+"clock": "01:07",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "free throw 2 of 2 made (2)",
+"score": [
+18,
+20
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 1,
+"clock": "01:07",
+"team": "BCP",
+"no": 57,
+"name": "ÖZTÜRK H",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 1,
+"clock": "01:07",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 1,
+"clock": "00:50",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "2pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "00:45",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 1,
+"clock": "00:33",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "00:31",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 1,
+"clock": "00:20",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "2pt FG 2nd chance in the paint, driving layup missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"in the paint"
+],
+"shot": "driving layup"
+},
+{
+"q": 1,
+"clock": "00:19",
+"team": "ROK",
+"no": null,
+"name": null,
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 1,
+"clock": "00:14",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "2pt FG 2nd chance in the paint, layup made (4)",
+"score": [
+18,
+22
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"in the paint"
+],
+"shot": "layup"
+},
+{
+"q": 1,
+"clock": "00:14",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 1,
+"clock": "00:02",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "personal foul",
+"type": "foul",
+"sub": "personal foul"
+},
+{
+"q": 1,
+"clock": "00:02",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "2pt FG in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 1,
+"clock": "00:02",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "block",
+"type": "blk"
+},
+{
+"q": 1,
+"clock": "00:02",
+"team": "BCP",
+"no": null,
+"name": null,
+"act": "team turnover, 24 seconds",
+"type": "to",
+"sub": "24 seconds"
+},
+{
+"q": 2,
+"clock": "10:00",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "10:00",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "10:00",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "10:00",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "10:00",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "10:00",
+"team": "ROK",
+"no": 21,
+"name": "KOÇOĞLU Ç",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "09:33",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "turnover, bad pass",
+"type": "to",
+"sub": "bad pass"
+},
+{
+"q": 2,
+"clock": "09:33",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 2,
+"clock": "09:27",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "2pt FG fast break from turnover in the paint, reverse layup made (2)",
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"from turnover",
+"fast break",
+"in the paint"
+],
+"shot": "reverse layup"
+},
+{
+"q": 2,
+"clock": "09:27",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 2,
+"clock": "09:09",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "turnover, bad pass",
+"type": "to",
+"sub": "bad pass"
+},
+{
+"q": 2,
+"clock": "09:09",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 2,
+"clock": "09:07",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "turnover, ball handling",
+"type": "to",
+"sub": "ball handling"
+},
+{
+"q": 2,
+"clock": "09:07",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "09:07",
+"team": "BCP",
+"no": 99,
+"name": "DERNEK S",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "09:03",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "2pt FG from turnover in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"from turnover",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "09:01",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 2,
+"clock": "08:46",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "turnover, bad pass",
+"type": "to",
+"sub": "bad pass"
+},
+{
+"q": 2,
+"clock": "08:46",
+"team": "ROK",
+"no": 21,
+"name": "KOÇOĞLU Ç",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 2,
+"clock": "08:40",
+"team": "ROK",
+"no": 21,
+"name": "KOÇOĞLU Ç",
+"act": "2pt FG from turnover in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"from turnover",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "08:37",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 2,
+"clock": "08:33",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "turnover, bad pass",
+"type": "to",
+"sub": "bad pass"
+},
+{
+"q": 2,
+"clock": "08:33",
+"team": "ROK",
+"no": 21,
+"name": "KOÇOĞLU Ç",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 2,
+"clock": "08:24",
+"team": "ROK",
+"no": null,
+"name": null,
+"act": "held ball",
+"type": "other"
+},
+{
+"q": 2,
+"clock": "08:24",
+"team": "BCP",
+"no": 99,
+"name": "DERNEK S",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "08:24",
+"team": "BCP",
+"no": 57,
+"name": "ÖZTÜRK H",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "08:23",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "2pt FG from turnover in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"from turnover",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "08:21",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 2,
+"clock": "08:18",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "2pt FG fast break in the paint, driving layup made (4)",
+"score": [
+22,
+22
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"fast break",
+"in the paint"
+],
+"shot": "driving layup"
+},
+{
+"q": 2,
+"clock": "08:18",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 2,
+"clock": "08:04",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "2pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "08:01",
+"team": "ROK",
+"no": 18,
+"name": "KERİMOĞLU S",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 2,
+"clock": "07:55",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "2pt FG 2nd chance in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "07:52",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 2,
+"clock": "07:46",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "2pt FG in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "07:44",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 2,
+"clock": "07:15",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "2pt FG in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "07:12",
+"team": "ROK",
+"no": 18,
+"name": "KERİMOĞLU S",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 2,
+"clock": "07:12",
+"team": "ROK",
+"no": 18,
+"name": "KERİMOĞLU S",
+"act": "2pt FG 2nd chance in the paint, tip-in layup made (2)",
+"score": [
+22,
+24
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"in the paint"
+],
+"shot": "tip-in layup"
+},
+{
+"q": 2,
+"clock": "07:11",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "07:11",
+"team": "BCP",
+"no": 57,
+"name": "ÖZTÜRK H",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "07:11",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "07:11",
+"team": "BCP",
+"no": 13,
+"name": "TÜRK B",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "07:11",
+"team": "ROK",
+"no": 18,
+"name": "KERİMOĞLU S",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "07:11",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "07:11",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "07:11",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "07:08",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "3pt FG fast break, jump shot made (5)",
+"score": [
+25,
+24
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [
+"fast break"
+],
+"shot": "fast break, jump shot"
+},
+{
+"q": 2,
+"clock": "07:08",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 2,
+"clock": "06:58",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "2pt FG in the paint, driving layup made (6)",
+"score": [
+25,
+26
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "driving layup"
+},
+{
+"q": 2,
+"clock": "06:39",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "06:37",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 2,
+"clock": "06:31",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "06:31",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "06:23",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "06:23",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "06:23",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "2pt FG in the paint, layup made (4)",
+"score": [
+25,
+28
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "layup"
+},
+{
+"q": 2,
+"clock": "06:23",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "2pt FG in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "06:23",
+"team": "BCP",
+"no": null,
+"name": null,
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 2,
+"clock": "06:20",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "personal foul",
+"type": "foul",
+"sub": "personal foul"
+},
+{
+"q": 2,
+"clock": "06:10",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "turnover, ball handling",
+"type": "to",
+"sub": "ball handling"
+},
+{
+"q": 2,
+"clock": "06:10",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 2,
+"clock": "06:07",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "personal foul",
+"type": "foul",
+"sub": "personal foul"
+},
+{
+"q": 2,
+"clock": "06:01",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "06:01",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "06:01",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "06:01",
+"team": "BCP",
+"no": 13,
+"name": "TÜRK B",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "06:01",
+"team": "BCP",
+"no": 10,
+"name": "İŞLER E",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "06:01",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "05:58",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "2pt FG from turnover in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"from turnover",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "05:52",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 2,
+"clock": "05:51",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "05:51",
+"team": "BCP",
+"no": 13,
+"name": "TÜRK B",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "05:51",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "personal foul",
+"type": "foul",
+"sub": "personal foul"
+},
+{
+"q": 2,
+"clock": "05:51",
+"team": "ROK",
+"no": 21,
+"name": "KOÇOĞLU Ç",
+"act": "personal foul",
+"type": "foul",
+"sub": "personal foul"
+},
+{
+"q": 2,
+"clock": "05:30",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "05:26",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 2,
+"clock": "05:26",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "2pt FG 2nd chance in the paint, tip-in layup made (6)",
+"score": [
+27,
+28
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"in the paint"
+],
+"shot": "tip-in layup"
+},
+{
+"q": 2,
+"clock": "05:12",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "2pt FG in the paint, driving layup missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "driving layup"
+},
+{
+"q": 2,
+"clock": "05:08",
+"team": "ROK",
+"no": null,
+"name": null,
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 2,
+"clock": "04:52",
+"team": "BCP",
+"no": 10,
+"name": "İŞLER E",
+"act": "personal foul",
+"type": "foul",
+"sub": "personal foul"
+},
+{
+"q": 2,
+"clock": "04:48",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "3pt FG 2nd chance, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [
+"2nd chance"
+],
+"shot": "2nd chance, jump shot"
+},
+{
+"q": 2,
+"clock": "04:45",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 2,
+"clock": "04:33",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "turnover, bad pass",
+"type": "to",
+"sub": "bad pass"
+},
+{
+"q": 2,
+"clock": "04:33",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 2,
+"clock": "04:15",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "04:15",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "04:15",
+"team": "ROK",
+"no": 21,
+"name": "KOÇOĞLU Ç",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "04:15",
+"team": "ROK",
+"no": 93,
+"name": "GEÇKO A",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "04:04",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "personal foul (shooting)",
+"type": "foul",
+"sub": "personal foul (shooting)"
+},
+{
+"q": 2,
+"clock": "03:54",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "free throw 1 of 2 made (4)",
+"score": [
+27,
+29
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 2,
+"clock": "03:53",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "free throw 2 of 2 missed",
+"type": "ft",
+"made": false,
+"pts": 1
+},
+{
+"q": 2,
+"clock": "03:51",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 2,
+"clock": "03:46",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "turnover, ball handling",
+"type": "to",
+"sub": "ball handling"
+},
+{
+"q": 2,
+"clock": "03:46",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 2,
+"clock": "03:36",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG from turnover, jump shot made (9)",
+"score": [
+27,
+32
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [
+"from turnover"
+],
+"shot": "from turnover, jump shot"
+},
+{
+"q": 2,
+"clock": "03:36",
+"team": "ROK",
+"no": 93,
+"name": "GEÇKO A",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 2,
+"clock": "03:19",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "2pt FG, jump shot made (8)",
+"score": [
+29,
+32
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "03:15",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "turnover, traveling",
+"type": "to",
+"sub": "traveling"
+},
+{
+"q": 2,
+"clock": "03:13",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "2pt FG from turnover, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"from turnover"
+],
+"shot": "from turnover, jump shot"
+},
+{
+"q": 2,
+"clock": "03:11",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 2,
+"clock": "03:08",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG fast break, floating jump shot made (12)",
+"score": [
+29,
+35
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [
+"fast break"
+],
+"shot": "fast break, floating jump shot"
+},
+{
+"q": 2,
+"clock": "03:06",
+"team": "BCP",
+"no": null,
+"name": null,
+"act": "team timeout",
+"type": "timeout"
+},
+{
+"q": 2,
+"clock": "03:06",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "03:06",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "03:06",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "03:06",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "03:06",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "03:06",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "02:47",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "2pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "02:45",
+"team": "ROK",
+"no": null,
+"name": null,
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 2,
+"clock": "02:38",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "02:35",
+"team": "BCP",
+"no": 13,
+"name": "TÜRK B",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 2,
+"clock": "02:29",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "02:29",
+"team": "BCP",
+"no": null,
+"name": null,
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 2,
+"clock": "02:29",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "02:29",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "02:26",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "2pt FG 2nd chance in the paint, reverse layup made (10)",
+"score": [
+31,
+35
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"in the paint"
+],
+"shot": "reverse layup"
+},
+{
+"q": 2,
+"clock": "02:26",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 2,
+"clock": "02:10",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "2pt FG in the paint, jump shot made (6)",
+"score": [
+31,
+37
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "01:45",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "01:43",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 2,
+"clock": "01:35",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "2pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "01:33",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 2,
+"clock": "01:27",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "2pt FG 2nd chance in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "01:27",
+"team": "BCP",
+"no": null,
+"name": null,
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 2,
+"clock": "01:17",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "personal foul (shooting)",
+"type": "foul",
+"sub": "personal foul (shooting)"
+},
+{
+"q": 2,
+"clock": "01:17",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "free throw 1 of 3 made (6)",
+"score": [
+32,
+37
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 2,
+"clock": "01:17",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "free throw 2 of 3 made (7)",
+"score": [
+33,
+37
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 2,
+"clock": "01:17",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "free throw 3 of 3 made (8)",
+"score": [
+34,
+37
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 2,
+"clock": "01:07",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "01:05",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 2,
+"clock": "00:47",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "2pt FG 2nd chance, jump shot made (14)",
+"score": [
+34,
+39
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"2nd chance"
+],
+"shot": "2nd chance, jump shot"
+},
+{
+"q": 2,
+"clock": "00:33",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 2,
+"clock": "00:31",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 2,
+"clock": "00:15",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "personal foul (shooting)",
+"type": "foul",
+"sub": "personal foul (shooting)"
+},
+{
+"q": 2,
+"clock": "00:14",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "free throw 1 of 3 made (15)",
+"score": [
+34,
+40
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 2,
+"clock": "00:14",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "free throw 2 of 3 made (16)",
+"score": [
+34,
+41
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 2,
+"clock": "00:14",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "free throw 3 of 3 missed",
+"type": "ft",
+"made": false,
+"pts": 1
+},
+{
+"q": 2,
+"clock": "00:14",
+"team": "ROK",
+"no": null,
+"name": null,
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 2,
+"clock": "00:04",
+"team": "ROK",
+"no": null,
+"name": null,
+"act": "team timeout",
+"type": "timeout"
+},
+{
+"q": 2,
+"clock": "00:04",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 2,
+"clock": "00:04",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 2,
+"clock": "00:03",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "3pt FG 2nd chance, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [
+"2nd chance"
+],
+"shot": "2nd chance, jump shot"
+},
+{
+"q": 2,
+"clock": "00:00",
+"team": "ROK",
+"no": 93,
+"name": "GEÇKO A",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 3,
+"clock": "10:00",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "10:00",
+"team": "BCP",
+"no": 10,
+"name": "İŞLER E",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "10:00",
+"team": "BCP",
+"no": 13,
+"name": "TÜRK B",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "10:00",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "10:00",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "10:00",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "10:00",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "10:00",
+"team": "ROK",
+"no": 93,
+"name": "GEÇKO A",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "10:00",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "10:00",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "09:48",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "09:46",
+"team": "ROK",
+"no": null,
+"name": null,
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 3,
+"clock": "09:31",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "09:29",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 3,
+"clock": "09:25",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "2pt FG in the paint, driving layup missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "driving layup"
+},
+{
+"q": 3,
+"clock": "09:23",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 3,
+"clock": "09:22",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "turnover, ball handling",
+"type": "to",
+"sub": "ball handling"
+},
+{
+"q": 3,
+"clock": "09:22",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 3,
+"clock": "09:06",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "personal foul (shooting)",
+"type": "foul",
+"sub": "personal foul (shooting)"
+},
+{
+"q": 3,
+"clock": "09:05",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "free throw 1 of 2 made (1)",
+"score": [
+34,
+42
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 3,
+"clock": "09:05",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 3,
+"clock": "09:05",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "free throw 2 of 2 made (2)",
+"score": [
+34,
+43
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 3,
+"clock": "08:50",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "2pt FG in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "08:50",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "block",
+"type": "blk"
+},
+{
+"q": 3,
+"clock": "08:50",
+"team": "BCP",
+"no": null,
+"name": null,
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 3,
+"clock": "08:50",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "08:50",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "08:42",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "personal foul (shooting)",
+"type": "foul",
+"sub": "personal foul (shooting)"
+},
+{
+"q": 3,
+"clock": "08:39",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "free throw 1 of 2 made (9)",
+"score": [
+35,
+43
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 3,
+"clock": "08:39",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "free throw 2 of 2 missed",
+"type": "ft",
+"made": false,
+"pts": 1
+},
+{
+"q": 3,
+"clock": "08:39",
+"team": "BCP",
+"no": null,
+"name": null,
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 3,
+"clock": "08:30",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "2pt FG 2nd chance in the paint, jump shot made (4)",
+"score": [
+37,
+43
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "08:30",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 3,
+"clock": "08:18",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "08:15",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 3,
+"clock": "08:08",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "08:05",
+"team": "ROK",
+"no": null,
+"name": null,
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 3,
+"clock": "07:45",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "personal foul (shooting)",
+"type": "foul",
+"sub": "personal foul (shooting)"
+},
+{
+"q": 3,
+"clock": "07:45",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "free throw 1 of 2 made (3)",
+"score": [
+37,
+44
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 3,
+"clock": "07:45",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 3,
+"clock": "07:45",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "free throw 2 of 2 made (4)",
+"score": [
+37,
+45
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 3,
+"clock": "07:45",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "07:45",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "07:30",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "turnover, ball handling",
+"type": "to",
+"sub": "ball handling"
+},
+{
+"q": 3,
+"clock": "07:30",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 3,
+"clock": "07:30",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "07:30",
+"team": "BCP",
+"no": 57,
+"name": "ÖZTÜRK H",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "07:30",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "flagrant foul",
+"type": "foul",
+"sub": "flagrant foul"
+},
+{
+"q": 3,
+"clock": "07:30",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "turnover, offensive foul",
+"type": "to",
+"sub": "offensive foul"
+},
+{
+"q": 3,
+"clock": "07:30",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "free throw 1 of 2 made (4)",
+"score": [
+38,
+45
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 3,
+"clock": "07:30",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "free throw 2 of 2 made (5)",
+"score": [
+39,
+45
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 3,
+"clock": "07:21",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "turnover, ball handling",
+"type": "to",
+"sub": "ball handling"
+},
+{
+"q": 3,
+"clock": "07:21",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 3,
+"clock": "07:16",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "personal foul (shooting)",
+"type": "foul",
+"sub": "personal foul (shooting)"
+},
+{
+"q": 3,
+"clock": "07:16",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "technical foul",
+"type": "foul",
+"sub": "technical foul"
+},
+{
+"q": 3,
+"clock": "07:16",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "free throw 1 of 1 made (17)",
+"score": [
+39,
+46
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 3,
+"clock": "07:16",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "free throw 1 of 2 missed",
+"type": "ft",
+"made": false,
+"pts": 1
+},
+{
+"q": 3,
+"clock": "07:16",
+"team": "ROK",
+"no": null,
+"name": null,
+"act": "team rebound",
+"type": "reb"
+},
+{
+"q": 3,
+"clock": "07:16",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "free throw 2 of 2 missed",
+"type": "ft",
+"made": false,
+"pts": 1
+},
+{
+"q": 3,
+"clock": "07:16",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 3,
+"clock": "07:16",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "2pt FG fast break in the paint, jump shot made (8)",
+"score": [
+39,
+48
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"fast break",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "07:16",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 3,
+"clock": "07:16",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "2pt FG in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "07:16",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 3,
+"clock": "07:13",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "2pt FG in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "07:13",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 3,
+"clock": "06:49",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "06:49",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "06:43",
+"team": "BCP",
+"no": null,
+"name": null,
+"act": "team timeout",
+"type": "timeout"
+},
+{
+"q": 3,
+"clock": "06:43",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "06:43",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "06:36",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "turnover, traveling",
+"type": "to",
+"sub": "traveling"
+},
+{
+"q": 3,
+"clock": "06:30",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG from turnover, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [
+"from turnover"
+],
+"shot": "from turnover, jump shot"
+},
+{
+"q": 3,
+"clock": "06:28",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 3,
+"clock": "06:23",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "turnover, bad pass",
+"type": "to",
+"sub": "bad pass"
+},
+{
+"q": 3,
+"clock": "06:23",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 3,
+"clock": "06:10",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "personal foul",
+"type": "foul",
+"sub": "personal foul"
+},
+{
+"q": 3,
+"clock": "06:10",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "06:10",
+"team": "BCP",
+"no": 13,
+"name": "TÜRK B",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "06:03",
+"team": "BCP",
+"no": 57,
+"name": "ÖZTÜRK H",
+"act": "3pt FG from turnover, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [
+"from turnover"
+],
+"shot": "from turnover, jump shot"
+},
+{
+"q": 3,
+"clock": "06:00",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 3,
+"clock": "05:51",
+"team": "ROK",
+"no": null,
+"name": null,
+"act": "held ball",
+"type": "other"
+},
+{
+"q": 3,
+"clock": "05:51",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "turnover, ball handling",
+"type": "to",
+"sub": "ball handling"
+},
+{
+"q": 3,
+"clock": "05:51",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 3,
+"clock": "05:39",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "3pt FG from turnover, jump shot made (7)",
+"score": [
+39,
+51
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [
+"from turnover"
+],
+"shot": "from turnover, jump shot"
+},
+{
+"q": 3,
+"clock": "05:39",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 3,
+"clock": "05:11",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "2pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "05:09",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 3,
+"clock": "04:51",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "3pt FG, jump shot made (10)",
+"score": [
+39,
+54
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "04:51",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 3,
+"clock": "04:33",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "2pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "04:31",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 3,
+"clock": "04:29",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "2pt FG fast break in the paint, jump shot made (12)",
+"score": [
+39,
+56
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"fast break",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "04:29",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 3,
+"clock": "04:15",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "04:11",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 3,
+"clock": "04:10",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "2pt FG fast break in the paint, jump shot made (14)",
+"score": [
+39,
+58
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"fast break",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "04:10",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 3,
+"clock": "04:07",
+"team": "BCP",
+"no": null,
+"name": null,
+"act": "team timeout",
+"type": "timeout"
+},
+{
+"q": 3,
+"clock": "04:07",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "04:07",
+"team": "BCP",
+"no": 6,
+"name": "KÖPRÜLÜ İ",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "04:07",
+"team": "BCP",
+"no": 57,
+"name": "ÖZTÜRK H",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "04:07",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "04:07",
+"team": "BCP",
+"no": 10,
+"name": "İŞLER E",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "04:07",
+"team": "BCP",
+"no": 48,
+"name": "KIŞLA B",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "04:07",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "04:07",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "03:56",
+"team": "BCP",
+"no": 10,
+"name": "İŞLER E",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "03:56",
+"team": "ROK",
+"no": null,
+"name": null,
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 3,
+"clock": "03:41",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "2pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "03:37",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 3,
+"clock": "03:36",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "2pt FG 2nd chance, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"2nd chance"
+],
+"shot": "2nd chance, jump shot"
+},
+{
+"q": 3,
+"clock": "03:32",
+"team": "BCP",
+"no": 13,
+"name": "TÜRK B",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 3,
+"clock": "03:23",
+"team": "BCP",
+"no": 13,
+"name": "TÜRK B",
+"act": "2pt FG in the paint, layup made (2)",
+"score": [
+41,
+58
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "layup"
+},
+{
+"q": 3,
+"clock": "03:23",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 3,
+"clock": "03:04",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "turnover, ball handling",
+"type": "to",
+"sub": "ball handling"
+},
+{
+"q": 3,
+"clock": "03:04",
+"team": "ROK",
+"no": 98,
+"name": "SAVAŞ M",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "03:04",
+"team": "ROK",
+"no": 18,
+"name": "KERİMOĞLU S",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "02:49",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "personal foul",
+"type": "foul",
+"sub": "personal foul"
+},
+{
+"q": 3,
+"clock": "02:40",
+"team": "BCP",
+"no": 10,
+"name": "İŞLER E",
+"act": "3pt FG from turnover, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [
+"from turnover"
+],
+"shot": "from turnover, jump shot"
+},
+{
+"q": 3,
+"clock": "02:37",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 3,
+"clock": "02:28",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG, jump shot made (20)",
+"score": [
+41,
+61
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "02:28",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 3,
+"clock": "02:20",
+"team": "ROK",
+"no": 18,
+"name": "KERİMOĞLU S",
+"act": "personal foul",
+"type": "foul",
+"sub": "personal foul"
+},
+{
+"q": 3,
+"clock": "02:20",
+"team": "BCP",
+"no": 10,
+"name": "İŞLER E",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "02:20",
+"team": "BCP",
+"no": 57,
+"name": "ÖZTÜRK H",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "02:20",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 3,
+"clock": "02:20",
+"team": "ROK",
+"no": 9,
+"name": "AKDOĞAN A",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 3,
+"clock": "02:20",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "free throw 1 of 2 made (11)",
+"score": [
+42,
+61
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 3,
+"clock": "02:20",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "free throw 2 of 2 made (12)",
+"score": [
+43,
+61
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 3,
+"clock": "02:15",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "2pt FG in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "02:10",
+"team": "ROK",
+"no": null,
+"name": null,
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 3,
+"clock": "02:06",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG 2nd chance, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [
+"2nd chance"
+],
+"shot": "2nd chance, jump shot"
+},
+{
+"q": 3,
+"clock": "02:03",
+"team": "BCP",
+"no": 48,
+"name": "KIŞLA B",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 3,
+"clock": "02:00",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "2pt FG fast break in the paint, driving layup made (14)",
+"score": [
+45,
+61
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"fast break",
+"in the paint"
+],
+"shot": "driving layup"
+},
+{
+"q": 3,
+"clock": "02:00",
+"team": "BCP",
+"no": 48,
+"name": "KIŞLA B",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 3,
+"clock": "01:59",
+"team": "ROK",
+"no": 9,
+"name": "AKDOĞAN A",
+"act": "personal foul (shooting)",
+"type": "foul",
+"sub": "personal foul (shooting)"
+},
+{
+"q": 3,
+"clock": "01:59",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "free throw 1 of 1 made (15)",
+"score": [
+46,
+61
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 3,
+"clock": "01:41",
+"team": "ROK",
+"no": 18,
+"name": "KERİMOĞLU S",
+"act": "2pt FG, jump shot made (4)",
+"score": [
+46,
+63
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "01:41",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 3,
+"clock": "01:27",
+"team": "BCP",
+"no": 13,
+"name": "TÜRK B",
+"act": "2pt FG, jump shot made (4)",
+"score": [
+48,
+63
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "01:27",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 3,
+"clock": "01:11",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "2pt FG in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "01:08",
+"team": "ROK",
+"no": 9,
+"name": "AKDOĞAN A",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 3,
+"clock": "01:05",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG 2nd chance, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [
+"2nd chance"
+],
+"shot": "2nd chance, jump shot"
+},
+{
+"q": 3,
+"clock": "01:03",
+"team": "ROK",
+"no": 18,
+"name": "KERİMOĞLU S",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 3,
+"clock": "00:53",
+"team": "ROK",
+"no": 18,
+"name": "KERİMOĞLU S",
+"act": "2pt FG 2nd chance in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "00:53",
+"team": "BCP",
+"no": 48,
+"name": "KIŞLA B",
+"act": "block",
+"type": "blk"
+},
+{
+"q": 3,
+"clock": "00:53",
+"team": "ROK",
+"no": null,
+"name": null,
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 3,
+"clock": "00:47",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG 2nd chance, jump shot made (23)",
+"score": [
+48,
+66
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [
+"2nd chance"
+],
+"shot": "2nd chance, jump shot"
+},
+{
+"q": 3,
+"clock": "00:47",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 3,
+"clock": "00:28",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 3,
+"clock": "00:26",
+"team": "BCP",
+"no": 13,
+"name": "TÜRK B",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 3,
+"clock": "00:22",
+"team": "BCP",
+"no": 13,
+"name": "TÜRK B",
+"act": "turnover, bad pass",
+"type": "to",
+"sub": "bad pass"
+},
+{
+"q": 3,
+"clock": "00:22",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 3,
+"clock": "00:02",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG from turnover, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [
+"from turnover"
+],
+"shot": "from turnover, jump shot"
+},
+{
+"q": 3,
+"clock": "00:00",
+"team": "BCP",
+"no": 48,
+"name": "KIŞLA B",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 4,
+"clock": "10:00",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 4,
+"clock": "10:00",
+"team": "BCP",
+"no": 13,
+"name": "TÜRK B",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 4,
+"clock": "10:00",
+"team": "BCP",
+"no": 48,
+"name": "KIŞLA B",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 4,
+"clock": "10:00",
+"team": "BCP",
+"no": 57,
+"name": "ÖZTÜRK H",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 4,
+"clock": "10:00",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 4,
+"clock": "10:00",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 4,
+"clock": "10:00",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 4,
+"clock": "10:00",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 4,
+"clock": "10:00",
+"team": "ROK",
+"no": 5,
+"name": "ÇİMEN A",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 4,
+"clock": "10:00",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 4,
+"clock": "10:00",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 4,
+"clock": "10:00",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 4,
+"clock": "09:49",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "2pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "09:47",
+"team": "ROK",
+"no": 18,
+"name": "KERİMOĞLU S",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 4,
+"clock": "09:38",
+"team": "ROK",
+"no": 9,
+"name": "AKDOĞAN A",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "09:36",
+"team": "ROK",
+"no": 18,
+"name": "KERİMOĞLU S",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 4,
+"clock": "09:35",
+"team": "ROK",
+"no": 18,
+"name": "KERİMOĞLU S",
+"act": "turnover, traveling",
+"type": "to",
+"sub": "traveling"
+},
+{
+"q": 4,
+"clock": "09:27",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "3pt FG from turnover, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [
+"from turnover"
+],
+"shot": "from turnover, jump shot"
+},
+{
+"q": 4,
+"clock": "09:27",
+"team": "ROK",
+"no": 9,
+"name": "AKDOĞAN A",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 4,
+"clock": "09:27",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "09:27",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 4,
+"clock": "09:08",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "personal foul",
+"type": "foul",
+"sub": "personal foul"
+},
+{
+"q": 4,
+"clock": "08:43",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "2pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "08:43",
+"team": "ROK",
+"no": 18,
+"name": "KERİMOĞLU S",
+"act": "block",
+"type": "blk"
+},
+{
+"q": 4,
+"clock": "08:36",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 4,
+"clock": "08:35",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "3pt FG 2nd chance, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [
+"2nd chance"
+],
+"shot": "2nd chance, jump shot"
+},
+{
+"q": 4,
+"clock": "08:32",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 4,
+"clock": "08:32",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "2pt FG 2nd chance in the paint, tip-in layup made (7)",
+"score": [
+50,
+66
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"in the paint"
+],
+"shot": "tip-in layup"
+},
+{
+"q": 4,
+"clock": "08:15",
+"team": "ROK",
+"no": 9,
+"name": "AKDOĞAN A",
+"act": "2pt FG in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "08:13",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 4,
+"clock": "08:13",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "2pt FG 2nd chance in the paint, tip-in layup made (8)",
+"score": [
+50,
+68
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"in the paint"
+],
+"shot": "tip-in layup"
+},
+{
+"q": 4,
+"clock": "08:08",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "2pt FG fast break in the paint, driving layup made (17)",
+"score": [
+52,
+68
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"fast break",
+"in the paint"
+],
+"shot": "driving layup"
+},
+{
+"q": 4,
+"clock": "08:08",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 4,
+"clock": "07:45",
+"team": "ROK",
+"no": 9,
+"name": "AKDOĞAN A",
+"act": "3pt FG, jump shot made (3)",
+"score": [
+52,
+71
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "07:45",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 4,
+"clock": "07:41",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "turnover, bad pass",
+"type": "to",
+"sub": "bad pass"
+},
+{
+"q": 4,
+"clock": "07:41",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 4,
+"clock": "07:35",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "3pt FG from turnover, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [
+"from turnover"
+],
+"shot": "from turnover, jump shot"
+},
+{
+"q": 4,
+"clock": "07:30",
+"team": "BCP",
+"no": null,
+"name": null,
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 4,
+"clock": "07:29",
+"team": "BCP",
+"no": 5,
+"name": "ARKIN E",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 4,
+"clock": "07:29",
+"team": "BCP",
+"no": 17,
+"name": "MAY A",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 4,
+"clock": "07:29",
+"team": "BCP",
+"no": 13,
+"name": "TÜRK B",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 4,
+"clock": "07:29",
+"team": "BCP",
+"no": 57,
+"name": "ÖZTÜRK H",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 4,
+"clock": "07:16",
+"team": "BCP",
+"no": 13,
+"name": "TÜRK B",
+"act": "2pt FG in the paint, reverse layup made (6)",
+"score": [
+54,
+71
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "reverse layup"
+},
+{
+"q": 4,
+"clock": "07:16",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 4,
+"clock": "06:59",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "turnover, bad pass",
+"type": "to",
+"sub": "bad pass"
+},
+{
+"q": 4,
+"clock": "06:59",
+"team": "ROK",
+"no": 90,
+"name": "UZUNLAR T",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 4,
+"clock": "06:59",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 4,
+"clock": "06:50",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "3pt FG from turnover, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [
+"from turnover"
+],
+"shot": "from turnover, jump shot"
+},
+{
+"q": 4,
+"clock": "06:46",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 4,
+"clock": "06:37",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "06:31",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 4,
+"clock": "06:31",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "2pt FG 2nd chance in the paint, tip-in layup made (10)",
+"score": [
+54,
+73
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"in the paint"
+],
+"shot": "tip-in layup"
+},
+{
+"q": 4,
+"clock": "06:30",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "turnover, traveling",
+"type": "to",
+"sub": "traveling"
+},
+{
+"q": 4,
+"clock": "06:30",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 4,
+"clock": "06:30",
+"team": "BCP",
+"no": 10,
+"name": "İŞLER E",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 4,
+"clock": "06:20",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "3pt FG from turnover, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [
+"from turnover"
+],
+"shot": "from turnover, jump shot"
+},
+{
+"q": 4,
+"clock": "06:18",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 4,
+"clock": "06:16",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "2pt FG from turnover 2nd chance in the paint, jump shot made (16)",
+"score": [
+54,
+75
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"from turnover",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "06:06",
+"team": "ROK",
+"no": 9,
+"name": "AKDOĞAN A",
+"act": "personal foul",
+"type": "foul",
+"sub": "personal foul"
+},
+{
+"q": 4,
+"clock": "05:59",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "3pt FG, jump shot made (20)",
+"score": [
+57,
+75
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "05:46",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "2pt FG in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "05:42",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 4,
+"clock": "05:42",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "2pt FG 2nd chance in the paint, tip-in layup made (18)",
+"score": [
+57,
+77
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"in the paint"
+],
+"shot": "tip-in layup"
+},
+{
+"q": 4,
+"clock": "05:38",
+"team": "BCP",
+"no": 10,
+"name": "İŞLER E",
+"act": "turnover, bad pass",
+"type": "to",
+"sub": "bad pass"
+},
+{
+"q": 4,
+"clock": "05:38",
+"team": "ROK",
+"no": 18,
+"name": "KERİMOĞLU S",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 4,
+"clock": "05:38",
+"team": "ROK",
+"no": 13,
+"name": "PULAT H",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 4,
+"clock": "05:30",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "2pt FG from turnover in the paint, driving layup missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"from turnover",
+"in the paint"
+],
+"shot": "driving layup"
+},
+{
+"q": 4,
+"clock": "05:26",
+"team": "BCP",
+"no": 57,
+"name": "ÖZTÜRK H",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 4,
+"clock": "05:15",
+"team": "BCP",
+"no": 57,
+"name": "ÖZTÜRK H",
+"act": "turnover, bad pass",
+"type": "to",
+"sub": "bad pass"
+},
+{
+"q": 4,
+"clock": "05:15",
+"team": "ROK",
+"no": 9,
+"name": "AKDOĞAN A",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 4,
+"clock": "05:10",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "2pt FG fast break from turnover in the paint, driving layup made (2…",
+"score": [
+57,
+79
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"from turnover",
+"fast break",
+"in the paint"
+],
+"shot": "driving layup"
+},
+{
+"q": 4,
+"clock": "05:10",
+"team": "ROK",
+"no": 9,
+"name": "AKDOĞAN A",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 4,
+"clock": "04:50",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "turnover, traveling",
+"type": "to",
+"sub": "traveling"
+},
+{
+"q": 4,
+"clock": "04:50",
+"team": "BCP",
+"no": 57,
+"name": "ÖZTÜRK H",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 4,
+"clock": "04:50",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 4,
+"clock": "04:50",
+"team": "ROK",
+"no": 6,
+"name": "TÜRKYILMAZ Y",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 4,
+"clock": "04:50",
+"team": "ROK",
+"no": 21,
+"name": "KOÇOĞLU Ç",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 4,
+"clock": "04:40",
+"team": "ROK",
+"no": 9,
+"name": "AKDOĞAN A",
+"act": "2pt FG from turnover in the paint, jump shot made (5)",
+"score": [
+57,
+81
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"from turnover",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "04:40",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 4,
+"clock": "04:23",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "2pt FG in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "04:21",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 4,
+"clock": "04:03",
+"team": "ROK",
+"no": 9,
+"name": "AKDOĞAN A",
+"act": "3pt FG, jump shot made (8)",
+"score": [
+57,
+84
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "04:03",
+"team": "ROK",
+"no": 21,
+"name": "KOÇOĞLU Ç",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 4,
+"clock": "03:48",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "2pt FG in the paint, reverse layup made (22)",
+"score": [
+59,
+84
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "reverse layup"
+},
+{
+"q": 4,
+"clock": "03:46",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "personal foul (shooting)",
+"type": "foul",
+"sub": "personal foul (shooting)"
+},
+{
+"q": 4,
+"clock": "03:46",
+"team": "ROK",
+"no": 7,
+"name": "DAYAN K",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 4,
+"clock": "03:46",
+"team": "ROK",
+"no": 97,
+"name": "SOYYİĞİT O",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 4,
+"clock": "03:46",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 4,
+"clock": "03:46",
+"team": "ROK",
+"no": 93,
+"name": "GEÇKO A",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 4,
+"clock": "03:46",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "free throw 1 of 1 made (23)",
+"score": [
+60,
+84
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 4,
+"clock": "03:37",
+"team": "ROK",
+"no": 9,
+"name": "AKDOĞAN A",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "03:34",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 4,
+"clock": "03:30",
+"team": "ROK",
+"no": 13,
+"name": "PULAT H",
+"act": "2pt FG 2nd chance in the paint, jump shot made (2)",
+"score": [
+60,
+86
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"2nd chance",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "03:30",
+"team": "ROK",
+"no": 21,
+"name": "KOÇOĞLU Ç",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 4,
+"clock": "03:16",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "turnover, bad pass",
+"type": "to",
+"sub": "bad pass"
+},
+{
+"q": 4,
+"clock": "03:16",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 4,
+"clock": "03:12",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "personal foul",
+"type": "foul",
+"sub": "personal foul"
+},
+{
+"q": 4,
+"clock": "03:08",
+"team": "BCP",
+"no": null,
+"name": null,
+"act": "team timeout",
+"type": "timeout"
+},
+{
+"q": 4,
+"clock": "03:08",
+"team": "BCP",
+"no": 8,
+"name": "ŞAHIN S",
+"act": "substitution out",
+"type": "sub_out"
+},
+{
+"q": 4,
+"clock": "03:08",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "substitution in",
+"type": "sub_in"
+},
+{
+"q": 4,
+"clock": "02:57",
+"team": "ROK",
+"no": 21,
+"name": "KOÇOĞLU Ç",
+"act": "2pt FG from turnover in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"from turnover",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "02:57",
+"team": "BCP",
+"no": 2,
+"name": "AKTAŞ O",
+"act": "block",
+"type": "blk"
+},
+{
+"q": 4,
+"clock": "02:53",
+"team": "ROK",
+"no": null,
+"name": null,
+"act": "offensive rebound",
+"type": "oreb"
+},
+{
+"q": 4,
+"clock": "02:55",
+"team": "ROK",
+"no": 93,
+"name": "GEÇKO A",
+"act": "turnover, bad pass",
+"type": "to",
+"sub": "bad pass"
+},
+{
+"q": 4,
+"clock": "02:55",
+"team": "BCP",
+"no": 10,
+"name": "İŞLER E",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 4,
+"clock": "02:51",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "2pt FG from turnover in the paint, driving layup missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"from turnover",
+"in the paint"
+],
+"shot": "driving layup"
+},
+{
+"q": 4,
+"clock": "02:49",
+"team": "ROK",
+"no": 93,
+"name": "GEÇKO A",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 4,
+"clock": "02:43",
+"team": "ROK",
+"no": 13,
+"name": "PULAT H",
+"act": "2pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "02:41",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 4,
+"clock": "02:29",
+"team": "ROK",
+"no": 21,
+"name": "KOÇOĞLU Ç",
+"act": "personal foul",
+"type": "foul",
+"sub": "personal foul"
+},
+{
+"q": 4,
+"clock": "02:22",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "3pt FG, jump shot made (9)",
+"score": [
+63,
+86
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "02:22",
+"team": "BCP",
+"no": 10,
+"name": "İŞLER E",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 4,
+"clock": "02:02",
+"team": "ROK",
+"no": 93,
+"name": "GEÇKO A",
+"act": "3pt FG, jump shot made (3)",
+"score": [
+63,
+89
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "02:02",
+"team": "ROK",
+"no": 21,
+"name": "KOÇOĞLU Ç",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 4,
+"clock": "01:36",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "01:33",
+"team": "ROK",
+"no": 9,
+"name": "AKDOĞAN A",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 4,
+"clock": "01:22",
+"team": "ROK",
+"no": 9,
+"name": "AKDOĞAN A",
+"act": "3pt FG, jump shot made (11)",
+"score": [
+63,
+92
+],
+"type": "shot",
+"made": true,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "01:22",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 4,
+"clock": "01:00",
+"team": "BCP",
+"no": 10,
+"name": "İŞLER E",
+"act": "3pt FG, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 3,
+"ctx": [],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "00:57",
+"team": "ROK",
+"no": 93,
+"name": "GEÇKO A",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 4,
+"clock": "00:52",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "2pt FG fast break in the paint, layup made (6)",
+"score": [
+63,
+94
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"fast break",
+"in the paint"
+],
+"shot": "layup"
+},
+{
+"q": 4,
+"clock": "00:52",
+"team": "ROK",
+"no": 21,
+"name": "KOÇOĞLU Ç",
+"act": "assist",
+"type": "ast"
+},
+{
+"q": 4,
+"clock": "00:40",
+"team": "ROK",
+"no": 9,
+"name": "AKDOĞAN A",
+"act": "personal foul",
+"type": "foul",
+"sub": "personal foul"
+},
+{
+"q": 4,
+"clock": "00:40",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "free throw 1 of 2 made (10)",
+"score": [
+64,
+94
+],
+"type": "ft",
+"made": true,
+"pts": 1
+},
+{
+"q": 4,
+"clock": "00:40",
+"team": "BCP",
+"no": 1,
+"name": "BOSTANCI A",
+"act": "free throw 2 of 2 missed",
+"type": "ft",
+"made": false,
+"pts": 1
+},
+{
+"q": 4,
+"clock": "00:40",
+"team": "ROK",
+"no": null,
+"name": null,
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 4,
+"clock": "00:25",
+"team": "ROK",
+"no": 22,
+"name": "ERK N",
+"act": "2pt FG in the paint, jump shot missed",
+"type": "shot",
+"made": false,
+"pts": 2,
+"ctx": [
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "00:22",
+"team": "BCP",
+"no": 10,
+"name": "İŞLER E",
+"act": "defensive rebound",
+"type": "dreb"
+},
+{
+"q": 4,
+"clock": "00:17",
+"team": "BCP",
+"no": 7,
+"name": "İPEK C",
+"act": "turnover, ball handling",
+"type": "to",
+"sub": "ball handling"
+},
+{
+"q": 4,
+"clock": "00:17",
+"team": "ROK",
+"no": 9,
+"name": "AKDOĞAN A",
+"act": "steal",
+"type": "stl"
+},
+{
+"q": 4,
+"clock": "00:11",
+"team": "ROK",
+"no": 93,
+"name": "GEÇKO A",
+"act": "2pt FG fast break from turnover in the paint, jump shot made (5)",
+"score": [
+64,
+96
+],
+"type": "shot",
+"made": true,
+"pts": 2,
+"ctx": [
+"from turnover",
+"fast break",
+"in the paint"
+],
+"shot": "jump shot"
+},
+{
+"q": 4,
+"clock": "00:11",
+"team": "ROK",
+"no": 13,
+"name": "PULAT H",
+"act": "assist",
+"type": "ast"
+}
+],
+"starters": {
+"1": {
+"BCP": [
+[
+"2",
+"AKTAŞ O"
+],
+[
+"5",
+"ARKIN E"
+],
+[
+"7",
+"İPEK C"
+],
+[
+"8",
+"ŞAHIN S"
+],
+[
+"17",
+"MAY A"
+]
+],
+"ROK": [
+[
+"5",
+"ÇİMEN A"
+],
+[
+"6",
+"TÜRKYILMAZ Y"
+],
+[
+"7",
+"DAYAN K"
+],
+[
+"90",
+"UZUNLAR T"
+],
+[
+"98",
+"SAVAŞ M"
+]
+]
+},
+"2": {
+"BCP": [
+[
+"6",
+"KÖPRÜLÜ İ"
+],
+[
+"5",
+"ARKIN E"
+],
+[
+"2",
+"AKTAŞ O"
+],
+[
+"8",
+"ŞAHIN S"
+],
+[
+"17",
+"MAY A"
+]
+],
+"ROK": [
+[
+"97",
+"SOYYİĞİT O"
+],
+[
+"5",
+"ÇİMEN A"
+],
+[
+"18",
+"KERİMOĞLU S"
+],
+[
+"6",
+"TÜRKYILMAZ Y"
+],
+[
+"22",
+"ERK N"
+]
+]
+},
+"3": {
+"BCP": [
+[
+"7",
+"İPEK C"
+],
+[
+"10",
+"İŞLER E"
+],
+[
+"13",
+"TÜRK B"
+],
+[
+"2",
+"AKTAŞ O"
+],
+[
+"1",
+"BOSTANCI A"
+]
+],
+"ROK": [
+[
+"98",
+"SAVAŞ M"
+],
+[
+"93",
+"GEÇKO A"
+],
+[
+"5",
+"ÇİMEN A"
+],
+[
+"22",
+"ERK N"
+],
+[
+"6",
+"TÜRKYILMAZ Y"
+]
+]
+},
+"4": {
+"BCP": [
+[
+"7",
+"İPEK C"
+],
+[
+"13",
+"TÜRK B"
+],
+[
+"1",
+"BOSTANCI A"
+],
+[
+"48",
+"KIŞLA B"
+],
+[
+"57",
+"ÖZTÜRK H"
+]
+],
+"ROK": [
+[
+"90",
+"UZUNLAR T"
+],
+[
+"22",
+"ERK N"
+],
+[
+"5",
+"ÇİMEN A"
+],
+[
+"18",
+"KERİMOĞLU S"
+],
+[
+"9",
+"AKDOĞAN A"
+]
+]
+}
+}
+}

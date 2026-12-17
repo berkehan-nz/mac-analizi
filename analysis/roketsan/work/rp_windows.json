@@ -1,0 +1,188 @@
+[
+ {
+  "id": "r1",
+  "t0": 1729,
+  "t1": 1757,
+  "team": "BIL",
+  "q": 1,
+  "title": "Ribaunttan 4 saniyede sayı",
+  "sub": "1. çeyrek · 15–18 → 17–18",
+  "result": "+2 Cyberpark",
+  "desc": "Savunma ribaundu alınır alınmaz koşu: Roketsan geri dönemeden turnike. Maçta hızlı hücumdan gelen 16 sayının tipik örneği; Cyberpark'ın en verimli silahı.",
+  "notes": [
+   [
+    1737,
+    "UZUNLAR üçlük dener, kaçar."
+   ],
+   [
+    1740,
+    "DERNEK ribaundu alır, ilk pas hemen ileri."
+   ],
+   [
+    1743,
+    "BOSTANCI ortadan hız kesmeden sürer."
+   ],
+   [
+    1745,
+    "Turnike: 17–18. Asist DERNEK."
+   ]
+  ],
+  "clk0": 132,
+  "g": 479
+ },
+ {
+  "id": "r2",
+  "t0": 4756,
+  "t1": 4785,
+  "team": "AB",
+  "q": 3,
+  "title": "Top kaybının bedeli: 13–0 serisinden üçlük",
+  "sub": "3. çeyrek · 39–48 → 39–51",
+  "result": "+3 Roketsan",
+  "desc": "İPEK'in top sürerken kaybı (SAVAŞ çaldı) Roketsan'a yeni bir hücum verdi. Savunma yerine oturdu ama top çevrede döndü ve SOYYİĞİT üçlüğü buldu. Kayıptan gelen 25 sayının biri.",
+  "notes": [
+   [
+    4756,
+    "Kayıptan sonraki Roketsan hücumu; savunma yerleşiyor."
+   ],
+   [
+    4766,
+    "Top çevrede dönüyor, savunma boyalı alanı kapatıyor."
+   ],
+   [
+    4777,
+    "SOYYİĞİT üçlük: 39–51. Asist UZUNLAR."
+   ]
+  ],
+  "clk0": 349,
+  "g": 1461
+ },
+ {
+  "id": "r3",
+  "t0": 4826,
+  "t1": 4855,
+  "team": "AB",
+  "q": 3,
+  "title": "Kaçan şuttan 4 saniyede sayı",
+  "sub": "3. çeyrek · 39–54 → 39–56",
+  "result": "+2 Roketsan",
+  "desc": "İPEK'in orta mesafe şutu kaçtı, ERK ribaundu aldı ve Roketsan dört saniyede karşı potada sayı buldu. Kaçan şutlarımızdan sonraki geçiş savunması maçta 4 hücumda 9 sayıya mal oldu.",
+  "notes": [
+   [
+    4843,
+    "İPEK orta mesafeden şut, kaçar."
+   ],
+   [
+    4845,
+    "ERK savunma ribaundu; Roketsan hemen koşuyor."
+   ],
+   [
+    4847,
+    "SOYYİĞİT hızlı hücumu bitirir: 39–56."
+   ]
+  ],
+  "clk0": 290,
+  "g": 1531
+ },
+ {
+  "id": "r4",
+  "t0": 5729,
+  "t1": 5757,
+  "team": "AB",
+  "q": 4,
+  "title": "İyi savunma, kutulama yok: tip-in",
+  "sub": "4. çeyrek · 57–75 → 57–77",
+  "result": "+2 Roketsan",
+  "desc": "İPEK'in üçlüğünden sonra savunma ilk şutu zorladı (SOYYİĞİT kaçırdı) ama şutu atan oyuncu kendi ribaunduna gidip tip-in yaptı. Roketsan'ın 26 ikinci şans sayısının özeti.",
+  "notes": [
+   [
+    5732,
+    "İPEK üçlük: 57–75."
+   ],
+   [
+    5745,
+    "SOYYİĞİT boyalı alanda şut, kaçar."
+   ],
+   [
+    5748,
+    "Kimse onu kutulamadı; ribauntu kendisi alır."
+   ],
+   [
+    5749,
+    "Tip-in: 57–77."
+   ],
+   [
+    5753,
+    "Ardından İŞLER'in kötü pası: yine kayıp."
+   ]
+  ],
+  "clk0": 362,
+  "g": 2058
+ },
+ {
+  "id": "r5",
+  "t0": 4996,
+  "t1": 5016,
+  "team": "BIL",
+  "q": 3,
+  "title": "1-3-1 işe yarıyor: top kaybı yaptırıldı",
+  "sub": "3. çeyrek · 41–58",
+  "result": "Top kaybı (Roketsan)",
+  "desc": "13–0 serisinden sonra Cyberpark 1-3-1 alan savunmasına geçti. Tepedeki savunmacı topu kenara yönlendirdi, kanat ve orta oyuncu boşluğu kapattı; ÇİMEN top sürerken topu kaybetti.",
+  "notes": [
+   [
+    4997,
+    "TÜRK'ün turnikesinden sonra Cyberpark 1-3-1'e diziliyor."
+   ],
+   [
+    5002,
+    "Tepede bir, serbest atış hizasında üç, dipte bir savunmacı."
+   ],
+   [
+    5006,
+    "Penetrasyon ortadaki savunmacıya çarpıyor."
+   ],
+   [
+    5011,
+    "ÇİMEN topu kaybediyor: savunma kazandı."
+   ]
+  ],
+  "clk0": 199,
+  "g": 1616
+ },
+ {
+  "id": "r6",
+  "t0": 5560,
+  "t1": 5580,
+  "team": "AB",
+  "q": 4,
+  "title": "1-3-1'in açığı: zayıf tarafta açık üçlük",
+  "sub": "4. çeyrek · 52–68 → 52–71",
+  "result": "+3 Roketsan",
+  "desc": "Aynı alan savunmasının zayıf yanı. Top zayıf tarafa döndüğünde dipteki savunmacı iki köşeyi birden kapatamadı, kanat da geç kaydı. DAYAN'ın pasıyla AKDOĞAN üçlüğü attı. Hemen ardından AKTAŞ'ın kötü pası geldi.",
+  "notes": [
+   [
+    5566,
+    "Roketsan yerleşik hücum; Cyberpark 1-3-1."
+   ],
+   [
+    5570,
+    "Üçlü hat serbest atış hizasında, dip oyuncusu potanın önünde."
+   ],
+   [
+    5573,
+    "Köşe ve zayıf kanat boş kalıyor."
+   ],
+   [
+    5575,
+    "AKDOĞAN üçlük: 52–71. Asist DAYAN."
+   ],
+   [
+    5579,
+    "AKTAŞ'ın pası TÜRKYILMAZ'da: yine kayıp."
+   ]
+  ],
+  "clk0": 480,
+  "g": 1935
+ }
+]
