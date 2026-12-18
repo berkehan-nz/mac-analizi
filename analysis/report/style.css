@@ -262,3 +262,12 @@ section.sec, header.hero { scroll-margin-top: 56px; }
   .seg button { padding: 8px 12px; }
 }
 .scroll-hint { display: none; font-size: 12px; color: var(--muted); margin: 6px 2px 0; }
+
+details.gloss { margin-top: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 0 16px; }
+details.gloss summary { cursor: pointer; font-weight: 600; color: var(--bil); min-height: 48px; display: flex; align-items: center; }
+details.gloss[open] { padding-bottom: 14px; }
+.gl { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px 22px; margin: 4px 0 0; }
+.gl dt { font-weight: 700; font-size: 14px; } .gl dd { margin: 2px 0 0; font-size: 13.5px; color: var(--muted); }
+.coach { display: flex; flex-direction: column; gap: 14px; }
+.rg-h { font-size: 21px; margin-top: 18px; display: flex; align-items: center; gap: 10px; }
+.rg-h span { font-family: var(--f-display); background: var(--bil); color: #fff; width: 32px; height: 32px; border-radius: 8px; display: inline-grid; place-items: center; font-size: 19px; flex: none; }

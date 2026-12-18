@@ -8,7 +8,7 @@
   <div class="wrap">
     <span class="brand">Maç Analizi</span>
     <div class="links">
-      <a href="#ozet">Özet</a><a href="#akis">Maç akışı</a><a href="#neden">Neden kaybettik</a><a href="#savunma">Savunma</a><a href="#hucum">Hücum</a><a href="#tekrar">Pozisyon tekrarları</a><a href="#oyuncular">Oyuncular</a><a href="#rakip">Rakip</a><a href="#oneriler">Öneriler</a><a href="#dogrulama">Doğrulama</a><a href="#yontem">Yöntem</a>
+      <a href="#ozet">Özet</a><a href="#akis">Maç akışı</a><a href="#neden">Neden kaybettik</a><a href="#savunma">Savunma</a><a href="#hucum">Hücum</a><a href="#tekrar">Pozisyon tekrarları</a><a href="#oyuncular">Oyuncular</a><a href="#kadro">Kadro ve roller</a><a href="#rakip">Rakip</a><a href="#oneriler">Koçun masası</a><a href="#dogrulama">Doğrulama</a><a href="#yontem">Yöntem</a>
     </div>
   </div>
 </nav>
@@ -26,6 +26,7 @@
     </div>
     <p class="thesis">{{THESIS}}</p>
     <div class="kpis">{{KPIS}}</div>
+    <details class="gloss"><summary>Terimler sözlüğü: raporda geçen ölçüler ne anlatıyor?</summary>{{GLOSS}}</details>
   </div>
 </header>
 
@@ -42,7 +43,7 @@
 <section class="sec" id="neden"><div class="wrap">
   <div class="sec-head"><span class="eyebrow">02 · Neden kaybettik</span><h2>Şutta değil, topa sahip olmada kaybedildi</h2><p>{{WHY_INTRO}}</p></div>
   <div class="grid2">
-    <div class="panel"><h3>Dört faktör</h3><p class="cap">Basketbolda galibiyeti en çok belirleyen dört ölçü. Kırmızı Bilkent, mavi Ankara Barosu.</p><div id="factors"></div></div>
+    <div class="panel"><h3>Maçı belirleyen dört şey</h3><p class="cap">İyi şut atmak, topu kaybetmemek, kaçan şutu geri almak ve faul kazanmak. Basketbolda galibiyeti en çok bu dördü belirler. Kırmızı Bilkent, mavi Ankara Barosu.</p><div id="factors"></div></div>
     <div class="panel"><h3>22 şut farkı nereden geldi?</h3><p class="cap">Ankara Barosu 89, Bilkent 67 şut kullandı. Farkın kaynağı:</p>{{SHOT_GAP}}</div>
   </div>
 </div></section>
@@ -73,24 +74,29 @@
   <div style="margin-top:18px" id="pt-bil"></div>
 </div></section>
 
+<section class="sec" id="kadro"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">07 · Kadro ve roller</span><h2>{{ROT_TITLE}}</h2><p>{{ROT_INTRO}}</p></div>
+  {{ROT_BODY}}
+</div></section>
+
 <section class="sec" id="rakip"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">07 · Rakip</span><h2>Ankara Barosu: neyle kazandı?</h2><p>{{OPP_INTRO}}</p></div>
+  <div class="sec-head"><span class="eyebrow">08 · Rakip</span><h2>Ankara Barosu: neyle kazandı?</h2><p>{{OPP_INTRO}}</p></div>
   {{OPP_BODY}}
   <div style="margin-top:18px" id="pt-ab"></div>
 </div></section>
 
 <section class="sec" id="oneriler"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">08 · Öneriler</span><h2>Bir sonraki maç için yapılacaklar</h2><p>Önem sırasına göre. Her öneri bu maçın verisine dayanıyor ve ölçülebilir bir hedefle eşleşiyor.</p></div>
-  <div class="recs">{{RECS}}</div>
+  <div class="sec-head"><span class="eyebrow">09 · Koçun masası</span><h2>Maç planı, antrenman programı ve niş tespitler</h2><p>Yalnızca bu maçın verisine dayanır. Önce maç günü kuralları, sonra bunları oturtacak antrenman blokları, en sonda ilk bakışta görünmeyen tespitler. Her maddenin ölçülebilir bir hedefi var.</p></div>
+  <div class="coach">{{RECS}}</div>
 </div></section>
 
 <section class="sec" id="dogrulama"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">09 · Doğrulama</span><h2>Video ile resmi istatistik karşılaştırması</h2><p>{{VALID_INTRO}}</p></div>
+  <div class="sec-head"><span class="eyebrow">10 · Doğrulama</span><h2>Video ile resmi istatistik karşılaştırması</h2><p>{{VALID_INTRO}}</p></div>
   <div id="valid"></div>
 </div></section>
 
 <section class="sec" id="yontem"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">10 · Yöntem</span><h2>Bu rapor nasıl üretildi?</h2></div>
+  <div class="sec-head"><span class="eyebrow">11 · Yöntem</span><h2>Bu rapor nasıl üretildi?</h2></div>
   {{METHOD}}
 </div></section>
 </main>

@@ -8,7 +8,7 @@
   <div class="wrap">
     <span class="brand">Maç Analizi</span>
     <div class="links">
-      <a href="#ozet">Özet</a><a href="#akis">Maç akışı</a><a href="#neden">Neden kaybettik</a><a href="#kayip">Top kayıpları</a><a href="#savunma">Savunma</a><a href="#ribaund">Ribaund</a><a href="#hucum">Hücum</a><a href="#rotasyon">Rotasyon</a><a href="#tekrar">Kritik pozisyonlar</a><a href="#oyuncular">Oyuncular</a><a href="#rakip">Rakip</a><a href="#oneriler">Öneriler</a><a href="#dogrulama">Doğrulama</a><a href="#yontem">Yöntem</a>
+      <a href="#ozet">Özet</a><a href="#akis">Maç akışı</a><a href="#neden">Neden kaybettik</a><a href="#kayip">Top kayıpları</a><a href="#savunma">Savunma</a><a href="#ribaund">Ribaund</a><a href="#hucum">Hücum</a><a href="#rotasyon">Rotasyon ve kadro</a><a href="#tekrar">Kritik pozisyonlar</a><a href="#oyuncular">Oyuncular</a><a href="#rakip">Rakip</a><a href="#oneriler">Koçun masası</a><a href="#dogrulama">Doğrulama</a><a href="#yontem">Yöntem</a>
     </div>
   </div>
 </nav>
@@ -26,6 +26,7 @@
     </div>
     <p class="thesis">{{THESIS}}</p>
     <div class="kpis">{{KPIS}}</div>
+    <details class="gloss"><summary>Terimler sözlüğü: raporda geçen ölçüler ne anlatıyor?</summary>{{GLOSS}}</details>
   </div>
 </header>
 
@@ -43,7 +44,7 @@
 <section class="sec" id="neden"><div class="wrap">
   <div class="sec-head"><span class="eyebrow">02 · Neden kaybettik</span><h2>{{WHY_TITLE}}</h2><p>{{WHY_INTRO}}</p></div>
   <div class="grid2">
-    <div class="panel"><h3>Dört faktör</h3><p class="cap">Basketbolda galibiyeti en çok belirleyen dört ölçü. Mavi Cyberpark, yeşil Roketsan.</p><div id="factors"></div></div>
+    <div class="panel"><h3>Maçı belirleyen dört şey</h3><p class="cap">İyi şut atmak, topu kaybetmemek, kaçan şutu geri almak ve faul kazanmak. Basketbolda galibiyeti en çok bu dördü belirler. Mavi Cyberpark, yeşil Roketsan.</p><div id="factors"></div></div>
     <div class="panel"><h3>32 sayılık fark nereden geldi?</h3><p class="cap">Resmi istatistiğin "sayı kaynakları" satırları. Fark neredeyse tamamen iki kalemden çıkıyor.</p>{{GAP}}</div>
   </div>
   {{QUARTERS}}
@@ -68,7 +69,7 @@
   <div class="sec-head"><span class="eyebrow">06 · Hücum ve şut haritası</span><h2>{{OFF_TITLE}}</h2><p>{{OFF_INTRO}}</p></div>
   <div class="grid2">
     <div class="panel"><h3>Şut haritası</h3><p class="cap">Resmi şut çizelgesinden alınan 147 şutun gerçek konumu. Dolu daire isabet, çarpı kaçan şut. Pota yukarıda. Noktaların üzerine gelerek ya da dokunarak ayrıntı görebilirsiniz.</p><div id="shots-ctl" class="heat-tools"></div><div id="shots-board"></div></div>
-    <div class="panel"><h3>Bölge bölge isabet</h3><p class="cap">Aynı şutların bölgelere göre dağılımı. Hücum başına değer için bölgenin "şut başına sayı" sütununa bakın.</p>{{ZONES}}</div>
+    <div class="panel"><h3>Bölge bölge isabet</h3><p class="cap">Aynı şutların bölgelere göre dağılımı. "Şut başına sayı" o bölgeden atılan bir şutun ortalama kaç sayı getirdiğini gösterir (1,00 = her şut 1 sayı).</p>{{ZONES}}</div>
   </div>
   {{OFF_BODY}}
   <div class="grid2" style="margin-top:18px">
@@ -78,7 +79,7 @@
 </div></section>
 
 <section class="sec" id="rotasyon"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">07 · Rotasyon</span><h2>{{ROT_TITLE}}</h2><p>{{ROT_INTRO}}</p></div>
+  <div class="sec-head"><span class="eyebrow">07 · Rotasyon ve kadro</span><h2>{{ROT_TITLE}}</h2><p>{{ROT_INTRO}}</p></div>
   {{ROT_BODY}}
 </div></section>
 
@@ -102,8 +103,8 @@
 </div></section>
 
 <section class="sec" id="oneriler"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">11 · Öneriler</span><h2>Antrenman ve maç planı için yapılacaklar</h2><p>Önem sırasına göre. Her öneri bu maçın verisine dayanıyor ve ölçülebilir bir hedefle eşleşiyor.</p></div>
-  <div class="recs">{{RECS}}</div>
+  <div class="sec-head"><span class="eyebrow">11 · Koçun masası</span><h2>Maç planı, antrenman programı ve niş tespitler</h2><p>Yalnızca bu maçın verisine dayanır. Önce maç günü kuralları, sonra bunları oturtacak antrenman blokları, en sonda ilk bakışta görünmeyen tespitler. Her maddenin ölçülebilir bir hedefi var.</p></div>
+  <div class="coach">{{RECS}}</div>
 </div></section>
 
 <section class="sec" id="dogrulama"><div class="wrap">

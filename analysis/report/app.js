@@ -37,10 +37,10 @@
   if ($('#factors')) {
     const A = D.adv;
     pairedBars($('#factors'), [
-      { label: 'Etkili isabet (eFG%)', note: 'Üçlükler 1,5 kat sayılır', bil: A.BIL.eFG, ab: A.AB.eFG, fmt: pct, better: 'high' },
-      { label: 'Top kaybı oranı', note: 'Hücumların yüzde kaçı top kaybıyla bitti', bil: A.BIL.TOVp, ab: A.AB.TOVp, fmt: pct, better: 'low' },
-      { label: 'Hücum ribaundu oranı', note: 'Kaçan şutların yüzde kaçı geri alındı', bil: A.BIL.OREBp, ab: A.AB.OREBp, fmt: pct, better: 'high' },
-      { label: 'Serbest atış oranı', note: 'Şut başına serbest atış denemesi', bil: A.BIL.FTr, ab: A.AB.FTr, fmt: v => num(v, 2), better: 'high' },
+      { label: 'Şut isabeti', note: 'Üçlük ikilikten değerli olduğu için 1,5 isabet sayılır', bil: A.BIL.eFG, ab: A.AB.eFG, fmt: pct, better: 'high' },
+      { label: 'Top kaybıyla biten hücum', note: 'Hücumların yüzde kaçı şut atılamadan bitti (düşük iyi)', bil: A.BIL.TOVp, ab: A.AB.TOVp, fmt: pct, better: 'low' },
+      { label: 'Kaçan şutu geri alma', note: 'Kendi kaçan şutlarının yüzde kaçını geri aldı', bil: A.BIL.OREBp, ab: A.AB.OREBp, fmt: pct, better: 'high' },
+      { label: 'Faul kazanma', note: '10 şut denemesine düşen serbest atış', bil: A.BIL.FTr, ab: A.AB.FTr, fmt: v => num(10 * v, 1), better: 'high' },
     ]);
   }
 
@@ -105,8 +105,8 @@
 
   // 7. player table
   function ptable(container, rows, team) {
-    const h = `<div class="tbl-wrap"><table class="pt"><thead><tr><th>#</th><th class="l">Oyuncu</th><th>Dk</th><th>Sayı</th><th>Saha</th><th>Üçlük</th><th>SA</th><th>TS%</th><th>Rib</th><th>Ast</th><th>TK</th><th>TÇ</th><th>EFF</th></tr></thead><tbody>` +
-      rows.map(p => `<tr><td class="mono">${p.no}</td><td class="l">${p.name}${p.starter ? ' <span class="muted">·İ5</span>' : ''}</td><td>${p.min}</td><td><b>${p.PTS}</b></td><td>${p.FGM}/${p.FGA}</td><td>${p['3PM']}/${p['3PA']}</td><td>${p.FTM}/${p.FTA}</td><td class="${p.TS >= .5 ? 'ok' : (p.TS < .3 && p.FGA >= 5 ? 'bad' : '')}">${p.FGA + p.FTA ? pct(p.TS) : '–'}</td><td>${p.REB}</td><td>${p.AST}</td><td class="${p.TOV >= 3 ? 'bad' : ''}">${p.TOV}</td><td>${p.STL}</td><td>${p.EFF}</td></tr>`).join('') +
+    const h = `<div class="tbl-wrap"><table class="pt"><thead><tr><th>#</th><th class="l">Oyuncu</th><th>Dk</th><th>Sayı</th><th>Saha</th><th>Üçlük</th><th>SA</th><th>Sayı/şut</th><th>Rib</th><th>Ast</th><th>TK</th><th>TÇ</th><th>EFF</th></tr></thead><tbody>` +
+      rows.map(p => `<tr><td class="mono">${p.no}</td><td class="l">${p.name}${p.starter ? ' <span class="muted">·İ5</span>' : ''}</td><td>${p.min}</td><td><b>${p.PTS}</b></td><td>${p.FGM}/${p.FGA}</td><td>${p['3PM']}/${p['3PA']}</td><td>${p.FTM}/${p.FTA}</td><td class="${p.TS >= .5 ? 'ok' : (p.TS < .3 && p.FGA >= 5 ? 'bad' : '')}">${p.FGA + p.FTA ? num(2 * p.TS, 2) : '–'}</td><td>${p.REB}</td><td>${p.AST}</td><td class="${p.TOV >= 3 ? 'bad' : ''}">${p.TOV}</td><td>${p.STL}</td><td>${p.EFF}</td></tr>`).join('') +
       `</tbody></table></div><p class="scroll-hint">Tabloyu yana kaydırarak tüm sütunları görebilirsiniz →</p>`;
     container.innerHTML = h;
   }
