@@ -87,15 +87,23 @@ function replayPlayer(container, rep) {
   const FPS = 2, N = rep.frames.length;
   const wrap = document.createElement('div'); wrap.className = 'replay'; container.appendChild(wrap);
   wrap.innerHTML = `<div class="rp-grid">
-      <figure class="rp-video"><video playsinline muted preload="auto" src="${clipURL(rep.id)}"></video><figcaption class="cap">Maç videosu · ${rep.sub}</figcaption></figure>
+      <figure class="rp-video"><div class="rp-vbox"><video playsinline muted preload="metadata" poster="clips/${rep.id}.jpg" src="${clipURL(rep.id)}"></video><button class="rp-big" type="button" aria-label="Videoyu oynat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg></button><span class="rp-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>Video · ${Math.round(N / FPS)} sn</span><span class="rp-spin" aria-hidden="true"></span></div><figcaption class="cap">Maç videosu · ${rep.sub}</figcaption></figure>
       <div class="rp-court"><div class="rp-tools"><div class="seg rp-mode" role="group"><button type="button" aria-pressed="true" data-m="2d">2D saha</button><button type="button" aria-pressed="false" data-m="3d">3D saha</button></div><span class="cap rp-hint" hidden>${matchMedia('(pointer: coarse)').matches ? 'İki parmakla döndürün ve yakınlaştırın' : 'Sürükleyerek döndürün, tekerlekle yakınlaştırın'}</span></div><div class="rp-board2d"></div><div class="rp-board3d" hidden></div></div>
     </div>
     <div class="rp-ctrl"><button class="rp-play" type="button" aria-label="Oynat">▶</button><input class="rp-scrub" type="range" min="0" max="${N - 1}" value="0" step="0.01" aria-label="Zaman"><button class="rp-snd" type="button" aria-label="Sesi aç">🔇</button><span class="rp-time mono"></span></div>
     <p class="rp-note"></p>`;
   const video = wrap.querySelector('video'), b2 = wrap.querySelector('.rp-board2d'), b3 = wrap.querySelector('.rp-board3d');
   const btn = wrap.querySelector('.rp-play'), scrub = wrap.querySelector('.rp-scrub'), tm = wrap.querySelector('.rp-time'), cap = wrap.querySelector('.rp-note'), snd = wrap.querySelector('.rp-snd');
-  let videoOK = false; video.addEventListener('loadedmetadata', () => { videoOK = true; });
-  video.addEventListener('error', () => { videoOK = false; wrap.querySelector('.rp-video').classList.add('novideo'); });
+  // Video: iOS/mobil tarayıcılar önceden yüklemez; oynat'a basınca play() her zaman çağrılır, video başlayana kadar animasyon bekler.
+  const fig = wrap.querySelector('.rp-video'); let vErr = false, vOn = false, pendT = null;
+  const vFail = () => { vErr = true; vOn = false; fig.classList.remove('loading'); fig.classList.add('novideo'); };
+  video.addEventListener('error', vFail);
+  video.addEventListener('playing', () => { vOn = true; fig.classList.remove('loading'); });
+  video.addEventListener('waiting', () => { vOn = false; if (playing) fig.classList.add('loading'); });
+  video.addEventListener('pause', () => { vOn = false; });
+  video.addEventListener('loadedmetadata', () => { if (pendT != null) { video.currentTime = pendT; pendT = null; } });
+  const seekV = t => { if (vErr) return; if (video.readyState >= 1) video.currentTime = t; else pendT = t; };
+  wrap.querySelector('.rp-big').addEventListener('click', () => btn.click());
   // ---- 2D board ----
   const s = svgEl(b2, '-14.6 -8.1 29.2 16.2', 'court-svg full');
   fullCourt(el('g', {}, s));
@@ -155,20 +163,20 @@ function replayPlayer(container, rep) {
   }
   function tick(ts) {
     if (!playing) return;
-    if (videoOK && !video.paused) { draw(video.currentTime * FPS); }
-    else { const dt = last ? (ts - last) / 1000 : 0; draw(curF + dt * FPS); }
+    if (!vErr && vOn) draw(video.currentTime * FPS);
+    else if (vErr) { const dt = last ? (ts - last) / 1000 : 0; draw(curF + dt * FPS); }
     last = ts;
-    if (curF >= N - 1 || (videoOK && video.ended)) { playing = false; btn.textContent = '↺'; video.pause(); return; }
+    if (curF >= N - 1 || (!vErr && video.ended)) { playing = false; btn.textContent = '↺'; fig.classList.remove('is-playing', 'loading'); video.pause(); return; }
     requestAnimationFrame(tick);
   }
   btn.addEventListener('click', () => {
-    if (playing) { playing = false; btn.textContent = '▶'; video.pause(); return; }
-    if (curF >= N - 1) { draw(0); if (videoOK) video.currentTime = 0; }
-    playing = true; btn.textContent = '❚❚'; last = 0;
-    if (videoOK) { video.currentTime = curF / FPS; video.play().catch(() => {}); }
+    if (playing) { playing = false; btn.textContent = '▶'; fig.classList.remove('is-playing', 'loading'); video.pause(); return; }
+    if (curF >= N - 1) draw(0);
+    playing = true; btn.textContent = '❚❚'; last = 0; fig.classList.add('is-playing');
+    if (!vErr) { fig.classList.add('loading'); seekV(curF / FPS); const pr = video.play(); if (pr) pr.catch(e => { if (e && e.name !== 'AbortError') { vErr = true; vOn = false; fig.classList.remove('loading'); } }); }
     requestAnimationFrame(tick);
   });
-  scrub.addEventListener('input', () => { const f = +scrub.value; draw(f); if (videoOK) video.currentTime = f / FPS; });
+  scrub.addEventListener('input', () => { const f = +scrub.value; draw(f); seekV(f / FPS); });
   snd.addEventListener('click', () => { video.muted = !video.muted; snd.textContent = video.muted ? '🔇' : '🔊'; snd.setAttribute('aria-label', video.muted ? 'Sesi aç' : 'Sesi kapat'); });
   video.addEventListener('click', () => btn.click());
   draw(0);

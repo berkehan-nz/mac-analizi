@@ -30,7 +30,7 @@ shutil.copy(os.path.join(V, 'package', 'build', 'three.min.js'), os.path.join(ou
 shutil.copy(os.path.join(V, 'package', 'examples', 'js', 'controls', 'OrbitControls.js'), os.path.join(out, 'vendor', 'OrbitControls.js'))
 html = html.replace('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js', 'vendor/three.min.js')
 html = html.replace('https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js', 'vendor/OrbitControls.js')
-for f in glob.glob(os.path.join(R, 'clips', '*.mp4')): shutil.copy(f, os.path.join(out, 'clips'))
+for f in glob.glob(os.path.join(R, 'clips', '*.mp4')) + glob.glob(os.path.join(R, 'clips', '*.jpg')): shutil.copy(f, os.path.join(out, 'clips'))
 assert 'googleapis' not in html and 'cdnjs' not in html and 'jsdelivr' not in html
 title = sys.argv[4] if len(sys.argv) > 4 else 'Ankara Barosu 67–50 Bilkent Cyberpark · Maç Analizi'
 desc = sys.argv[5] if len(sys.argv) > 5 else 'Video ve resmi istatistiğe dayalı maç raporu: maç akışı, savunma tipleri, ısı haritaları, video ile senkron 3D pozisyon tekrarları ve öneriler.'
