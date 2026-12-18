@@ -1,5 +1,8 @@
 """Match 2 narrative (Turkish HTML fragments). Numbers are computed from data files, not typed."""
 import json, os, collections as C
+import sys as _s; _s.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../scripts'))
+from trsfx import sfx
+
 B = os.path.join(os.path.dirname(__file__), '..'); DD = os.path.join(B, 'data')
 L = lambda f: json.load(open(os.path.join(DD, f), encoding='utf-8'))
 off, pa, deep, onc = L('official_stats.json'), L('pbp_analysis.json'), L('deep.json'), L('oncourt.json')
@@ -55,11 +58,11 @@ paint_b = (zpts('BCP', 'Pota dibi') + zpts('BCP', 'Boyalı alan')) / (Z['BCP']['
 ast_b, ast_r = tb['AST'], tr['AST']; fgm_b, fgm_r = tb['2PM'] + tb['3PM'], tr['2PM'] + tr['3PM']
 N = {}
 # ---------- hero ----------
-N['THESIS'] = (f"Cyberpark ilk yarıyı 7 sayı geride kapattı (34–41) ve iki sayılık şutlarda rakipten daha isabetliydi ({pc(tb['2PM']/tb['2PA'])}'e {pc(tr['2PM']/tr['2PA'])}). "
+N['THESIS'] = (f"Cyberpark ilk yarıyı 7 sayı geride kapattı (34–41) ve iki sayılık şutlarda rakipten daha isabetliydi ({sfx(pc(tb['2PM']/tb['2PA']), 'dat')} {pc(tr['2PM']/tr['2PA'])}). "
   f"Maç topa sahip olma savaşında kaybedildi. {tov_b} top kaybı ve rakibe bırakılan {orb_r} hücum ribaundu yüzünden Roketsan'ın {PS['ROK']['poss']} hücumunun {orr['bn']}'si ya bizim top kaybımızla başladı ya da ikinci bir şut hakkıyla uzadı. "
   f"Bu hücumlardan {orr['bp']} sayı geldi, Cyberpark'ın aynı türden {ob['bn']} hücumundan ise {ob['bp']}. İkinci yarıda ribaund tamamen çöktü ve fark 25 sayı daha açıldı (30–55).")
 N['KPIS'] = ''.join([
-  kpi('Top kaybı', tov_b, tov_r, f'▼ {tov_b - tov_r} fark', 'crit', f"Hücumların {pc(tov_b/poss)}'si şutsuz bitti, {stl_r}'si rakibin top çalmasıyla"),
+  kpi('Top kaybı', tov_b, tov_r, f'▼ {tov_b - tov_r} fark', 'crit', f"Hücumların {sfx(pc(tov_b/poss), 'poss')} şutsuz bitti, {sfx(stl_r, 'poss')} rakibin top çalmasıyla"),
   kpi('Hücum ribaundu', orb_b, orb_r, f'▼ {orb_r - orb_b} fark', 'crit', f"Rakip kaçan şutlarının {pc(orb_r/(orb_r+drb_b))}'unu geri aldı"),
   kpi('Şut denemesi', fga_b, fga_r, f'▼ {fga_r - fga_b} eksik', 'warn', 'İlk iki kalemin toplam sonucu'),
   kpi('Üçlük', f"{tb['3PM']}/{tb['3PA']}", f"{tr['3PM']}/{tr['3PA']}", f"▼ {3*(tr['3PM']-tb['3PM'])} sayı", 'crit', f"{pc(tb['3PM']/tb['3PA'])} isabete karşı {pc(tr['3PM']/tr['3PA'])}"),
@@ -115,7 +118,7 @@ who = ''.join(pbar(n, '', v, 9 * 1.15, str(v), 'bil') for n, v in pl if v >= 2) 
 stl = sorted(((RNAMES[r['no']], r['STL']) for r in ROK if r['STL']), key=lambda x: -x[1])
 ipek = [e for e in EV if e['type'] == 'to' and e.get('name') == 'İPEK C']
 N['TO_TITLE'] = f'{tov_b} top kaybı: {stl_r}\'si rakibin top çalmasıyla'
-N['TO_INTRO'] = (f"Cyberpark hücumlarının {pc(tov_b/poss)}'si şut bile atılamadan bitti; Roketsan'da bu oran {pc(tov_r/PS['ROK']['poss'])}. Kayıpların {stl_r}'si canlı top kaybıydı: "
+N['TO_INTRO'] = (f"Cyberpark hücumlarının {sfx(pc(tov_b/poss), 'poss')} şut bile atılamadan bitti; Roketsan'da bu oran {pc(tov_r/PS['ROK']['poss'])}. Kayıpların {stl_r}'si canlı top kaybıydı: "
   "rakip topu çaldı ve çoğunlukla karşı tarafa koştu. Kayıplardan Roketsan 23 sayı buldu (Cyberpark 6).")
 N['TO_BODY'] = ('<div class="grid3">'
   f'<div class="panel"><h3>Kayıp türleri</h3><p class="cap">{tov_b} kaybın türlere göre dağılımı (olay kaydı).</p><div class="pbars">{types}</div>'
@@ -255,15 +258,17 @@ POS = {'G': 'Guard', 'F': 'Forvet', 'C': 'Pivot'}
 ROLE = {7: 'Ana top taşıyıcı ve ilk skorer', 1: 'İkinci oyun kurucu', 2: 'Uzun forvet', 5: 'Pivot', 17: 'Ribaund ve savunma forveti', 8: 'Şutör guard',
         6: 'Savunmacı guard', 10: 'Yedek guard', 13: 'Güçlü forvet, bitirici', 57: 'Yedek kanat', 48: 'Yedek pivot', 99: 'Kanat'}
 BXR = {r['no']: r for r in BCP}
-RRows = [[f'<b>{n}</b> {NAMES[n]}' + (' <span class="muted">·İ5</span>' if BXR[n]['starter'] else ''), f"{POS[RO[n]['pos']]} · {RO[n]['h']}", 2026 - RO[n]['by'], f1(mn(n)), ROLE[n], f"{OCP[n][0]}–{OCP[n][1]}"]
+OUT = {5: 'Sakat, kadro dışı', 57: 'En az 1 ay yok'}  # squad status for the next games
+OUTB = lambda n: f' <span class="bad" style="font-weight:600">· {OUT[n]}</span>' if n in OUT else ''
+RRows = [[f'<b>{n}</b> {NAMES[n]}' + (' <span class="muted">·İ5</span>' if BXR[n]['starter'] else '') + OUTB(n), f"{POS[RO[n]['pos']]} · {RO[n]['h']}", 2026 - RO[n]['by'], f1(mn(n)), ROLE[n], f"{OCP[n][0]}–{OCP[n][1]}"]
          for n in sorted(OCP, key=lambda n: -mn(n))]
 NOPLAY = [n for n in RO if n not in OCP]
 # proposed rotation (from this match only)
-PLAN = [(7, 28, 'İki dinlenme: 2. çeyrek ortası ve 3. çeyrek sonu'), (1, 26, 'İPEK\'in yanında ikinci top taşıyıcı; ilk 5'), (2, 26, 'İki uzundan biri'), (17, 22, 'Faul yönetimiyle; ilk 5'),
-        (6, 20, '4. çeyrekte de sahada'), (5, 16, 'Kısa girişlerle ikinci uzun'), (48, 16, 'İkinci yarıda ribaund için'), (13, 16, 'İki uzunun yanında 3–4 numara'),
-        (8, 10, 'İkinci birim guardı'), (10, 10, 'İkinci birim guardı'), (57, 6, 'Kanat yedeği'), (99, 4, 'Kanat yedeği')]
-assert sum(m for _, m, _ in PLAN) == 200 and sum(m for n, m, _ in PLAN if n in BIGS) == 80
-PRow = [[NAMES[n], f1(mn(n)), f'<b>{m}</b>', why] for n, m, why in PLAN]
+PLAN = [(7, 28, 'Üç planlı dinlenme: 1. çeyrek sonu, 2. çeyrek ortası, 3. çeyrek sonu'), (1, 26, 'İPEK\'in yanında ikinci top taşıyıcı; ilk 5'), (2, 28, 'Üç uzundan biri; ilk 5 ve kapanış'),
+        (48, 26, 'ARKIN\'in yerine ana pivot; ilk 5'), (17, 26, 'Üç uzundan biri; yedekten girer, kapanışta; faul yönetimi şart'), (6, 20, 'İlk 5 ve kapanış; 4. çeyrekte de sahada'),
+        (13, 16, 'İki uzunun yanında 3–4 numara'), (10, 12, 'İkinci birim guardı'), (8, 10, 'İkinci birim guardı'), (99, 8, 'Kanat; acil durumda kısa süreli 4 numara')]
+assert sum(m for _, m, _ in PLAN) == 200 and sum(m for n, m, _ in PLAN if n in BIGS) == 80 and not any(n in OUT for n, _, _ in PLAN)
+PRow = [[NAMES[n], f1(mn(n)), f'<b>{m}</b>', why] for n, m, why in PLAN] + [[NAMES[n], f1(mn(n)), '–', f'<span class="bad">{OUT[n]}</span>'] for n in OUT]
 unit = lambda eb, h, names, cap: f'<div class="panel"><span class="eyebrow">{eb}</span><h3>{h}</h3><p class="mono" style="font-size:13px">{names}</p><p class="cap">{cap}</p></div>'
 pair = lambda a, b: next(p for p in RT['pairs'] if p['pair'] == sorted([a, b]))
 pk, pbk, pim = pair(2, 6), pair(1, 6), pair(7, 17)
@@ -276,13 +281,13 @@ N['ROT_BODY'] = (
   '<div class="panel"><h3>Kadro ve bu maçtaki roller</h3><p class="cap">Mevki, boy ve yaş oyuncu kartlarından (yaş: 2026 eksi doğum yılı). Dakika ve sahadayken skor bu maçın olay kaydından. '
   'Sahadayken skor, oyuncu sahadayken takımın attığı ve yediği sayıdır; beş oyuncunun ortak sonucudur.</p>' +
   tbl(['Oyuncu', 'Mevki · boy', 'Yaş', 'Dk', 'Bu maçtaki rolü', 'Sahadayken skor'], RRows) +
-  f'<p class="cap">Bu maçta oynamayanlar: {", ".join(RO[n]["name"] for n in NOPLAY)}.</p></div>'
+  f'<p class="cap">Bu maçta oynamayanlar: {", ".join(RO[n]["name"] for n in NOPLAY)}. <b>Güncel durum:</b> Ethem ARKIN sakatlandı ve kadro dışı; Hakan ÖZTÜRK en az bir ay yok. İkisi de aşağıdaki öneri planında yer almıyor.</p></div>'
   '<div class="panel" style="margin-top:18px"><h3>Kim ne zaman sahadaydı?</h3><p class="cap">Her çubuk bir oyuncunun sahada kaldığı süre (soldan sağa 40 dakika). En alttaki şerit o anda sahadaki uzun sayısı. Sağdaki rakam toplam dakika.</p>' + GANTT +
   f'<p class="callout">Caner İPEK 1. çeyrekte {f1(ip_rest)} dakika dinlendi, sonra <b>2. çeyreğin başından maç sonuna kadar 30 dakika hiç çıkmadı</b>. 9 top kaybının hepsi bu 30 dakikada geldi. '
   'Ethem ARKIN 2. çeyrekte, İnan KÖPRÜLÜ ve Burak Can KIŞLA 4. çeyrekte hiç oynamadı. 2. çeyreğin büyük bölümü ve 4. çeyrek serileri tek uzunla oynandı (alttaki turuncu ve kırmızı şerit).</p></div>'
   '<div class="grid2" style="margin-top:18px">'
   f'<div class="panel"><span class="eyebrow">Beşlinin yapısı</span><h3>Kaç uzunla oynadık?</h3><p class="cap">Sahada aynı anda kaç uzun vardı ve o dakikalarda skor ne oldu (biz–rakip).</p>{STRUCT}'
-  f'<p class="callout">Fark her çeyrekte aynı yönde, yani bu sadece yorgunluk ya da rakibin rotasyonu değil. Tek uzunla oynarken rakip daha kolay şut buldu ({pc(s1["fgm"] / s1["fga"])} isabet, {s1["3m"]}/{s1["3a"]} üçlük) ve {s1["fb"]} hızlı hücum yakaladı. '
+  f'<p class="callout">2., 3. ve 4. çeyrekte fark aynı yönde (1. çeyrekte iki yapı da yakın: −3 ve −1), yani bu sadece yorgunluk ya da rakibin rotasyonu değil. Tek uzunla oynarken rakip daha kolay şut buldu ({pc(s1["fgm"] / s1["fga"])} isabet, {s1["3m"]}/{s1["3a"]} üçlük) ve {s1["fb"]} hızlı hücum yakaladı. '
   f'Örnek küçük (iki uzunla {s2["dp"]} rakip hücumu), ama yön çok net.</p></div>'
   f'<div class="panel"><span class="eyebrow">Top taşıma</span><h3>İPEK\'in yanında ikinci top taşıyıcı olmalı</h3>{HANDLER}'
   f'<p class="callout">İPEK, BOSTANCI\'yla birlikteyken takım her 10 hücumda {f1(10 * ib["to"] / ib["op"])} top kaybetti; BOSTANCI kenardayken {f1(10 * inb["to"] / inb["op"])}. İPEK\'in kendi 9 kaybının {ito_n}\'sı BOSTANCI kenardayken geldi. '
@@ -291,24 +296,28 @@ N['ROT_BODY'] = (
   tbl(['Beşli', 'Dk', 'Skor', 'Uzun sayısı'], LU) +
   f'<p class="cap">Maça başlayan beşli (3 uzun) {f1(first5["min"])} dakikada {first5["pf"]}–{first5["pa"]} oynadı ve kendi kaçan şutlarının {first5["orb"]}/{first5["orb_ch"]}\'ini geri aldı.</p></div>'
   '<div class="sec-head" style="margin-top:34px"><span class="eyebrow">Önerilen rotasyon</span><h2 style="font-size:24px">Bir sonraki maç için beşliler ve dakikalar</h2>'
-  '<p>Yalnızca bu maçın verisine dayanır. İki kural üzerine kurulu: sahada her an iki uzun, İPEK sahadaysa yanında bir top taşıyıcı daha. Önerilen beşlilerin çoğu bu maçta birlikte hiç oynamadı; ilk maçta denenip ölçülmeli.</p></div>'
+  '<p>Yalnızca bu maçın verisine dayanır. İki kural üzerine kurulu: sahada her an iki uzun, İPEK sahadaysa yanında bir top taşıyıcı daha. '
+  'Ethem ARKIN sakatlandığı ve Hakan ÖZTÜRK en az bir ay olmayacağı için ikisi plana alınmadı. ARKIN\'siz üç uzun kalıyor (AKTAŞ, KIŞLA, MAY): iki uzun kuralı, bu üçünün 80 dakikayı paylaşması demek. '
+  'Önerilen beşlilerin çoğu bu maçta birlikte hiç oynamadı; ilk maçta denenip ölçülmeli.</p></div>'
   '<div class="grid3">' +
-  unit('İlk 5', 'Topu iki kişi taşır, üç uzun', 'BOSTANCI · İPEK · AKTAŞ · MAY · ARKIN',
-       f'ŞAHİN yerine BOSTANCI: bu maçın en iyi asist/kayıp oranı (5\'e 1). Maça başlayan üç uzunlu yapı korunuyor; o beşli kendi kaçan şutlarının {first5["orb"]}/{first5["orb_ch"]}\'ini geri aldı.') +
-  unit('İkinci birim', 'İPEK dinlenirken', 'KÖPRÜLÜ · ŞAHİN/İŞLER · TÜRK · AKTAŞ/MAY · KIŞLA',
-       'Top KÖPRÜLÜ\'de. KIŞLA ile AKTAŞ ya da MAY\'dan biri sahada kalır, böylece iki uzun kuralı bozulmaz. TÜRK iki uzunun yanında 3–4 numarada oynar.') +
+  unit('İlk 5', 'Topu iki kişi taşır, iki uzun', 'BOSTANCI · İPEK · KÖPRÜLÜ · AKTAŞ · KIŞLA',
+       f'ŞAHİN yerine BOSTANCI (bu maçın en iyi asist/kayıp oranı, 5\'e 1), ARKIN\'in yerine KIŞLA. MAY yedeğe geçer: üç uzunun 80 dakikası ancak biri yedekten gelirse tamamlanır, MAY da bu maçta faul yüzünden kenarda kaldı. KÖPRÜLÜ sahadayken rakip en az sayıyı buldu; maçta artıda biten iki ikili bu beşlide: AKTAŞ–KÖPRÜLÜ {pk["pf"]}–{pk["pa"]}, BOSTANCI–KÖPRÜLÜ {pbk["pf"]}–{pbk["pa"]}.') +
+  unit('İkinci birim', 'İPEK dinlenirken', 'BOSTANCI/KÖPRÜLÜ · ŞAHİN/İŞLER · TÜRK · MAY · KIŞLA/AKTAŞ',
+       'Top BOSTANCI ya da KÖPRÜLÜ\'de; ikisinden biri hep sahada. MAY yedekten girer, KIŞLA ya da AKTAŞ\'tan biri sahada kalır; böylece iki uzun kuralı bozulmaz. TÜRK iki uzunun yanında 3–4 numarada oynar.') +
   unit('Kapanış beşlisi', 'Son 5 dakika', 'BOSTANCI · KÖPRÜLÜ · İPEK · AKTAŞ · MAY',
-       f'Maçta artıda ya da başa baş biten ikililerden kuruldu: AKTAŞ–KÖPRÜLÜ {pk["pf"]}–{pk["pa"]}, BOSTANCI–KÖPRÜLÜ {pbk["pf"]}–{pbk["pa"]}, İPEK–MAY {pim["pf"]}–{pim["pa"]}. MAY faul sorunundaysa ARKIN.') +
+       f'Maçta (en az 8 dakika) artıda biten üç ikilinin üçü de bu beşlide: AKTAŞ–KÖPRÜLÜ {pk["pf"]}–{pk["pa"]}, BOSTANCI–KÖPRÜLÜ {pbk["pf"]}–{pbk["pa"]}, İPEK–MAY {pim["pf"]}–{pim["pa"]}. MAY faul sorunundaysa KIŞLA.') +
   '</div><div class="panel" style="margin-top:18px"><h3>Dakika hedefleri</h3><p class="cap">Toplam 200 oyuncu-dakikası. Uzunların toplamı 80 dakika, yani 40 dakikanın her anında iki uzun.</p>' +
   tbl(['Oyuncu', 'Bu maç', 'Hedef', 'Neden'], PRow) +
-  '<p class="callout">Değişiklikleri ikişer ikişer ve planlı pencerelerde yapın: 42 giriş yerine 25–30. Bir giriş en az 4 dakika sürsün. Böylece savunmadaki eşleşmeler ve ribaund görevleri her değişiklikte baştan kurulmaz.</p></div>')
+  '<p class="callout">Değişiklikleri ikişer ikişer ve planlı pencerelerde yapın: 42 giriş yerine 25–30. Bir giriş en az 4 dakika sürsün. Böylece savunmadaki eşleşmeler ve ribaund görevleri her değişiklikte baştan kurulmaz.</p>'
+  '<p class="callout">Uzun rotasyonu üç kişiye indi: birinin faul sorunu iki uzun kuralını bozar. O durumda kısa süreli 4 numarada DERNEK (192 cm) ya da TÜRK (190 cm, 100 kg) oynar ve o dakikalarda kutulama önceliği iki katına çıkar. '
+  'KIŞLA bu maçta 7 dakika oynadı; 26 dakikaya çıkması kondisyon ve faul disiplini ister.</p></div>')
 # ---------- players ----------
 def spt(r):
     fga = r['2PA'] + r['3PA']; return r['PTS'] / (fga + .44 * r['FTA']) if fga + r['FTA'] else 0
 def card(no, badge, bcls, stats, text):
     r = BXR[no]
     st_ = ''.join(f'<div><b>{v}</b><small>{k}</small></div>' for k, v in stats)
-    return (f'<article class="pcard"><div class="top"><span class="no">{no}</span><div><div class="nm">{NAMES[no]}</div><div class="role">{"İlk 5" if r["starter"] else "Yedekten"} · {r["min"]} · {ROLE[no]}</div></div></div>'
+    return (f'<article class="pcard"><div class="top"><span class="no">{no}</span><div><div class="nm">{NAMES[no]}</div><div class="role">{"İlk 5" if r["starter"] else "Yedekten"} · {r["min"]} · {ROLE[no]}{OUTB(no)}</div></div></div>'
             f'<span class="badge {bcls}">{badge}</span><div class="stats">{st_}</div><p>{text}</p></article>')
 O = {int(k.split()[0]): v for k, v in ORP.items()}
 sc = lambda n: f'{OCP[n][0]}–{OCP[n][1]}'
@@ -320,7 +329,7 @@ N['PCARDS'] = ''.join([
    f"1. çeyrekten sonra 30 dakika hiç dinlenmedi ve kayıpların hepsi bu bölümde. BOSTANCI yanındayken {ito_b}, kenardayken {ito_n} kayıp. Hedef: 28 dakika ve yanında hep ikinci bir top taşıyıcı."),
  card(17, 'Sahada en iyi sonuç', 'good', [('Rib', 10), ('H.Rib', 4), ('TÇ', 3), ('Sahada skor', sc(17))],
    f"14 dakikada 10 ribaund ve 3 top çalma. Sahadayken skor {sc(17)}: en az 10 dakika oynayanlar içinde takımın en iyi sonucu. 3. çeyrekte 3. faulünü (biri teknik) alınca kenara alındı ve ikinci yarıda yalnızca 6 dakika oynadı. "
-   "Faul disipliniyle 22 dakikaya çıkmalı."),
+   "Plan: yedekten girip kapanışta sahada, 26 dakika; bunun için faul disiplini şart."),
  card(1, 'Oyun kurucu: 5 asist, 1 kayıp', 'good', [('Sayı', 10), ('Ast', 5), ('Kayıp', 1), ('Sahada skor', sc(1))],
    f"Takımın en iyi asist/kayıp oranı. İPEK'le birlikteyken takım her 10 hücumda {f1(10 * ib['to'] / ib['op'])} top kaybetti; o kenardayken {f1(10 * inb['to'] / inb['op'])}. "
    "1. çeyrekteki 8–0 serisini yöneten oyuncu. Bu maçta yedekten girdi; verilere göre ilk 5 adayı."),
@@ -336,15 +345,15 @@ N['PCARDS'] = ''.join([
    "Buna karşılık 3 top kaybı ve 2/7 saha. 4. çeyrekte hiç oynamadı; o çeyrek 16–30 bitti."),
  card(5, 'Kutulamada örnek', 'good', [('Sayı', 4), ('İkilik', '2/7'), ('Rib', 3), ('Sahada skor', sc(5))],
    f"Sahadayken rakip kaçan şutlarının yalnızca {pc(O[5]['opp_orb'])}'sini geri alabildi: takımın en iyi değeri. İkilikte 2/7 ile pota yakınındaki bitirişler geliştirilmeli. "
-   "Asist yok, top kaybı yok: basit ve güvenli oynadı. 2. çeyrekte hiç oynamadı."),
+   "Asist yok, top kaybı yok: basit ve güvenli oynadı. 2. çeyrekte hiç oynamadı. Sakatlandı ve kadro dışı: kutulamadaki bu katkıyı artık KIŞLA, AKTAŞ ve MAY üstlenmeli."),
  card(8, 'Şut günü değildi: 0/7', 'crit', [('Sayı', 0), ('Üçlük', '0/5'), ('Saha', '0/7'), ('Sahada skor', sc(8))],
    f"İlk 5'te başladı, beş üçlüğün hiçbiri girmedi. Sahadayken hücumlarımızın {pc(O[8]['tov'])}'u top kaybıyla bitti. Kötü şut gününde şut yerine sürüş ve pasla katkı aranabilir. Bu maçın verisine göre ikinci birimde."),
  card(10, 'Dış şut çalışmadı', 'warn', [('Sayı', 0), ('Üçlük', '0/3'), ('Ast', 1), ('Sahada skor', sc(10))],
    "Üç denemenin üçü de üçlük, hiçbiri girmedi. 4. çeyrek serilerinde sahadaydı; o dakikaların çoğunda sahada tek uzun vardı."),
  card(57, 'Top güvenliği', 'warn', [('Sayı', 0), ('Saha', '0/2'), ('Rib', 2), ('Sahada skor', sc(57))],
-   f"12,5 dakikada 2 şut. Sahadayken hücumlarımızın {pc(O[57]['tov'])}'ı top kaybıyla bitti. 13–0 serisindeki beşlideydi; 1. çeyrekteki 8–0 serisinde de sahadaydı."),
+   f"12,5 dakikada 2 şut. Sahadayken hücumlarımızın {pc(O[57]['tov'])}'ı top kaybıyla bitti. 13–0 serisindeki beşlideydi; 1. çeyrekteki 8–0 serisinde de sahadaydı. En az bir ay sahalarda olmayacak."),
  card(48, 'Kısa sürede ribaund ve blok', 'good', [('Rib', 3), ('Blok', 1), ('Ast', 1), ('Sahada skor', sc(48))],
-   "7 dakikada 3 savunma ribaundu ve 1 blok. İkinci yarıda ribaund sorunu büyürken 4. çeyrekte hiç oynamadı: ikinci uzun olarak daha çok süre almalı."),
+   "7 dakikada 3 savunma ribaundu ve 1 blok. İkinci yarıda ribaund sorunu büyürken 4. çeyrekte hiç oynamadı. ARKIN'in yokluğunda ilk 5 pivotu: hedef 26 dakika."),
  card(99, '8–0 serisinin parçası', 'good', [('Rib', 2), ('Ast', 1), ('Dk', '3:31'), ('Sahada skor', sc(99))],
    "1. çeyrek sonundaki 8–0 serisinde iki savunma ribaundu ve hızlı hücum asisti. Sahada olduğu 3,5 dakikada takım başa baş oynadı."),
 ])
@@ -520,16 +529,16 @@ RULES = ''.join([
    ['İPEK sahadaysa BOSTANCI ya da KÖPRÜLÜ da sahada. Baskıda topu ilk alan guard olur, İPEK sürüşe kanattan başlar.', 'Sürüş başladığında köşe ve dip çizgisinde bir oyuncu hazır bekler ("son pas" kuralı).',
     'Top durunca pivot yap, sürmeye devam etme: 13 kayıp top sürerken (top kontrolü ve adım) geldi.', '24 saniye: saatte 8 saniye kala herkesin bildiği hazır bir son hücum seti (bu maçta 3 ihlal).'],
    ['Top kaybı ≤ 15', 'Rakibe top çalma ≤ 8']),
- rec(2, 'Sahada her an iki uzun', f"İki uzunla oynanan {f1(mB)} dakikada skor {s2['pf']}–{s2['pa']}, tek uzunla ya da uzunsuz {f1(mS)} dakikada {s1['pf']}–{s1['pa']}. Fark dört çeyreğin dördünde de aynı yönde.",
-   ['ARKIN, KIŞLA, AKTAŞ ve MAY\'dan ikisi her an sahada. Bir uzun çıkarken yerine uzun girer.', 'İlk yarıda 2. faulünü alan uzun 3–4 dakika dinlenir; yerine giren uzun önceden ısınmış olur.',
-    'KIŞLA dördüncü çeyrek planında: bu maçta 4. çeyrekte hiç oynamadı.'],
+ rec(2, 'Sahada her an iki uzun', f"İki uzunla oynanan {f1(mB)} dakikada skor {s2['pf']}–{s2['pa']}, tek uzunla ya da uzunsuz {f1(mS)} dakikada {s1['pf']}–{s1['pa']}. Fark 2., 3. ve 4. çeyrekte aynı yönde.",
+   ['ARKIN sakat olduğu için uzun rotasyonu üç kişi: KIŞLA, AKTAŞ ve MAY\'dan ikisi her an sahada. Bir uzun çıkarken yerine uzun girer.', 'İlk yarıda 2. faulünü alan uzun 3–4 dakika dinlenir; yerine giren uzun önceden ısınmış olur.',
+    'KIŞLA ana pivot: bu maçta 7 dakika oynadı ve 4. çeyrekte hiç girmedi; hedef 26 dakika.', 'Faul sorunu çıkarsa kısa süreli 4 numara: DERNEK (192 cm) ya da TÜRK (190 cm, 100 kg).'],
    ['Tek uzunla oynanan süre ≤ 5 dk', 'Rakip hücum ribaundu ≤ %35']),
  rec(3, 'İPEK\'in dakikasını yönet', f"İPEK 2. çeyrek başından maç sonuna kadar 30 dakika hiç çıkmadı. Kayıpları çeyrek çeyrek {tq[1]}, {tq[2]}, {tq[3]}, {tq[4]}.",
-   ['İki planlı dinlenme: 2. çeyreğin ortasında 3 dakika, 3. çeyreğin son 2 dakikası.', 'Dinlenirken top KÖPRÜLÜ ya da BOSTANCI\'da; hücum sade (pick-and-roll ve köşe).', 'Maçın son 8 dakikasında taze olması için 4. çeyreğe dinlenmiş girer.'],
+   ['Üç planlı dinlenme, toplam 12 dakika: 1. çeyreğin son 5 dakikası (bu maçta da 6,5 dakika dinlendi), 2. çeyreğin ortasında 3 dakika, 3. çeyreğin son 4 dakikası.', 'Dinlenirken top KÖPRÜLÜ ya da BOSTANCI\'da; hücum sade (pick-and-roll ve köşe).', 'Maçın son 8 dakikasında taze olması için 4. çeyreğe dinlenmiş girer.'],
    ['İPEK ≤ 28 dk', 'İPEK\'in kaybı ≤ 4']),
  REC3,
- rec(5, 'Herkes kutular', f"Roketsan kaçan şutlarının {pc(orb_r/(orb_r+drb_b))}'unu geri aldı (ikinci yarıda {pc(orb_h[2])}) ve 26 ikinci şans sayısı buldu. En çok hücum ribaundu alan oyuncusu Kaan DAYAN bir oyun kurucu.",
-   ['Şut çıkınca "önce temas, sonra top": her oyuncu adamını bulup kutular.', 'Guardlar da kutular: rakibin oyun kurucusu dışarıdan ribaunda koşuyor.', 'Ribaundu alan ilk pası kenara verir, hızlı hücuma geçilir.'],
+ rec(5, 'Herkes kutular', f"Roketsan kaçan şutlarının {pc(orb_r/(orb_r+drb_b))}'unu geri aldı (ikinci yarıda {pc(orb_h[2])}) ve 26 ikinci şans sayısı buldu. En çok hücum ribaundu alan oyuncusu Kaan DAYAN bir oyun kurucu. Takımın en iyi kutulama değerine sahip ARKIN (o sahadayken rakip kaçan şutlarının yalnızca {pc(O[5]['opp_orb'])}'sini geri aldı) sakat.",
+   ['Şut çıkınca "önce temas, sonra top": her oyuncu adamını bulup kutular.', 'ARKIN\'in görevi isimle dağıtılır: KIŞLA rakibin pivotunu, AKTAŞ ve MAY ribaunda gelen forvetleri kutular.', 'Guardlar da kutular: rakibin oyun kurucusu dışarıdan ribaunda koşuyor.', 'Ribaundu alan ilk pası kenara verir, hızlı hücuma geçilir.'],
    ['Rakip hücum ribaundu ≤ %30', 'İkinci şans sayısı ≤ 12']),
  rec(6, 'Hızlı çık, pota yakınında bitir', f"Hızlı hücumda 7 şutun 7'si girdi. Boyalı alandaki şut ortalama {f1(paint_b,2)} sayı getirdi, üçlük denemesi {f1(3*tb['3PM']/tb['3PA'],2)}.",
    ['Savunma ribaundu alındığında ilk 5 saniyede hızlı çıkış.', 'Yerleşik hücumda önce potaya yüklenme; üçlük, sürüşten dışarı gelen pasla atılır.', 'Zorlama orta mesafe şutunu azaltma (4/12).'],
@@ -546,7 +555,7 @@ DRL = [
  (1, 'Geri dönüş savunması', 'Şut çıkınca iki oyuncu hemen geri koşar. 3\'e 2 ve 2\'ye 1 devamlı tekrar.', 10, '10 tekrarda en fazla 2 kolay sayı', f'Kaçan şut sonrası geri dönüşte {sum(x["pts"] for x in LOG if x["k"] == "tr")} sayı'),
  (2, '1-3-1 rotasyonu', 'Önce 5\'e 0 gölge, sonra 5\'e 4. Top köşeye gidince dip oyuncusu köşeye, aynı kanat aşağı, zayıf kanat potaya.', 15, 'Köşe 2 saniye içinde kapanıyor; 10 hücumda 0 açık köşe üçlüğü', '1-3-1\'de rakip 5 üçlükte 3 isabet buldu'),
  (2, 'Adam adama ve kutulama', '5\'e 5 yarım saha. Savunma hücumu ancak ribaundla bitirirse sayılır.', 15, 'Rakip hücum ribaundu ≤ %30', f'Adam adamada {ms.get("n", 0)} hücumda {ms.get("oreb", 0)} hücum ribaundu'),
- (2, 'İki uzunlu beşliler', 'Önerilen ilk 5 ile ikinci birim karşılıklı kontrollü oyun; değişiklikler ikişer ikişer.', 20, 'Her birim 10 hücumda en fazla 2 kayıp', f"İki uzunla {s2['pf']}–{s2['pa']}"),
+ (2, 'İki uzunlu beşliler', 'Önerilen ilk 5 ve kapanış beşlisi sırayla, kalan oyunculara karşı 5\'e 5 kontrollü oyun; değişiklikler ikişer ikişer. Üç uzun iki takıma yetmediği için karşı takımda TÜRK ve DERNEK içeride oynar; bu onları acil 4 numara görevine de hazırlar.', 20, 'Her birim 10 hücumda en fazla 2 kayıp', f"İki uzunla {s2['pf']}–{s2['pa']}"),
  (2, 'Oyun sonu senaryosu', '6–0 geride, moladan sonra 2 dakika. İlk hücum çizilmiş set; savunmada 1-3-1 bloğu.', 10, '5 denemede en az 3 sayılı hücum', 'Moladan sonra 0–10'),
 ]
 def drill(d): return (f'<div class="panel"><span class="eyebrow">{d[0]}. antrenman · {d[3]} dk</span><h3>{d[1]}</h3><p class="cap">{d[2]}</p>'
@@ -559,7 +568,8 @@ NICHE = [
  ('Rakibin ribaundcusu', 'Hücum ribaundu dışarıdan geldi', 'Roketsan\'ın en çok hücum ribaundu alanı (Kaan DAYAN, 5) 6 asistli oyun kurucusu. Pota altını kapatmak yetmiyor; şut çıkınca guardların da kutulaması gerekiyor.'),
  ('Zincirleme etki', 'Ribaund kaybı hızlı hücumu da öldürdü', 'Hızlı hücumda 7/7 ile en verimli silahımızdı ama yalnızca 7 deneme. Savunma ribaundunu alamayınca hızlı çıkış da olmuyor: kutulama hem savunmayı hem hücumu düzeltir.'),
 ]
-N['RECS'] = ('<h3 class="rg-h"><span>A</span>Maç planı: sahaya çıkmadan önce 7 kural</h3><div class="recs">' + RULES + '</div>'
+N['RECS'] = ('<p class="callout"><b>Kadro durumu:</b> Ethem ARKIN sakatlandı ve kadro dışı; Hakan ÖZTÜRK en az bir ay yok. Bu bölümdeki bütün plan ve öneriler bu iki oyuncu olmadan kuruldu.</p>'
+  '<h3 class="rg-h"><span>A</span>Maç planı: sahaya çıkmadan önce 7 kural</h3><div class="recs">' + RULES + '</div>'
   '<h3 class="rg-h"><span>B</span>Antrenman planı: önümüzdeki iki hafta</h3><p class="muted">Haftada iki antrenman varsayımıyla. Her blok bu maçta görülen bir soruna karşılık geliyor ve ölçülebilir bir başarı ölçütü var.</p>'
   f'<h3 style="font-size:17px">1. antrenman: top güvenliği ve kutulama ({sum(d[3] for d in DRL if d[0] == 1)} dk)</h3><div class="grid3">' + ''.join(drill(d) for d in DRL if d[0] == 1) + '</div>'
   f'<h3 style="font-size:17px">2. antrenman: savunma sistemi ve beşliler ({sum(d[3] for d in DRL if d[0] == 2)} dk)</h3><div class="grid2">' + ''.join(drill(d) for d in DRL if d[0] == 2) + '</div>'
@@ -574,7 +584,7 @@ N['GLOSS'] = '<dl class="gl">' + ''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' 
  ('Sayı/şut', 'Oyuncunun her şut denemesinin ortalama kaç sayı getirdiği. Serbest atışlar da hesaba katılır (iki serbest atış yaklaşık bir şut sayılır). 1,00 ve üstü iyi.'),
  ('EFF', 'FIBA\'nın resmi verimlilik puanı: sayı + ribaund + asist + top çalma + blok, eksi kaçan şutlar ve top kaybı.'),
  ('Sahadayken skor', 'Oyuncu sahadayken takımın attığı ve yediği sayı. Farkı +/− olarak da bilinir. Beş oyuncunun ortak sonucudur.'),
- ('Beşli ve uzun', 'Beşli: aynı anda sahada olan beş oyuncu. Uzun: bu raporda pivotlar ve 193 cm ve üstü forvetler (ARKIN, KIŞLA, AKTAŞ, MAY).'),
+ ('Beşli ve uzun', 'Beşli: aynı anda sahada olan beş oyuncu. Uzun: bu raporda pivotlar ve 193 cm ve üstü forvetler (ARKIN, KIŞLA, AKTAŞ, MAY). ARKIN şu an sakat.'),
  ('1-3-1 ve adam adama', 'Adam adama: her savunmacı bir rakibi tutar. 1-3-1: savunmacılar bölge tutar; biri tepede, üçü serbest atış çizgisi hizasında, biri potada.'),
  ('Geçiş ve hızlı hücum', 'Top el değiştirdikten sonra savunma yerleşmeden geçen ilk saniyeler. Hızlı hücum bu sırada atılan sayıdır.'),
  ('Seri', 'Bir takımın arka arkaya, rakip sayı atmadan bulduğu sayılar (örneğin 13–0).')]) + '</dl>'

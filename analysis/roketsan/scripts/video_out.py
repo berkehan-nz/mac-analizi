@@ -1,5 +1,7 @@
 """Collect video-derived outputs for the report -> data/video_out.json"""
 import sys, os, json, numpy as np
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../scripts'))
+from trsfx import sfx
 sys.path.insert(0, os.path.dirname(__file__))
 from scipy.ndimage import gaussian_filter
 from scipy.spatial import ConvexHull
@@ -61,7 +63,7 @@ paint = lambda d, l: d < 5.8 and abs(l) < 2.45
 three = lambda d, l: np.hypot(d - 1.575, l) > 6.75 or abs(l) > 6.6
 hn = {}
 for key, txt in (('BIL_off', 'Cyberpark hücumda'), ('AB_off', 'Roketsan hücumda'), ('BIL_def', 'Cyberpark savunmada'), ('AB_def', 'Roketsan savunmada')):
-    g = out['heat'][key]; hn[key] = f"{txt}: oyuncu konumlarının %{100*share(g, paint):.0f}'i boyalı alanda, %{100*share(g, three):.0f}'i üçlük çizgisinin dışında ({g['n']} konum ölçümü)."
+    g = out['heat'][key]; hn[key] = f"{txt}: oyuncu konumlarının {sfx('%' + f'{100*share(g, paint):.0f}', 'poss')} boyalı alanda, {sfx('%' + f'{100*share(g, three):.0f}', 'poss')} üçlük çizgisinin dışında ({g['n']} konum ölçümü)."
 out['heatNotes'] = hn
 out['_counts'] = {k: len(v[0]) for k, v in pool.items()} | {'stack_frames_pts': len(stackD)}
 json.dump(out, open(os.path.join(M, 'data', 'video_out.json'), 'w'), ensure_ascii=False)
