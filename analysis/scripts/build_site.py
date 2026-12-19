@@ -3,7 +3,7 @@ import os, re, sys, shutil, glob
 B = os.path.join(os.path.dirname(__file__), '..'); V = os.path.join(B, 'vendor')
 out, base = sys.argv[1], sys.argv[2].rstrip('/') + '/'
 R = sys.argv[3] if len(sys.argv) > 3 else os.path.join(B, 'report')
-# clean only this report's own files, so reports in sub-folders (e.g. docs/cyberpark-roketsan) survive a rebuild of docs/
+# yalnızca bu raporun kendi dosyaları temizlenir; alt klasörlerdeki diğer raporlar korunur
 for n in ('index.html', 'clips', 'vendor', 'fonts', 'robots.txt', '.nojekyll'):
     f = os.path.join(out, n)
     if os.path.isdir(f): shutil.rmtree(f)
@@ -26,11 +26,15 @@ for pkg, fam, weights in [('fontsource-barlow-condensed-5.0.13', 'Barlow Condens
             faces.append(f"@font-face{{font-family:'{fam}';font-style:normal;font-weight:{w};font-display:swap;src:url(fonts/{fn}) format('woff2');unicode-range:{ur};}}")
 html = re.sub(r'<link rel="preconnect"[^>]*>\s*', '', html)
 html = re.sub(r'<link rel="stylesheet" href="https://fonts\.googleapis\.com[^>]*>', '<style>' + ''.join(faces) + '</style>', html)
-shutil.copy(os.path.join(V, 'package', 'build', 'three.min.js'), os.path.join(out, 'vendor', 'three.min.js'))
-shutil.copy(os.path.join(V, 'package', 'examples', 'js', 'controls', 'OrbitControls.js'), os.path.join(out, 'vendor', 'OrbitControls.js'))
+if 'three.min.js' in html:  # 3D kullanan raporlar için yerel kopya
+    shutil.copy(os.path.join(V, 'package', 'build', 'three.min.js'), os.path.join(out, 'vendor', 'three.min.js'))
+    shutil.copy(os.path.join(V, 'package', 'examples', 'js', 'controls', 'OrbitControls.js'), os.path.join(out, 'vendor', 'OrbitControls.js'))
+else: os.rmdir(os.path.join(out, 'vendor'))
+if os.path.exists(os.path.join(R, 'og.png')): shutil.copy(os.path.join(R, 'og.png'), os.path.join(out, 'og.png'))
 html = html.replace('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js', 'vendor/three.min.js')
 html = html.replace('https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js', 'vendor/OrbitControls.js')
 for f in glob.glob(os.path.join(R, 'clips', '*.mp4')) + glob.glob(os.path.join(R, 'clips', '*.jpg')): shutil.copy(f, os.path.join(out, 'clips'))
+if not os.listdir(os.path.join(out, 'clips')): os.rmdir(os.path.join(out, 'clips'))
 assert 'googleapis' not in html and 'cdnjs' not in html and 'jsdelivr' not in html
 title = sys.argv[4] if len(sys.argv) > 4 else 'Ankara Barosu 67–50 Bilkent Cyberpark · Maç Analizi'
 desc = sys.argv[5] if len(sys.argv) > 5 else 'Video ve resmi istatistiğe dayalı maç raporu: maç akışı, savunma tipleri, ısı haritaları, video ile senkron 3D pozisyon tekrarları ve öneriler.'

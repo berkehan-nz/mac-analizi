@@ -407,7 +407,7 @@ N['METHOD'] = ('<div class="grid3">'
  '<div class="panel"><span class="eyebrow">Kaynak 3 · Analist incelemesi</span><h3>Savunma tipi ve kritik anlar</h3><p class="cap">Roketsan\'ın yerleşik hücumlarında, maç saati işlerken her saniye savunmacılarımızın yeri ölçüldü. 1-3-1 imzası (tepede ve serbest atış çizgisinde aynı anda birer savunmacı) hücumun %40\'ından fazlasında varsa 1-3-1, %20\'sinden azında varsa adam adama sayıldı; arası etiketlenmedi. '
  'Eşik, kare kare izlenen örnek pozisyonlarla doğrulandı. Kritik anlar olay kaydından seçildi ve videoyla eşlendi.</p></div></div>')
 N['FOOTER'] = ('Bilkent Cyberpark için hazırlanmış maç analiz raporu · CBL Ankara, Seviye Tespit B Grubu · Bilkent Cyberpark 64 – 96 Roketsan (13 Aralık 2026) · '
-  'Veri: resmi maç istatistiği, şut çizelgesi, olay kaydı ve maç videosu · <a href="../">Önceki rapor: Ankara Barosu – Bilkent Cyberpark</a>')
+  'Veri: resmi maç istatistiği, şut çizelgesi, olay kaydı ve maç videosu')
 
 # ---------- error log: every Roketsan scoring possession created by our turnover / box-out / transition ----------
 SUBTR = {'ball handling': 'top sürme', 'bad pass': 'kötü pas', 'traveling': 'adım', '24 seconds': '24 sn', 'offensive foul': 'hücum faulü'}

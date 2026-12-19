@@ -1,0 +1,90 @@
+{
+ "source": "Kulüp oyuncu kartları (14 ekran görüntüsü, 18.12.2026)",
+ "players": [
+  {
+   "no": 1,
+   "name": "Alp BOSTANCI",
+   "pos": "G",
+   "h": 187
+  },
+  {
+   "no": 2,
+   "name": "Oluş AKTAŞ",
+   "pos": "F",
+   "h": 195
+  },
+  {
+   "no": 4,
+   "name": "Kaan EKEMEN",
+   "pos": "G",
+   "h": 171
+  },
+  {
+   "no": 5,
+   "name": "Ethem ARKIN",
+   "pos": "C",
+   "h": 198
+  },
+  {
+   "no": 6,
+   "name": "İnan KÖPRÜLÜ",
+   "pos": "G",
+   "h": 185
+  },
+  {
+   "no": 7,
+   "name": "Caner İPEK",
+   "pos": "F",
+   "h": 181
+  },
+  {
+   "no": 8,
+   "name": "Serdar ŞAHİN",
+   "pos": "G",
+   "h": 178
+  },
+  {
+   "no": 10,
+   "name": "Emre İŞLER",
+   "pos": "G",
+   "h": 185
+  },
+  {
+   "no": 11,
+   "name": "Bülent YALMAN",
+   "pos": "G",
+   "h": 173
+  },
+  {
+   "no": 13,
+   "name": "Berkehan TÜRK",
+   "pos": "F",
+   "h": 190
+  },
+  {
+   "no": 17,
+   "name": "Ahmet Taner MAY",
+   "pos": "F",
+   "h": 193
+  },
+  {
+   "no": 48,
+   "name": "Burak Can KIŞLA",
+   "pos": "C",
+   "h": 196
+  },
+  {
+   "no": 57,
+   "name": "Hakan ÖZTÜRK",
+   "pos": "F",
+   "h": 183
+  },
+  {
+   "no": 99,
+   "name": "Serhat DERNEK",
+   "pos": "F",
+   "h": 192
+  }
+ ],
+ "note": "Yalnızca forma numarası, ad, mevki ve boy. Yaş ve kilo bu dosyada tutulmaz."
+}

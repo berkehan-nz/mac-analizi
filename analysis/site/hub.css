@@ -1,0 +1,67 @@
+/* Sezon merkezi: rapor sayfalarıyla aynı belirteçler; bir kulüp panosu gibi sade, maç kartları ön planda. */
+:root {
+  color-scheme: light;
+  --bg: #ffffff; --surface: #ffffff; --surface-2: #f4f6f9; --ink: #14202e; --muted: #556274; --line: #e1e6ec; --line-2: #c9d1da;
+  --bil: #1d4ed8; --bil-soft: rgba(29, 78, 216, .09); --good: #0a8a2a; --crit: #c62f30;
+  --f-display: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --r: 10px;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15.5px; line-height: 1.55; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 700; letter-spacing: .01em; text-wrap: balance; margin: 0; line-height: 1.05; }
+h1 { font-size: clamp(40px, 7vw, 72px); }
+h2 { font-size: clamp(28px, 4vw, 40px); }
+h3 { font-size: 22px; font-weight: 600; }
+p { margin: 0; max-width: 68ch; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--bil); outline-offset: 2px; border-radius: 4px; }
+.mono { font-family: var(--f-mono); font-size: .92em; }
+.eyebrow { font-family: var(--f-mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.muted { color: var(--muted); }
+.cap { font-size: 13px; color: var(--muted); margin-top: 8px; }
+.good { color: var(--good); } .bad { color: var(--crit); }
+
+.hero { padding: calc(env(safe-area-inset-top, 0px) + 44px) 0 34px; border-bottom: 1px solid var(--line); background: linear-gradient(180deg, #f3f6fb 0%, #fff 100%); }
+.hero h1 { margin-top: 10px; }
+.lede { margin-top: 16px; font-size: 17px; color: var(--muted); }
+.rec { display: flex; gap: 12px; margin-top: 24px; flex-wrap: wrap; }
+.rec div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 16px; min-width: 104px; }
+.rec b { display: block; font-family: var(--f-display); font-size: 32px; line-height: 1; font-variant-numeric: tabular-nums; }
+.rec small { font-size: 12px; color: var(--muted); }
+.next { margin-top: 26px; padding: 18px 20px; border-radius: var(--r); background: var(--bil-soft); border: 1px solid rgba(29, 78, 216, .25); }
+.next h2 { margin: 6px 0 14px; font-size: clamp(26px, 4vw, 36px); }
+
+section.wrap { padding-block: 40px 4px; }
+.sec-head { margin-bottom: 18px; display: flex; flex-direction: column; gap: 8px; }
+.sec-head p { color: var(--muted); }
+.mgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 14px; }
+.mcard { border: 1px solid var(--line); border-radius: var(--r); padding: 16px 18px; display: flex; flex-direction: column; gap: 6px; background: var(--surface); }
+.mcard.up { border-color: rgba(29, 78, 216, .4); box-shadow: 0 0 0 3px var(--bil-soft); }
+.mc-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.badge { font-size: 12px; font-weight: 600; padding: 2px 9px; border-radius: 999px; background: var(--surface-2); white-space: nowrap; }
+.badge.good { background: rgba(10, 138, 42, .1); } .badge.bad { background: rgba(198, 47, 48, .09); } .badge.next { background: var(--bil); color: #fff; }
+.mc-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line-2); text-decoration: none; font-weight: 600; font-size: 14px; background: var(--surface); }
+.btn.pri { background: var(--bil); border-color: var(--bil); color: #fff; }
+.btn:hover { filter: brightness(.96); }
+
+.tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r); }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+th, td { padding: 9px 10px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; font-variant-numeric: tabular-nums; }
+th.l, td.l { text-align: left; }
+thead th { font-weight: 600; color: var(--muted); font-size: 12px; background: var(--surface-2); }
+tr.tot td { font-weight: 700; background: var(--surface-2); border-bottom: 0; }
+footer { padding-block: 34px 56px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); margin-top: 44px; }
+@media (max-width: 560px) { th, td { padding: 8px 7px; } .rec div { flex: 1; min-width: 0; } }
+@media (max-width: 560px) {
+  table.tstack thead { display: none; }
+  table.tstack, table.tstack tbody, table.tstack tr, table.tstack td { display: block; width: 100%; }
+  table.tstack tr { border-bottom: 1px solid var(--line); padding: 8px 4px; }
+  table.tstack td { border: 0; padding: 3px 8px; display: flex; justify-content: space-between; gap: 12px; white-space: normal; }
+  table.tstack td::before { content: attr(data-label); color: var(--muted); font-size: 12px; }
+  table.tstack td:first-child { font-weight: 700; } table.tstack td:first-child::before, table.tstack td[colspan]::before { content: none; }
+}

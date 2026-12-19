@@ -1,40 +1,52 @@
 # Maç Analizi
 
-Amatör basketbol maçları için video ve resmi istatistiğe dayalı analiz raporları.
+Bilkent Cyberpark (CBL Ankara) için video ve resmi istatistiğe dayalı maç raporları. Her maç için iki rapor: **maç önü** (rakip scouting, oyun planı, rotasyon) ve **maç sonu** (video + istatistik analizi). Sezon merkezi bütün raporları ve birikimli sezon özetini toplar.
 
-**Yayındaki rapor:** https://berkehan-nz.github.io/mac-analizi/
+**Sezon merkezi:** https://berkehan-nz.github.io/mac-analizi/
 
-## İlk rapor
+## Adres düzeni
 
-**CBL Ankara 11. Sezon, B Grubu · 15 Kasım 2026**
-Ankara Barosu 67 – 50 Bilkent Cyberpark (rapor Bilkent Cyberpark bakış açısıyla hazırlandı)
+```
+/                                   sezon merkezi (maç listesi, sıradaki maç, sezon özeti)
+/<YYYY-AA-GG>-<rakip>/              o maçın en güncel raporuna yönlendirir (maç sonu varsa o, yoksa maç önü)
+/<YYYY-AA-GG>-<rakip>/mac-onu/      maç önü analizi
+/<YYYY-AA-GG>-<rakip>/mac-sonu/     maç sonu analizi
+/cyberpark-roketsan/                eski adres → /2026-12-13-roketsan/mac-sonu/
+```
 
-Raporda şunlar var:
+Sayfalar arama motorlarına kapalıdır (`noindex`, `robots.txt`); yalnızca linki olanlar açar.
 
-- Maç akışı: skor farkı eğrisi, seriler, sayısız kalınan dönemler
-- Dört faktör analizi ve 22 şutluk farkın kaynağı
-- Savunma tipi sınıflaması (2-3 alan / adam adama) ve her birinde verilen sayı
-- Isı haritaları (2D ve 3D)
-- Video kesitiyle senkron oynayan 2D/3D pozisyon tekrarları
-- Oyuncu kartları, rakip analizi, öneriler
-- Videodan çıkarılan değerlerin resmi istatistikle doğrulanması
+## Sezon kaydı
+
+Tek doğruluk kaynağı `season/2026-27/season.json`: maçlar (tarih, rakip, skor, rapor kaynak klasörleri, eski adresler), resmi istatistik dosyaları (sezon özeti için) ve maç bazında kadro durumu (hazır / sakat / mücbir sebep / kadroda yok). Kadro kartları `season/2026-27/roster.json`.
+
+### Yeni maç eklemek
+
+1. `analysis/matches/<YYYY-AA-GG>-<rakip>/` altında `data/raw/` (resmi PDF), `scripts/`, `report/` klasörlerini oluştur.
+2. `season.json` içine maçı ekle: `status: "upcoming"`, `reports.mac-onu.src`, kadro durumu `availability`.
+3. Maç önü raporunu üret (`scripts/build_report.py` → `report/index.html`).
+4. Maç oynanınca: `status: "played"`, `score`, `stats` (resmi istatistik dosyası ve hücum sayıları), `reports.mac-sonu.src`.
+5. Siteyi derle: `python3 analysis/site/build_all.py` → `docs/` güncellenir; rapor bağlantıları (önceki/sonraki, ← Sezon) ve yönlendirmeler otomatik.
+6. Test: `cd docs && python3 -m http.server 8765 &` sonra `node analysis/site/test_site.js`.
+
+Paylaşım görseli: `python3 analysis/site/og.py <çıktı.png> "<üst satır>" "<başlık|ikinci satır>" "<alt satır>"`.
 
 ## Klasör yapısı
 
 ```
-docs/                 Yayına çıkan site (GitHub Pages bu klasörden yayınlanır)
+docs/                         Yayına çıkan site (GitHub Pages bu klasörden yayınlanır; elle düzenlenmez)
+season/2026-27/               Sezon kaydı ve kadro
 analysis/
-  scripts/            Analiz hattı (Python)
-  report/             Rapor kaynakları: HTML şablonu, CSS, JS bileşenleri, video kesitleri
-  data/               Resmi istatistik, ileri metrikler, analiz çıktısı, rapor metinleri
-  work/               Ara veriler: skor zaman çizelgesi, kamera takibi, oyuncu tespitleri, hücumlar
-  vendor/             three.js ve yazı tipleri (siteye gömülür, dış bağımlılık yok)
-  tests/              Playwright mobil/masaüstü testleri
+  site/                       build_all.py (tüm site), hub.py + hub.css (sezon merkezi), og.py, test_site.js
+  matches/2026-12-20-ing/     ING maç önü: PDF ayrıştırma, olay kaydı doğrulama, rakip analizi, video eşleme, rapor
+  roketsan/                   Roketsan maç sonu (13 Aralık)
+  scripts/, report/, data/    Ankara Barosu maç sonu (15 Kasım) ve ortak araçlar (build_site.py, trsfx.py)
+  vendor/                     three.js ve yazı tipleri (siteye gömülür, dış bağımlılık yok)
 ```
 
-Repoda **olmayanlar:** ham maç videosu ve YOLO model dosyaları. GitHub boyut sınırını aşıyorlar.
+## Ankara Barosu maç sonu (ilk rapor) — analiz hattı
 
-## Analiz hattı
+Repoda **olmayanlar:** ham maç videosu ve YOLO model dosyaları. GitHub boyut sınırını aşıyorlar.
 
 Komutlar `analysis/` klasöründen çalıştırılır. Video `analysis/video/match_raw.mp4` yoluna konur.
 
@@ -55,7 +67,7 @@ cd analysis
 python3 scripts/final_analysis.py
 python3 scripts/narr_final.py
 python3 scripts/build.py report/index.html
-python3 scripts/build_site.py ../docs https://berkehan-nz.github.io/mac-analizi
+cd .. && python3 analysis/site/build_all.py
 ```
 
 Kurulum: `pip install -r analysis/requirements.txt` ve sistemde `ffmpeg`. Oyuncu tespiti için `yolo11m.pt` modeli Hugging Face'teki `Ultralytics/YOLO11` deposundan `analysis/models/` klasörüne indirilir.

@@ -1,0 +1,153 @@
+{
+  "season": "2026-27",
+  "team": {
+    "name": "Bilkent Cyberpark",
+    "short": "Cyberpark",
+    "league": "CBL Ankara"
+  },
+  "site": {
+    "base": "https://berkehan-nz.github.io/mac-analizi/",
+    "repo": "berkehan-nz/mac-analizi"
+  },
+  "roster": "season/2026-27/roster.json",
+  "report_types": {
+    "mac-onu": "Maç önü analizi (rakip scouting, plan, rotasyon)",
+    "mac-sonu": "Maç sonu analizi (video + resmi istatistik)",
+    "sezon": "Sezon (kümülatif) analizi"
+  },
+  "matches": [
+    {
+      "id": "2026-11-15-ankara-barosu",
+      "date": "2026-11-15",
+      "opponent": "Ankara Barosu",
+      "home": false,
+      "competition": "CBL Ankara 11. Sezon · B Grubu",
+      "status": "played",
+      "score": {
+        "us": 50,
+        "opp": 67
+      },
+      "reports": {
+        "mac-sonu": {
+          "src": "analysis/report",
+          "title": "Ankara Barosu 67–50 Bilkent Cyberpark · Maç Analizi",
+          "desc": "Video ve resmi istatistiğe dayalı maç raporu: maç akışı, savunma tipleri, kadro ve roller, ısı haritaları, video ile senkron 3D tekrarlar, maç ve antrenman planı."
+        }
+      },
+      "legacy_paths": [],
+      "stats": {
+        "official": "analysis/data/official_stats.json",
+        "us": "Bilkent Cyberpark",
+        "opp": "Ankara Barosu",
+        "poss": {
+          "us": 74,
+          "opp": 76
+        }
+      }
+    },
+    {
+      "id": "2026-12-13-roketsan",
+      "date": "2026-12-13",
+      "opponent": "Roketsan",
+      "home": true,
+      "competition": "CBL Ankara 2026-27 · Seviye Tespit · B Grubu",
+      "status": "played",
+      "score": {
+        "us": 64,
+        "opp": 96
+      },
+      "reports": {
+        "mac-sonu": {
+          "src": "analysis/roketsan/report",
+          "title": "Bilkent Cyberpark 64–96 Roketsan · Maç Analizi",
+          "desc": "Video ve resmi istatistiğe dayalı maç raporu: maç akışı, top kayıpları, ribaund, 1-3-1 ve adam adama savunma, rotasyon ve beşli analizi, video ile senkron 3D tekrarlar, maç ve antrenman planı."
+        }
+      },
+      "legacy_paths": [
+        "cyberpark-roketsan"
+      ],
+      "stats": {
+        "official": "analysis/roketsan/data/official_stats.json",
+        "us": "Bilkent Cyberpark",
+        "opp": "Roketsan",
+        "poss": {
+          "us": 79,
+          "opp": 79
+        }
+      }
+    },
+    {
+      "id": "2026-12-20-ing",
+      "date": "2026-12-20",
+      "opponent": "ING",
+      "home": null,
+      "competition": "CBL Ankara 2026-27",
+      "status": "upcoming",
+      "score": null,
+      "reports": {
+        "mac-onu": {
+          "src": "analysis/matches/2026-12-20-ing/report",
+          "title": "ING – Bilkent Cyberpark · Maç Önü Analizi",
+          "desc": "Rakip scouting (ING–Ankara Barosu maçı, video ve play-by-play), ortak rakip karşılaştırması, 8 kişilik rotasyon ve dakika planı, senaryolar ve maç yönetimi."
+        }
+      },
+      "legacy_paths": []
+    }
+  ],
+  "availability": {
+    "2026-12-20-ing": {
+      "available": [
+        {
+          "no": 6
+        },
+        {
+          "no": 8
+        },
+        {
+          "no": 2
+        },
+        {
+          "no": 17
+        },
+        {
+          "no": 48
+        },
+        {
+          "no": 7
+        },
+        {
+          "no": 4
+        },
+        {
+          "no": 13
+        }
+      ],
+      "out": [
+        {
+          "no": 5,
+          "reason": "Sakat"
+        },
+        {
+          "no": 57,
+          "reason": "Sakat"
+        },
+        {
+          "no": 10,
+          "reason": "Sakat"
+        },
+        {
+          "no": 1,
+          "reason": "Mücbir sebep"
+        },
+        {
+          "no": 99,
+          "reason": "Kadroda yok"
+        },
+        {
+          "no": 11,
+          "reason": "Kadroda yok"
+        }
+      ]
+    }
+  }
+}

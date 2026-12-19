@@ -19,3 +19,5 @@ analysis/roketsan/models/
 analysis/roketsan/report/index.html
 analysis/roketsan/work/*.png
 analysis/roketsan/work/*.jpg
+analysis/matches/*/report/index.html
+analysis/site/hub/index.html

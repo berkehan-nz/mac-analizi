@@ -1,0 +1,3556 @@
+{
+ "meta": {
+  "teams": [
+   "ING",
+   "BAR"
+  ],
+  "title": "ING 46 – 83 ANKARA BAROSU",
+  "date": "Sun 06 Dec 2026",
+  "venue": "Gölbaşı Belediyesi Cumhuriyet Spor Salonu"
+ },
+ "scout": "ING",
+ "opp": "BAR",
+ "poss": {
+  "ING": {
+   "poss": 74,
+   "pts": 46,
+   "ppp": 0.6216216216216216,
+   "start_dreb": {
+    "n": 24,
+    "pts": 14,
+    "quick": 0
+   },
+   "start_to": {
+    "n": 12,
+    "pts": 9,
+    "quick": 4
+   },
+   "start_make": {
+    "n": 37,
+    "pts": 23,
+    "quick": 10
+   },
+   "by_q": {
+    "1": {
+     "poss": 19,
+     "pts": 6
+    },
+    "2": {
+     "poss": 18,
+     "pts": 13
+    },
+    "3": {
+     "poss": 20,
+     "pts": 5
+    },
+    "4": {
+     "poss": 17,
+     "pts": 22
+    }
+   }
+  },
+  "BAR": {
+   "poss": 73,
+   "pts": 83,
+   "ppp": 1.1369863013698631,
+   "start_dreb": {
+    "n": 35,
+    "pts": 46,
+    "quick": 11
+   },
+   "start_to": {
+    "n": 16,
+    "pts": 25,
+    "quick": 12
+   },
+   "start_make": {
+    "n": 21,
+    "pts": 9,
+    "quick": 4
+   },
+   "by_q": {
+    "1": {
+     "poss": 19,
+     "pts": 26
+    },
+    "2": {
+     "poss": 18,
+     "pts": 18
+    },
+    "3": {
+     "poss": 20,
+     "pts": 24
+    },
+    "4": {
+     "poss": 16,
+     "pts": 15
+    }
+   }
+  }
+ },
+ "team": {
+  "ING": {
+   "zones": {
+    "paint": {
+     "fga": 17,
+     "fgm": 9,
+     "pts": 18
+    },
+    "mid": {
+     "fga": 33,
+     "fgm": 8,
+     "pts": 16
+    },
+    "3": {
+     "fga": 15,
+     "fgm": 3,
+     "pts": 9
+    }
+   },
+   "fga": 65,
+   "fgm": 20,
+   "fta": 5,
+   "ftm": 3,
+   "sc_pts": 6,
+   "fb_pts": 3,
+   "fto_pts": 7,
+   "to": 17,
+   "to_types": {
+    "bad pass": 11,
+    "ball handling": 4,
+    "shot clock": 1,
+    "back court": 1
+   },
+   "live_to": 12,
+   "orb": 12,
+   "orb_ch": 47,
+   "ast_made": 13,
+   "shot_types": {
+    "jump shot": 58,
+    "layup": 5,
+    "jump shot blocked": 1,
+    "tip-in layup": 1
+   },
+   "pf": 5
+  },
+  "BAR": {
+   "zones": {
+    "paint": {
+     "fga": 47,
+     "fgm": 27,
+     "pts": 54
+    },
+    "mid": {
+     "fga": 8,
+     "fgm": 1,
+     "pts": 2
+    },
+    "3": {
+     "fga": 33,
+     "fgm": 7,
+     "pts": 21
+    }
+   },
+   "fga": 88,
+   "fgm": 35,
+   "fta": 9,
+   "ftm": 6,
+   "sc_pts": 20,
+   "fb_pts": 31,
+   "fto_pts": 24,
+   "to": 11,
+   "to_types": {
+    "bad pass": 4,
+    "shot clock": 4,
+    "ball handling": 2,
+    "offensive": 1
+   },
+   "live_to": 4,
+   "orb": 29,
+   "orb_ch": 53,
+   "ast_made": 28,
+   "shot_types": {
+    "jump shot": 54,
+    "layup": 24,
+    "tip-in layup": 6,
+    "floating jump shot": 3,
+    "driving layup": 1
+   },
+   "pf": 6
+  }
+ },
+ "players": {
+  "1": {
+   "name": "Eren DÖNER",
+   "no": 1,
+   "starter": false,
+   "captain": false,
+   "min": 15.4,
+   "pts": 2,
+   "fgm": 1,
+   "fga": 7,
+   "3pm": 0,
+   "3pa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "oreb": 1,
+   "dreb": 0,
+   "ast": 1,
+   "to": 0,
+   "stl": 1,
+   "blk": 0,
+   "pf": 1,
+   "fd": 0,
+   "pm": -6,
+   "eff": -1,
+   "zones": {
+    "paint": [
+     0,
+     0
+    ],
+    "mid": [
+     1,
+     7
+    ],
+    "3": [
+     0,
+     0
+    ]
+   },
+   "to_types": {},
+   "qmin": {
+    "1": 3.6,
+    "2": 3.0,
+    "3": 4.5,
+    "4": 4.2
+   },
+   "ast_to": {
+    "Ercument Ergun": 1
+   },
+   "usage": 7.0,
+   "tsa": 7.0,
+   "n_stints": 4,
+   "usage_share": 0.08413461538461538
+  },
+  "3": {
+   "name": "Ertuğrul HACIBEBEKOĞLU",
+   "no": 3,
+   "starter": false,
+   "captain": false,
+   "min": 16.0,
+   "pts": 2,
+   "fgm": 1,
+   "fga": 3,
+   "3pm": 0,
+   "3pa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "oreb": 1,
+   "dreb": 0,
+   "ast": 3,
+   "to": 0,
+   "stl": 0,
+   "blk": 0,
+   "pf": 0,
+   "fd": 1,
+   "pm": -8,
+   "eff": 4,
+   "zones": {
+    "paint": [
+     1,
+     2
+    ],
+    "mid": [
+     0,
+     1
+    ],
+    "3": [
+     0,
+     0
+    ]
+   },
+   "to_types": {},
+   "qmin": {
+    "1": 1.4,
+    "2": 4.5,
+    "3": 5.0,
+    "4": 5.1
+   },
+   "ast_to": {
+    "Ertan KARSAN": 1,
+    "Ercument Ergun": 1,
+    "Eren DÖNER": 1
+   },
+   "usage": 3.0,
+   "tsa": 3.0,
+   "n_stints": 4,
+   "usage_share": 0.036057692307692304
+  },
+  "7": {
+   "name": "Lütfi Çağlar BİLİR",
+   "no": 7,
+   "starter": true,
+   "captain": false,
+   "min": 21.0,
+   "pts": 0,
+   "fgm": 0,
+   "fga": 3,
+   "3pm": 0,
+   "3pa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "oreb": 0,
+   "dreb": 1,
+   "ast": 2,
+   "to": 2,
+   "stl": 0,
+   "blk": 0,
+   "pf": 0,
+   "fd": 1,
+   "pm": -20,
+   "eff": -2,
+   "zones": {
+    "paint": [
+     0,
+     0
+    ],
+    "mid": [
+     0,
+     3
+    ],
+    "3": [
+     0,
+     0
+    ]
+   },
+   "to_types": {
+    "ball handling": 1,
+    "bad pass": 1
+   },
+   "qmin": {
+    "1": 4.2,
+    "2": 7.0,
+    "3": 3.5,
+    "4": 6.4
+   },
+   "ast_to": {
+    "Yılmaz KILIÇARSLAN": 1,
+    "Ercument Ergun": 1
+   },
+   "usage": 5.0,
+   "tsa": 3.0,
+   "n_stints": 4,
+   "usage_share": 0.06009615384615384
+  },
+  "8": {
+   "name": "Gökalp ASLAN",
+   "no": 8,
+   "starter": true,
+   "captain": false,
+   "min": 26.8,
+   "pts": 8,
+   "fgm": 4,
+   "fga": 9,
+   "3pm": 0,
+   "3pa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "oreb": 2,
+   "dreb": 1,
+   "ast": 3,
+   "to": 4,
+   "stl": 2,
+   "blk": 0,
+   "pf": 0,
+   "fd": 1,
+   "pm": -35,
+   "eff": 7,
+   "zones": {
+    "paint": [
+     1,
+     2
+    ],
+    "mid": [
+     3,
+     7
+    ],
+    "3": [
+     0,
+     0
+    ]
+   },
+   "to_types": {
+    "bad pass": 2,
+    "ball handling": 2
+   },
+   "qmin": {
+    "1": 10.0,
+    "2": 3.9,
+    "3": 8.0,
+    "4": 4.9
+   },
+   "ast_to": {
+    "Gökhan KANAT": 2
+   },
+   "usage": 13.0,
+   "tsa": 9.0,
+   "n_stints": 5,
+   "usage_share": 0.15625
+  },
+  "10": {
+   "name": "Yılmaz KILIÇARSLAN",
+   "no": 10,
+   "starter": true,
+   "captain": false,
+   "min": 28.4,
+   "pts": 10,
+   "fgm": 3,
+   "fga": 17,
+   "3pm": 2,
+   "3pa": 10,
+   "ftm": 2,
+   "fta": 3,
+   "oreb": 1,
+   "dreb": 1,
+   "ast": 0,
+   "to": 1,
+   "stl": 0,
+   "blk": 0,
+   "pf": 2,
+   "fd": 2,
+   "pm": -32,
+   "eff": -4,
+   "zones": {
+    "paint": [
+     1,
+     3
+    ],
+    "mid": [
+     0,
+     4
+    ],
+    "3": [
+     2,
+     10
+    ]
+   },
+   "to_types": {
+    "bad pass": 1
+   },
+   "qmin": {
+    "1": 6.4,
+    "2": 10.0,
+    "3": 5.5,
+    "4": 6.6
+   },
+   "ast_to": {},
+   "usage": 19.3,
+   "tsa": 18.32,
+   "n_stints": 5,
+   "usage_share": 0.23197115384615385
+  },
+  "11": {
+   "name": "Ercument Ergun",
+   "no": 11,
+   "starter": true,
+   "captain": true,
+   "min": 31.6,
+   "pts": 16,
+   "fgm": 7,
+   "fga": 16,
+   "3pm": 1,
+   "3pa": 4,
+   "ftm": 1,
+   "fta": 2,
+   "oreb": 4,
+   "dreb": 10,
+   "ast": 2,
+   "to": 4,
+   "stl": 0,
+   "blk": 0,
+   "pf": 0,
+   "fd": 1,
+   "pm": -34,
+   "eff": 18,
+   "zones": {
+    "paint": [
+     2,
+     3
+    ],
+    "mid": [
+     4,
+     9
+    ],
+    "3": [
+     1,
+     4
+    ]
+   },
+   "to_types": {
+    "bad pass": 3,
+    "ball handling": 1
+   },
+   "qmin": {
+    "1": 10.0,
+    "2": 4.1,
+    "3": 10.0,
+    "4": 7.5
+   },
+   "ast_to": {
+    "Gökalp ASLAN": 1,
+    "Yılmaz KILIÇARSLAN": 1
+   },
+   "usage": 20.9,
+   "tsa": 16.88,
+   "n_stints": 6,
+   "usage_share": 0.2512019230769231
+  },
+  "46": {
+   "name": "Gökhan KANAT",
+   "no": 46,
+   "starter": true,
+   "captain": false,
+   "min": 25.5,
+   "pts": 4,
+   "fgm": 2,
+   "fga": 2,
+   "3pm": 0,
+   "3pa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "oreb": 0,
+   "dreb": 2,
+   "ast": 1,
+   "to": 0,
+   "stl": 0,
+   "blk": 0,
+   "pf": 1,
+   "fd": 0,
+   "pm": -32,
+   "eff": 7,
+   "zones": {
+    "paint": [
+     2,
+     2
+    ],
+    "mid": [
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0
+    ]
+   },
+   "to_types": {},
+   "qmin": {
+    "1": 8.7,
+    "2": 7.0,
+    "3": 5.0,
+    "4": 4.9
+   },
+   "ast_to": {
+    "Gökalp ASLAN": 1
+   },
+   "usage": 2.0,
+   "tsa": 2.0,
+   "n_stints": 4,
+   "usage_share": 0.024038461538461536
+  },
+  "77": {
+   "name": "Ertan KARSAN",
+   "no": 77,
+   "starter": false,
+   "captain": false,
+   "min": 16.2,
+   "pts": 4,
+   "fgm": 2,
+   "fga": 6,
+   "3pm": 0,
+   "3pa": 1,
+   "ftm": 0,
+   "fta": 0,
+   "oreb": 0,
+   "dreb": 2,
+   "ast": 1,
+   "to": 3,
+   "stl": 1,
+   "blk": 0,
+   "pf": 0,
+   "fd": 0,
+   "pm": -16,
+   "eff": 1,
+   "zones": {
+    "paint": [
+     2,
+     4
+    ],
+    "mid": [
+     0,
+     1
+    ],
+    "3": [
+     0,
+     1
+    ]
+   },
+   "to_types": {
+    "bad pass": 2,
+    "back court": 1
+   },
+   "qmin": {
+    "1": 5.8,
+    "2": 3.0,
+    "3": 6.5,
+    "4": 0.9
+   },
+   "ast_to": {
+    "Ercument Ergun": 1
+   },
+   "usage": 9.0,
+   "tsa": 6.0,
+   "n_stints": 4,
+   "usage_share": 0.10817307692307691
+  },
+  "96": {
+   "name": "Sadık UÇKUN",
+   "no": 96,
+   "starter": false,
+   "captain": false,
+   "min": 12.2,
+   "pts": 0,
+   "fgm": 0,
+   "fga": 2,
+   "3pm": 0,
+   "3pa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "oreb": 1,
+   "dreb": 2,
+   "ast": 1,
+   "to": 2,
+   "stl": 0,
+   "blk": 0,
+   "pf": 1,
+   "fd": 0,
+   "pm": -2,
+   "eff": 0,
+   "zones": {
+    "paint": [
+     0,
+     1
+    ],
+    "mid": [
+     0,
+     1
+    ],
+    "3": [
+     0,
+     0
+    ]
+   },
+   "to_types": {
+    "bad pass": 2
+   },
+   "qmin": {
+    "1": 0.0,
+    "2": 3.1,
+    "3": 2.0,
+    "4": 7.0
+   },
+   "ast_to": {
+    "Ercument Ergun": 1
+   },
+   "usage": 4.0,
+   "tsa": 2.0,
+   "n_stints": 4,
+   "usage_share": 0.04807692307692307
+  },
+  "99": {
+   "name": "Kerim NERGİZ",
+   "no": 99,
+   "starter": false,
+   "captain": false,
+   "min": 6.9,
+   "pts": 0,
+   "fgm": 0,
+   "fga": 0,
+   "3pm": 0,
+   "3pa": 0,
+   "ftm": 0,
+   "fta": 0,
+   "oreb": 1,
+   "dreb": 1,
+   "ast": 0,
+   "to": 0,
+   "stl": 0,
+   "blk": 0,
+   "pf": 0,
+   "fd": 0,
+   "pm": 0,
+   "eff": 2,
+   "zones": {
+    "paint": [
+     0,
+     0
+    ],
+    "mid": [
+     0,
+     0
+    ],
+    "3": [
+     0,
+     0
+    ]
+   },
+   "to_types": {},
+   "qmin": {
+    "1": 0.0,
+    "2": 4.4,
+    "3": 0.0,
+    "4": 2.5
+   },
+   "ast_to": {},
+   "usage": 0.0,
+   "tsa": 0.0,
+   "n_stints": 2,
+   "usage_share": 0.0
+  }
+ },
+ "lineups": {
+  "ING": [
+   {
+    "five": [
+     7,
+     8,
+     10,
+     11,
+     46
+    ],
+    "names": [
+     "Lütfi Çağlar BİLİR",
+     "Gökalp ASLAN",
+     "Yılmaz KILIÇARSLAN",
+     "Ercument Ergun",
+     "Gökhan KANAT"
+    ],
+    "min": 8.7,
+    "pf": 6,
+    "pa": 24
+   },
+   {
+    "five": [
+     7,
+     8,
+     10,
+     46,
+     99
+    ],
+    "names": [
+     "Lütfi Çağlar BİLİR",
+     "Gökalp ASLAN",
+     "Yılmaz KILIÇARSLAN",
+     "Gökhan KANAT",
+     "Kerim NERGİZ"
+    ],
+    "min": 4.1,
+    "pf": 11,
+    "pa": 7
+   },
+   {
+    "five": [
+     1,
+     3,
+     8,
+     11,
+     77
+    ],
+    "names": [
+     "Eren DÖNER",
+     "Ertuğrul HACIBEBEKOĞLU",
+     "Gökalp ASLAN",
+     "Ercument Ergun",
+     "Ertan KARSAN"
+    ],
+    "min": 3.9,
+    "pf": 2,
+    "pa": 10
+   },
+   {
+    "five": [
+     8,
+     10,
+     11,
+     46,
+     77
+    ],
+    "names": [
+     "Gökalp ASLAN",
+     "Yılmaz KILIÇARSLAN",
+     "Ercument Ergun",
+     "Gökhan KANAT",
+     "Ertan KARSAN"
+    ],
+    "min": 3.8,
+    "pf": 0,
+    "pa": 17
+   },
+   {
+    "five": [
+     8,
+     10,
+     11,
+     46,
+     96
+    ],
+    "names": [
+     "Gökalp ASLAN",
+     "Yılmaz KILIÇARSLAN",
+     "Ercument Ergun",
+     "Gökhan KANAT",
+     "Sadık UÇKUN"
+    ],
+    "min": 3.6,
+    "pf": 6,
+    "pa": 2
+   },
+   {
+    "five": [
+     1,
+     3,
+     10,
+     11,
+     77
+    ],
+    "names": [
+     "Eren DÖNER",
+     "Ertuğrul HACIBEBEKOĞLU",
+     "Yılmaz KILIÇARSLAN",
+     "Ercument Ergun",
+     "Ertan KARSAN"
+    ],
+    "min": 3.0,
+    "pf": 4,
+    "pa": 0
+   },
+   {
+    "five": [
+     1,
+     3,
+     7,
+     11,
+     96
+    ],
+    "names": [
+     "Eren DÖNER",
+     "Ertuğrul HACIBEBEKOĞLU",
+     "Lütfi Çağlar BİLİR",
+     "Ercument Ergun",
+     "Sadık UÇKUN"
+    ],
+    "min": 2.5,
+    "pf": 4,
+    "pa": 6
+   },
+   {
+    "five": [
+     1,
+     8,
+     11,
+     46,
+     77
+    ],
+    "names": [
+     "Eren DÖNER",
+     "Gökalp ASLAN",
+     "Ercument Ergun",
+     "Gökhan KANAT",
+     "Ertan KARSAN"
+    ],
+    "min": 2.2,
+    "pf": 2,
+    "pa": 0
+   },
+   {
+    "five": [
+     1,
+     3,
+     11,
+     77,
+     96
+    ],
+    "names": [
+     "Eren DÖNER",
+     "Ertuğrul HACIBEBEKOĞLU",
+     "Ercument Ergun",
+     "Ertan KARSAN",
+     "Sadık UÇKUN"
+    ],
+    "min": 2.0,
+    "pf": 4,
+    "pa": 3
+   },
+   {
+    "five": [
+     7,
+     10,
+     46,
+     96,
+     99
+    ],
+    "names": [
+     "Lütfi Çağlar BİLİR",
+     "Yılmaz KILIÇARSLAN",
+     "Gökhan KANAT",
+     "Sadık UÇKUN",
+     "Kerim NERGİZ"
+    ],
+    "min": 1.6,
+    "pf": 0,
+    "pa": 4
+   },
+   {
+    "five": [
+     3,
+     7,
+     10,
+     46,
+     96
+    ],
+    "names": [
+     "Ertuğrul HACIBEBEKOĞLU",
+     "Lütfi Çağlar BİLİR",
+     "Yılmaz KILIÇARSLAN",
+     "Gökhan KANAT",
+     "Sadık UÇKUN"
+    ],
+    "min": 1.5,
+    "pf": 0,
+    "pa": 2
+   },
+   {
+    "five": [
+     1,
+     3,
+     7,
+     10,
+     99
+    ],
+    "names": [
+     "Eren DÖNER",
+     "Ertuğrul HACIBEBEKOĞLU",
+     "Lütfi Çağlar BİLİR",
+     "Yılmaz KILIÇARSLAN",
+     "Kerim NERGİZ"
+    ],
+    "min": 1.2,
+    "pf": 0,
+    "pa": 0
+   }
+  ],
+  "BAR": [
+   {
+    "five": [
+     10,
+     11,
+     20,
+     61,
+     72
+    ],
+    "names": [
+     "Acar PUR",
+     "Ali ÇALIKUŞU",
+     "Doğa Can AYDAŞ",
+     "Görkem Berk BAHADIR",
+     "Hüseyin İSEN"
+    ],
+    "min": 6.4,
+    "pf": 23,
+    "pa": 2
+   },
+   {
+    "five": [
+     0,
+     6,
+     10,
+     61,
+     78
+    ],
+    "names": [
+     "Remzi Anıl TOPRAK",
+     "İbrahim Tuna KAHRAMAN",
+     "Acar PUR",
+     "Görkem Berk BAHADIR",
+     "Hasan GÜLTEKİN"
+    ],
+    "min": 5.3,
+    "pf": 5,
+    "pa": 6
+   },
+   {
+    "five": [
+     0,
+     6,
+     11,
+     61,
+     72
+    ],
+    "names": [
+     "Remzi Anıl TOPRAK",
+     "İbrahim Tuna KAHRAMAN",
+     "Ali ÇALIKUŞU",
+     "Görkem Berk BAHADIR",
+     "Hüseyin İSEN"
+    ],
+    "min": 5.0,
+    "pf": 12,
+    "pa": 1
+   },
+   {
+    "five": [
+     10,
+     11,
+     20,
+     72,
+     78
+    ],
+    "names": [
+     "Acar PUR",
+     "Ali ÇALIKUŞU",
+     "Doğa Can AYDAŞ",
+     "Hüseyin İSEN",
+     "Hasan GÜLTEKİN"
+    ],
+    "min": 4.9,
+    "pf": 4,
+    "pa": 11
+   },
+   {
+    "five": [
+     0,
+     6,
+     11,
+     20,
+     78
+    ],
+    "names": [
+     "Remzi Anıl TOPRAK",
+     "İbrahim Tuna KAHRAMAN",
+     "Ali ÇALIKUŞU",
+     "Doğa Can AYDAŞ",
+     "Hasan GÜLTEKİN"
+    ],
+    "min": 4.5,
+    "pf": 3,
+    "pa": 4
+   },
+   {
+    "five": [
+     0,
+     6,
+     61,
+     72,
+     78
+    ],
+    "names": [
+     "Remzi Anıl TOPRAK",
+     "İbrahim Tuna KAHRAMAN",
+     "Görkem Berk BAHADIR",
+     "Hüseyin İSEN",
+     "Hasan GÜLTEKİN"
+    ],
+    "min": 3.4,
+    "pf": 9,
+    "pa": 9
+   },
+   {
+    "five": [
+     10,
+     20,
+     61,
+     72,
+     78
+    ],
+    "names": [
+     "Acar PUR",
+     "Doğa Can AYDAŞ",
+     "Görkem Berk BAHADIR",
+     "Hüseyin İSEN",
+     "Hasan GÜLTEKİN"
+    ],
+    "min": 3.3,
+    "pf": 8,
+    "pa": 7
+   },
+   {
+    "five": [
+     0,
+     6,
+     10,
+     20,
+     78
+    ],
+    "names": [
+     "Remzi Anıl TOPRAK",
+     "İbrahim Tuna KAHRAMAN",
+     "Acar PUR",
+     "Doğa Can AYDAŞ",
+     "Hasan GÜLTEKİN"
+    ],
+    "min": 2.5,
+    "pf": 7,
+    "pa": 0
+   },
+   {
+    "five": [
+     0,
+     10,
+     20,
+     61,
+     72
+    ],
+    "names": [
+     "Remzi Anıl TOPRAK",
+     "Acar PUR",
+     "Doğa Can AYDAŞ",
+     "Görkem Berk BAHADIR",
+     "Hüseyin İSEN"
+    ],
+    "min": 2.1,
+    "pf": 7,
+    "pa": 2
+   },
+   {
+    "five": [
+     0,
+     10,
+     11,
+     20,
+     78
+    ],
+    "names": [
+     "Remzi Anıl TOPRAK",
+     "Acar PUR",
+     "Ali ÇALIKUŞU",
+     "Doğa Can AYDAŞ",
+     "Hasan GÜLTEKİN"
+    ],
+    "min": 2.0,
+    "pf": 5,
+    "pa": 4
+   },
+   {
+    "five": [
+     0,
+     6,
+     10,
+     11,
+     72
+    ],
+    "names": [
+     "Remzi Anıl TOPRAK",
+     "İbrahim Tuna KAHRAMAN",
+     "Acar PUR",
+     "Ali ÇALIKUŞU",
+     "Hüseyin İSEN"
+    ],
+    "min": 0.4,
+    "pf": 0,
+    "pa": 0
+   }
+  ]
+ },
+ "n_lineups": {
+  "ING": 16,
+  "BAR": 11
+ },
+ "runs": [
+  {
+   "team": "BAR",
+   "pts": 9,
+   "from": {
+    "q": 1,
+    "clock": "09:37",
+    "score": "0-3"
+   }
+  },
+  {
+   "team": "BAR",
+   "pts": 14,
+   "from": {
+    "q": 1,
+    "clock": "06:14",
+    "score": "2-11"
+   }
+  },
+  {
+   "team": "BAR",
+   "pts": 10,
+   "from": {
+    "q": 2,
+    "clock": "06:59",
+    "score": "10-27"
+   }
+  },
+  {
+   "team": "BAR",
+   "pts": 13,
+   "from": {
+    "q": 2,
+    "clock": "00:29",
+    "score": "19-40"
+   }
+  },
+  {
+   "team": "BAR",
+   "pts": 15,
+   "from": {
+    "q": 3,
+    "clock": "06:01",
+    "score": "20-54"
+   }
+  }
+ ],
+ "timeouts": [
+  {
+   "team": "ING",
+   "q": 1,
+   "clock": "08:54",
+   "score": "0-7"
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "clock": "03:36",
+   "score": "2-23"
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "clock": "03:19",
+   "score": "12-36"
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "clock": "03:16",
+   "score": "20-61"
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "clock": "00:54",
+   "score": "41-80"
+  }
+ ],
+ "subs": {
+  "ING": 25,
+  "BAR": 21
+ },
+ "pm_ok": true,
+ "stints": {
+  "ING": {
+   "7": [
+    [
+     0,
+     251
+    ],
+    [
+     781,
+     1200
+    ],
+    [
+     1200,
+     1407
+    ],
+    [
+     2017,
+     2400
+    ]
+   ],
+   "10": [
+    [
+     0,
+     384
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     1200,
+     1527
+    ],
+    [
+     1799,
+     1800
+    ],
+    [
+     1800,
+     2194
+    ]
+   ],
+   "46": [
+    [
+     0,
+     519
+    ],
+    [
+     781,
+     1200
+    ],
+    [
+     1200,
+     1501
+    ],
+    [
+     1800,
+     2093
+    ]
+   ],
+   "1": [
+    [
+     384,
+     600
+    ],
+    [
+     600,
+     781
+    ],
+    [
+     1527,
+     1800
+    ],
+    [
+     2093,
+     2346
+    ]
+   ],
+   "3": [
+    [
+     519,
+     600
+    ],
+    [
+     600,
+     873
+    ],
+    [
+     1501,
+     1800
+    ],
+    [
+     2093,
+     2400
+    ]
+   ],
+   "8": [
+    [
+     0,
+     600
+    ],
+    [
+     967,
+     1200
+    ],
+    [
+     1200,
+     1677
+    ],
+    [
+     1799,
+     1800
+    ],
+    [
+     1800,
+     2093
+    ]
+   ],
+   "11": [
+    [
+     0,
+     600
+    ],
+    [
+     600,
+     781
+    ],
+    [
+     1137,
+     1200
+    ],
+    [
+     1200,
+     1800
+    ],
+    [
+     1800,
+     2017
+    ],
+    [
+     2167,
+     2400
+    ]
+   ],
+   "77": [
+    [
+     251,
+     600
+    ],
+    [
+     600,
+     781
+    ],
+    [
+     1407,
+     1799
+    ],
+    [
+     2346,
+     2400
+    ]
+   ],
+   "96": [
+    [
+     781,
+     967
+    ],
+    [
+     1677,
+     1799
+    ],
+    [
+     1800,
+     2017
+    ],
+    [
+     2194,
+     2400
+    ]
+   ],
+   "99": [
+    [
+     873,
+     1137
+    ],
+    [
+     2017,
+     2167
+    ]
+   ]
+  },
+  "BAR": {
+   "11": [
+    [
+     0,
+     384
+    ],
+    [
+     600,
+     873
+    ],
+    [
+     1200,
+     1527
+    ],
+    [
+     1677,
+     1800
+    ],
+    [
+     1800,
+     2093
+    ]
+   ],
+   "20": [
+    [
+     0,
+     384
+    ],
+    [
+     600,
+     1200
+    ],
+    [
+     1527,
+     1800
+    ],
+    [
+     1800,
+     2093
+    ]
+   ],
+   "72": [
+    [
+     0,
+     384
+    ],
+    [
+     873,
+     1200
+    ],
+    [
+     1200,
+     1527
+    ],
+    [
+     1800,
+     2093
+    ],
+    [
+     2194,
+     2400
+    ]
+   ],
+   "0": [
+    [
+     384,
+     600
+    ],
+    [
+     600,
+     1001
+    ],
+    [
+     1200,
+     1800
+    ],
+    [
+     2093,
+     2400
+    ]
+   ],
+   "6": [
+    [
+     384,
+     600
+    ],
+    [
+     600,
+     873
+    ],
+    [
+     1200,
+     1677
+    ],
+    [
+     2093,
+     2400
+    ]
+   ],
+   "10": [
+    [
+     0,
+     600
+    ],
+    [
+     873,
+     1200
+    ],
+    [
+     1501,
+     1800
+    ],
+    [
+     1800,
+     2194
+    ]
+   ],
+   "78": [
+    [
+     384,
+     600
+    ],
+    [
+     600,
+     873
+    ],
+    [
+     1001,
+     1200
+    ],
+    [
+     1527,
+     1800
+    ],
+    [
+     1800,
+     2400
+    ]
+   ],
+   "61": [
+    [
+     0,
+     600
+    ],
+    [
+     873,
+     1200
+    ],
+    [
+     1200,
+     1501
+    ],
+    [
+     2093,
+     2400
+    ]
+   ]
+  }
+ },
+ "box": {
+  "ING": [
+   {
+    "fgm": 1,
+    "fga": 7,
+    "fgp": 14.3,
+    "2pm": 1,
+    "2pa": 7,
+    "2pp": 14.3,
+    "3pm": 0,
+    "3pa": 0,
+    "3pp": 0.0,
+    "ftm": 0,
+    "fta": 0,
+    "ftp": 0.0,
+    "oreb": 1,
+    "dreb": 0,
+    "reb": 1,
+    "ast": 1,
+    "to": 0,
+    "stl": 1,
+    "blk": 0,
+    "pf": 1,
+    "fd": 0,
+    "pm": -6,
+    "eff": -1,
+    "pts": 2,
+    "no": 1,
+    "name": "Eren DÖNER",
+    "captain": false,
+    "starter": false,
+    "min": 15.383333333333333
+   },
+   {
+    "fgm": 1,
+    "fga": 3,
+    "fgp": 33.3,
+    "2pm": 1,
+    "2pa": 3,
+    "2pp": 33.3,
+    "3pm": 0,
+    "3pa": 0,
+    "3pp": 0.0,
+    "ftm": 0,
+    "fta": 0,
+    "ftp": 0.0,
+    "oreb": 1,
+    "dreb": 0,
+    "reb": 1,
+    "ast": 3,
+    "to": 0,
+    "stl": 0,
+    "blk": 0,
+    "pf": 0,
+    "fd": 1,
+    "pm": -8,
+    "eff": 4,
+    "pts": 2,
+    "no": 3,
+    "name": "Ertuğrul HACIBEBEKOĞLU",
+    "captain": false,
+    "starter": false,
+    "min": 16.0
+   },
+   {
+    "fgm": 0,
+    "fga": 3,
+    "fgp": 0.0,
+    "2pm": 0,
+    "2pa": 3,
+    "2pp": 0.0,
+    "3pm": 0,
+    "3pa": 0,
+    "3pp": 0.0,
+    "ftm": 0,
+    "fta": 0,
+    "ftp": 0.0,
+    "oreb": 0,
+    "dreb": 1,
+    "reb": 1,
+    "ast": 2,
+    "to": 2,
+    "stl": 0,
+    "blk": 0,
+    "pf": 0,
+    "fd": 1,
+    "pm": -20,
+    "eff": -2,
+    "pts": 0,
+    "no": 7,
+    "name": "Lütfi Çağlar BİLİR",
+    "captain": false,
+    "starter": true,
+    "min": 21.0
+   },
+   {
+    "fgm": 4,
+    "fga": 9,
+    "fgp": 44.4,
+    "2pm": 4,
+    "2pa": 9,
+    "2pp": 44.4,
+    "3pm": 0,
+    "3pa": 0,
+    "3pp": 0.0,
+    "ftm": 0,
+    "fta": 0,
+    "ftp": 0.0,
+    "oreb": 2,
+    "dreb": 1,
+    "reb": 3,
+    "ast": 3,
+    "to": 4,
+    "stl": 2,
+    "blk": 0,
+    "pf": 0,
+    "fd": 1,
+    "pm": -35,
+    "eff": 7,
+    "pts": 8,
+    "no": 8,
+    "name": "Gökalp ASLAN",
+    "captain": false,
+    "starter": true,
+    "min": 26.75
+   },
+   {
+    "fgm": 3,
+    "fga": 17,
+    "fgp": 17.6,
+    "2pm": 1,
+    "2pa": 7,
+    "2pp": 14.3,
+    "3pm": 2,
+    "3pa": 10,
+    "3pp": 20.0,
+    "ftm": 2,
+    "fta": 3,
+    "ftp": 66.7,
+    "oreb": 1,
+    "dreb": 1,
+    "reb": 2,
+    "ast": 0,
+    "to": 1,
+    "stl": 0,
+    "blk": 0,
+    "pf": 2,
+    "fd": 2,
+    "pm": -32,
+    "eff": -4,
+    "pts": 10,
+    "no": 10,
+    "name": "Yılmaz KILIÇARSLAN",
+    "captain": false,
+    "starter": true,
+    "min": 28.45
+   },
+   {
+    "fgm": 7,
+    "fga": 16,
+    "fgp": 43.8,
+    "2pm": 6,
+    "2pa": 12,
+    "2pp": 50.0,
+    "3pm": 1,
+    "3pa": 4,
+    "3pp": 25.0,
+    "ftm": 1,
+    "fta": 2,
+    "ftp": 50.0,
+    "oreb": 4,
+    "dreb": 10,
+    "reb": 14,
+    "ast": 2,
+    "to": 4,
+    "stl": 0,
+    "blk": 0,
+    "pf": 0,
+    "fd": 1,
+    "pm": -34,
+    "eff": 18,
+    "pts": 16,
+    "no": 11,
+    "name": "Ercument Ergun",
+    "captain": true,
+    "starter": true,
+    "min": 31.566666666666666
+   },
+   {
+    "fgm": 2,
+    "fga": 2,
+    "fgp": 100.0,
+    "2pm": 2,
+    "2pa": 2,
+    "2pp": 100.0,
+    "3pm": 0,
+    "3pa": 0,
+    "3pp": 0.0,
+    "ftm": 0,
+    "fta": 0,
+    "ftp": 0.0,
+    "oreb": 0,
+    "dreb": 2,
+    "reb": 2,
+    "ast": 1,
+    "to": 0,
+    "stl": 0,
+    "blk": 0,
+    "pf": 1,
+    "fd": 0,
+    "pm": -32,
+    "eff": 7,
+    "pts": 4,
+    "no": 46,
+    "name": "Gökhan KANAT",
+    "captain": false,
+    "starter": true,
+    "min": 25.533333333333335
+   },
+   {
+    "fgm": 2,
+    "fga": 6,
+    "fgp": 33.3,
+    "2pm": 2,
+    "2pa": 5,
+    "2pp": 40.0,
+    "3pm": 0,
+    "3pa": 1,
+    "3pp": 0.0,
+    "ftm": 0,
+    "fta": 0,
+    "ftp": 0.0,
+    "oreb": 0,
+    "dreb": 2,
+    "reb": 2,
+    "ast": 1,
+    "to": 3,
+    "stl": 1,
+    "blk": 0,
+    "pf": 0,
+    "fd": 0,
+    "pm": -16,
+    "eff": 1,
+    "pts": 4,
+    "no": 77,
+    "name": "Ertan KARSAN",
+    "captain": false,
+    "starter": false,
+    "min": 16.25
+   },
+   {
+    "fgm": 0,
+    "fga": 2,
+    "fgp": 0.0,
+    "2pm": 0,
+    "2pa": 2,
+    "2pp": 0.0,
+    "3pm": 0,
+    "3pa": 0,
+    "3pp": 0.0,
+    "ftm": 0,
+    "fta": 0,
+    "ftp": 0.0,
+    "oreb": 1,
+    "dreb": 2,
+    "reb": 3,
+    "ast": 1,
+    "to": 2,
+    "stl": 0,
+    "blk": 0,
+    "pf": 1,
+    "fd": 0,
+    "pm": -2,
+    "eff": 0,
+    "pts": 0,
+    "no": 96,
+    "name": "Sadık UÇKUN",
+    "captain": false,
+    "starter": false,
+    "min": 12.166666666666666
+   },
+   {
+    "fgm": 0,
+    "fga": 0,
+    "fgp": 0.0,
+    "2pm": 0,
+    "2pa": 0,
+    "2pp": 0.0,
+    "3pm": 0,
+    "3pa": 0,
+    "3pp": 0.0,
+    "ftm": 0,
+    "fta": 0,
+    "ftp": 0.0,
+    "oreb": 1,
+    "dreb": 1,
+    "reb": 2,
+    "ast": 0,
+    "to": 0,
+    "stl": 0,
+    "blk": 0,
+    "pf": 0,
+    "fd": 0,
+    "pm": 0,
+    "eff": 2,
+    "pts": 0,
+    "no": 99,
+    "name": "Kerim NERGİZ",
+    "captain": false,
+    "starter": false,
+    "min": 6.9
+   }
+  ],
+  "BAR": [
+   {
+    "fgm": 4,
+    "fga": 11,
+    "fgp": 36.4,
+    "2pm": 2,
+    "2pa": 3,
+    "2pp": 66.7,
+    "3pm": 2,
+    "3pa": 8,
+    "3pp": 25.0,
+    "ftm": 0,
+    "fta": 0,
+    "ftp": 0.0,
+    "oreb": 0,
+    "dreb": 10,
+    "reb": 10,
+    "ast": 6,
+    "to": 0,
+    "stl": 0,
+    "blk": 1,
+    "pf": 1,
+    "fd": 0,
+    "pm": 22,
+    "eff": 20,
+    "pts": 10,
+    "no": 0,
+    "name": "Remzi Anıl TOPRAK",
+    "captain": true,
+    "starter": false,
+    "min": 25.4
+   },
+   {
+    "fgm": 2,
+    "fga": 9,
+    "fgp": 22.2,
+    "2pm": 1,
+    "2pa": 6,
+    "2pp": 16.7,
+    "3pm": 1,
+    "3pa": 3,
+    "3pp": 33.3,
+    "ftm": 1,
+    "fta": 2,
+    "ftp": 50.0,
+    "oreb": 7,
+    "dreb": 3,
+    "reb": 10,
+    "ast": 0,
+    "to": 0,
+    "stl": 1,
+    "blk": 0,
+    "pf": 0,
+    "fd": 1,
+    "pm": 16,
+    "eff": 9,
+    "pts": 6,
+    "no": 6,
+    "name": "İbrahim Tuna KAHRAMAN",
+    "captain": false,
+    "starter": false,
+    "min": 21.216666666666665
+   },
+   {
+    "fgm": 4,
+    "fga": 11,
+    "fgp": 36.4,
+    "2pm": 3,
+    "2pa": 8,
+    "2pp": 37.5,
+    "3pm": 1,
+    "3pa": 3,
+    "3pp": 33.3,
+    "ftm": 3,
+    "fta": 4,
+    "ftp": 75.0,
+    "oreb": 3,
+    "dreb": 2,
+    "reb": 5,
+    "ast": 8,
+    "to": 4,
+    "stl": 5,
+    "blk": 0,
+    "pf": 0,
+    "fd": 2,
+    "pm": 27,
+    "eff": 18,
+    "pts": 12,
+    "no": 10,
+    "name": "Acar PUR",
+    "captain": false,
+    "starter": true,
+    "min": 27.0
+   },
+   {
+    "fgm": 6,
+    "fga": 13,
+    "fgp": 46.2,
+    "2pm": 6,
+    "2pa": 7,
+    "2pp": 85.7,
+    "3pm": 0,
+    "3pa": 6,
+    "3pp": 0.0,
+    "ftm": 0,
+    "fta": 0,
+    "ftp": 0.0,
+    "oreb": 3,
+    "dreb": 2,
+    "reb": 5,
+    "ast": 2,
+    "to": 1,
+    "stl": 3,
+    "blk": 0,
+    "pf": 2,
+    "fd": 0,
+    "pm": 25,
+    "eff": 14,
+    "pts": 12,
+    "no": 11,
+    "name": "Ali ÇALIKUŞU",
+    "captain": false,
+    "starter": true,
+    "min": 23.333333333333332
+   },
+   {
+    "fgm": 3,
+    "fga": 9,
+    "fgp": 33.3,
+    "2pm": 3,
+    "2pa": 6,
+    "2pp": 50.0,
+    "3pm": 0,
+    "3pa": 3,
+    "3pp": 0.0,
+    "ftm": 0,
+    "fta": 0,
+    "ftp": 0.0,
+    "oreb": 1,
+    "dreb": 6,
+    "reb": 7,
+    "ast": 6,
+    "to": 0,
+    "stl": 1,
+    "blk": 0,
+    "pf": 0,
+    "fd": 0,
+    "pm": 27,
+    "eff": 14,
+    "pts": 6,
+    "no": 20,
+    "name": "Doğa Can AYDAŞ",
+    "captain": false,
+    "starter": true,
+    "min": 25.833333333333332
+   },
+   {
+    "fgm": 8,
+    "fga": 17,
+    "fgp": 47.1,
+    "2pm": 5,
+    "2pa": 7,
+    "2pp": 71.4,
+    "3pm": 3,
+    "3pa": 10,
+    "3pp": 30.0,
+    "ftm": 1,
+    "fta": 2,
+    "ftp": 50.0,
+    "oreb": 2,
+    "dreb": 3,
+    "reb": 5,
+    "ast": 3,
+    "to": 0,
+    "stl": 0,
+    "blk": 0,
+    "pf": 0,
+    "fd": 1,
+    "pm": 37,
+    "eff": 18,
+    "pts": 20,
+    "no": 61,
+    "name": "Görkem Berk BAHADIR",
+    "captain": false,
+    "starter": true,
+    "min": 25.583333333333332
+   },
+   {
+    "fgm": 6,
+    "fga": 10,
+    "fgp": 60.0,
+    "2pm": 6,
+    "2pa": 10,
+    "2pp": 60.0,
+    "3pm": 0,
+    "3pa": 0,
+    "3pp": 0.0,
+    "ftm": 1,
+    "fta": 1,
+    "ftp": 100.0,
+    "oreb": 8,
+    "dreb": 3,
+    "reb": 11,
+    "ast": 4,
+    "to": 2,
+    "stl": 1,
+    "blk": 0,
+    "pf": 3,
+    "fd": 1,
+    "pm": 31,
+    "eff": 23,
+    "pts": 13,
+    "no": 72,
+    "name": "Hüseyin İSEN",
+    "captain": false,
+    "starter": true,
+    "min": 25.616666666666667
+   },
+   {
+    "fgm": 2,
+    "fga": 8,
+    "fgp": 25.0,
+    "2pm": 2,
+    "2pa": 8,
+    "2pp": 25.0,
+    "3pm": 0,
+    "3pa": 0,
+    "3pp": 0.0,
+    "ftm": 0,
+    "fta": 0,
+    "ftp": 0.0,
+    "oreb": 2,
+    "dreb": 4,
+    "reb": 6,
+    "ast": 1,
+    "to": 0,
+    "stl": 1,
+    "blk": 0,
+    "pf": 0,
+    "fd": 0,
+    "pm": 0,
+    "eff": 6,
+    "pts": 4,
+    "no": 78,
+    "name": "Hasan GÜLTEKİN",
+    "captain": false,
+    "starter": false,
+    "min": 26.016666666666666
+   }
+  ]
+ },
+ "starters": {
+  "1": {
+   "ING": [
+    7,
+    8,
+    10,
+    11,
+    46
+   ],
+   "BAR": [
+    10,
+    11,
+    20,
+    61,
+    72
+   ]
+  },
+  "2": {
+   "ING": [
+    1,
+    3,
+    10,
+    11,
+    77
+   ],
+   "BAR": [
+    0,
+    6,
+    11,
+    20,
+    78
+   ]
+  },
+  "3": {
+   "ING": [
+    7,
+    8,
+    10,
+    11,
+    46
+   ],
+   "BAR": [
+    0,
+    6,
+    11,
+    61,
+    72
+   ]
+  },
+  "4": {
+   "ING": [
+    8,
+    10,
+    11,
+    46,
+    96
+   ],
+   "BAR": [
+    10,
+    11,
+    20,
+    72,
+    78
+   ]
+  }
+ },
+ "poss_list": [
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "other",
+   "ts": 0,
+   "te": 23,
+   "pts": 3,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "make",
+   "ts": 23,
+   "te": 41,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "to",
+   "ts": 41,
+   "te": 46,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "make",
+   "ts": 46,
+   "te": 61,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "to",
+   "ts": 61,
+   "te": 65,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "make",
+   "ts": 65,
+   "te": 87,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "dreb",
+   "ts": 87,
+   "te": 92,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "to",
+   "ts": 92,
+   "te": 107,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "dreb",
+   "ts": 107,
+   "te": 131,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "dreb",
+   "ts": 131,
+   "te": 152,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "dreb",
+   "ts": 152,
+   "te": 172,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "make",
+   "ts": 172,
+   "te": 192,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "make",
+   "ts": 192,
+   "te": 203,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "to",
+   "ts": 203,
+   "te": 220,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "dreb",
+   "ts": 220,
+   "te": 226,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "make",
+   "ts": 226,
+   "te": 245,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "dreb",
+   "ts": 245,
+   "te": 254,
+   "pts": 4,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "make",
+   "ts": 254,
+   "te": 267,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "dreb",
+   "ts": 267,
+   "te": 276,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "make",
+   "ts": 276,
+   "te": 294,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "dreb",
+   "ts": 294,
+   "te": 301,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "dreb",
+   "ts": 301,
+   "te": 320,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "dreb",
+   "ts": 320,
+   "te": 326,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "make",
+   "ts": 326,
+   "te": 347,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "dreb",
+   "ts": 347,
+   "te": 352,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "make",
+   "ts": 352,
+   "te": 366,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "to",
+   "ts": 366,
+   "te": 370,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "make",
+   "ts": 370,
+   "te": 409,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "dreb",
+   "ts": 409,
+   "te": 430,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "to",
+   "ts": 430,
+   "te": 438,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "dreb",
+   "ts": 438,
+   "te": 456,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "dreb",
+   "ts": 456,
+   "te": 470,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "make",
+   "ts": 470,
+   "te": 519,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "to",
+   "ts": 519,
+   "te": 537,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "dreb",
+   "ts": 537,
+   "te": 558,
+   "pts": 3,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "make",
+   "ts": 558,
+   "te": 577,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 1,
+   "start": "make",
+   "ts": 577,
+   "te": 599,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 1,
+   "start": "dreb",
+   "ts": 599,
+   "te": 600,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "other",
+   "ts": 600,
+   "te": 606,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "dreb",
+   "ts": 606,
+   "te": 632,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "to",
+   "ts": 632,
+   "te": 646,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "dreb",
+   "ts": 646,
+   "te": 666,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "dreb",
+   "ts": 666,
+   "te": 680,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "make",
+   "ts": 680,
+   "te": 696,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "dreb",
+   "ts": 696,
+   "te": 718,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "make",
+   "ts": 718,
+   "te": 741,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "dreb",
+   "ts": 741,
+   "te": 747,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "dreb",
+   "ts": 747,
+   "te": 781,
+   "pts": 1,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "make",
+   "ts": 781,
+   "te": 800,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "dreb",
+   "ts": 800,
+   "te": 807,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "dreb",
+   "ts": 807,
+   "te": 823,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "to",
+   "ts": 823,
+   "te": 826,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "make",
+   "ts": 826,
+   "te": 847,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "to",
+   "ts": 847,
+   "te": 881,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "dreb",
+   "ts": 881,
+   "te": 898,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "dreb",
+   "ts": 898,
+   "te": 904,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "make",
+   "ts": 904,
+   "te": 926,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "dreb",
+   "ts": 926,
+   "te": 935,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "make",
+   "ts": 935,
+   "te": 967,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "to",
+   "ts": 967,
+   "te": 982,
+   "pts": 3,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "make",
+   "ts": 982,
+   "te": 1001,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "make",
+   "ts": 1001,
+   "te": 1013,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "dreb",
+   "ts": 1013,
+   "te": 1025,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "dreb",
+   "ts": 1025,
+   "te": 1052,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "make",
+   "ts": 1052,
+   "te": 1070,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "make",
+   "ts": 1070,
+   "te": 1089,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "dreb",
+   "ts": 1089,
+   "te": 1114,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "make",
+   "ts": 1114,
+   "te": 1137,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "to",
+   "ts": 1137,
+   "te": 1154,
+   "pts": 3,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "make",
+   "ts": 1154,
+   "te": 1171,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "make",
+   "ts": 1171,
+   "te": 1186,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "to",
+   "ts": 1186,
+   "te": 1195,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 2,
+   "start": "make",
+   "ts": 1195,
+   "te": 1197,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "BAR",
+   "q": 2,
+   "start": "to",
+   "ts": 1197,
+   "te": 1197,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "make",
+   "ts": 1200,
+   "te": 1216,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "dreb",
+   "ts": 1216,
+   "te": 1232,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "dreb",
+   "ts": 1232,
+   "te": 1250,
+   "pts": 3,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "make",
+   "ts": 1250,
+   "te": 1272,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "dreb",
+   "ts": 1272,
+   "te": 1290,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "make",
+   "ts": 1290,
+   "te": 1300,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "to",
+   "ts": 1300,
+   "te": 1325,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "dreb",
+   "ts": 1325,
+   "te": 1343,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "dreb",
+   "ts": 1343,
+   "te": 1356,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "make",
+   "ts": 1356,
+   "te": 1383,
+   "pts": 1,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "make",
+   "ts": 1383,
+   "te": 1405,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "dreb",
+   "ts": 1405,
+   "te": 1419,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "dreb",
+   "ts": 1419,
+   "te": 1439,
+   "pts": 3,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "make",
+   "ts": 1439,
+   "te": 1460,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "dreb",
+   "ts": 1460,
+   "te": 1473,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "dreb",
+   "ts": 1473,
+   "te": 1490,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "dreb",
+   "ts": 1490,
+   "te": 1497,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "make",
+   "ts": 1497,
+   "te": 1518,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "to",
+   "ts": 1518,
+   "te": 1527,
+   "pts": 1,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "make",
+   "ts": 1527,
+   "te": 1538,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "to",
+   "ts": 1538,
+   "te": 1555,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "to",
+   "ts": 1555,
+   "te": 1576,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "dreb",
+   "ts": 1576,
+   "te": 1580,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "make",
+   "ts": 1580,
+   "te": 1599,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "dreb",
+   "ts": 1599,
+   "te": 1604,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "make",
+   "ts": 1604,
+   "te": 1623,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "to",
+   "ts": 1623,
+   "te": 1627,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "make",
+   "ts": 1627,
+   "te": 1647,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "dreb",
+   "ts": 1647,
+   "te": 1654,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "to",
+   "ts": 1654,
+   "te": 1677,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "to",
+   "ts": 1677,
+   "te": 1687,
+   "pts": 3,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "make",
+   "ts": 1687,
+   "te": 1705,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "make",
+   "ts": 1705,
+   "te": 1726,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "to",
+   "ts": 1726,
+   "te": 1730,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "make",
+   "ts": 1730,
+   "te": 1753,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "to",
+   "ts": 1753,
+   "te": 1763,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "dreb",
+   "ts": 1763,
+   "te": 1774,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "dreb",
+   "ts": 1774,
+   "te": 1786,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 3,
+   "start": "dreb",
+   "ts": 1786,
+   "te": 1799,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 3,
+   "start": "make",
+   "ts": 1799,
+   "te": 1799,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "start": "to",
+   "ts": 1800,
+   "te": 1813,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 4,
+   "start": "make",
+   "ts": 1813,
+   "te": 1846,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "start": "dreb",
+   "ts": 1846,
+   "te": 1862,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 4,
+   "start": "make",
+   "ts": 1862,
+   "te": 1889,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "start": "dreb",
+   "ts": 1889,
+   "te": 1904,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 4,
+   "start": "dreb",
+   "ts": 1904,
+   "te": 1908,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "start": "to",
+   "ts": 1908,
+   "te": 1920,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 4,
+   "start": "make",
+   "ts": 1920,
+   "te": 1955,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "start": "dreb",
+   "ts": 1955,
+   "te": 1965,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "BAR",
+   "q": 4,
+   "start": "to",
+   "ts": 1965,
+   "te": 1970,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "start": "make",
+   "ts": 1970,
+   "te": 1989,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "BAR",
+   "q": 4,
+   "start": "to",
+   "ts": 1989,
+   "te": 2007,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "start": "dreb",
+   "ts": 2007,
+   "te": 2017,
+   "pts": 0,
+   "to": true
+  },
+  {
+   "team": "BAR",
+   "q": 4,
+   "start": "to",
+   "ts": 2017,
+   "te": 2043,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "start": "make",
+   "ts": 2043,
+   "te": 2065,
+   "pts": 3,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 4,
+   "start": "make",
+   "ts": 2065,
+   "te": 2081,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "start": "dreb",
+   "ts": 2081,
+   "te": 2095,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 4,
+   "start": "dreb",
+   "ts": 2095,
+   "te": 2116,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "start": "dreb",
+   "ts": 2116,
+   "te": 2136,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 4,
+   "start": "dreb",
+   "ts": 2136,
+   "te": 2171,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "start": "make",
+   "ts": 2171,
+   "te": 2190,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 4,
+   "start": "make",
+   "ts": 2190,
+   "te": 2213,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "start": "dreb",
+   "ts": 2213,
+   "te": 2227,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 4,
+   "start": "dreb",
+   "ts": 2227,
+   "te": 2232,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "start": "make",
+   "ts": 2232,
+   "te": 2251,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 4,
+   "start": "make",
+   "ts": 2251,
+   "te": 2277,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "start": "make",
+   "ts": 2277,
+   "te": 2294,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 4,
+   "start": "dreb",
+   "ts": 2294,
+   "te": 2312,
+   "pts": 0,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "start": "dreb",
+   "ts": 2312,
+   "te": 2329,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 4,
+   "start": "make",
+   "ts": 2329,
+   "te": 2346,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "start": "make",
+   "ts": 2346,
+   "te": 2357,
+   "pts": 2,
+   "to": false
+  },
+  {
+   "team": "BAR",
+   "q": 4,
+   "start": "make",
+   "ts": 2357,
+   "te": 2375,
+   "pts": 3,
+   "to": false
+  },
+  {
+   "team": "ING",
+   "q": 4,
+   "start": "make",
+   "ts": 2375,
+   "te": 2380,
+   "pts": 3,
+   "to": false
+  }
+ ]
+}
